@@ -1,7 +1,7 @@
 {
   "symbol": "MAHABANK",
   "exchange": "BSE",
-  "updated_at": "2026-11-28 03:24 IST",
+  "updated_at": "2026-12-01 08:53 IST",
   "status": "complete",
   "agent_statuses": {
     "fundamental": "success",
@@ -15,12 +15,12 @@
   "name": "Bank of Maharashtra",
   "scores": {
     "fundamental": 36.0,
-    "technical": 55.0,
+    "technical": 51.0,
     "data_confidence": 72.0,
     "risk": 30.0,
-    "long_term": 41.7,
-    "short_term": 49.3,
-    "balanced": 45.5
+    "long_term": 40.5,
+    "short_term": 46.5,
+    "balanced": 43.5
   },
   "classification": "high_risk",
   "explanation": {
@@ -71,7 +71,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 9.2 (no industry benchmark): value 9.2 vs threshold 15"
+          "P/E 9.3 (no industry benchmark): value 9.34 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -101,7 +101,7 @@
         "points": 15.0,
         "max": 15,
         "detail": [
-          "RSI 61: 7/7 (value 61.3 vs threshold 55)",
+          "RSI 64: 7/7 (value 63.7 vs threshold 55)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -109,7 +109,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.569 below all bands"
+          "relative volume: value 0.625 below all bands"
         ]
       },
       "price_structure": {
@@ -120,10 +120,10 @@
         ]
       },
       "support_resistance": {
-        "points": 10,
+        "points": 6,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (78% of range)"
+          "near resistance: reduced reward/risk"
         ]
       },
       "breakout_confirmation": {
@@ -203,7 +203,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 61.25450652934026,
+    "rsi_14": 63.66822419631172,
     "breakout": false,
     "breakdown": false,
     "support": 72.81999969482422,

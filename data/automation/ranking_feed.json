@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28 03:24 IST",
-  "rotation_last_run_at": "2026-11-28 03:24 IST",
+  "generated_at": "2026-12-01 09:00 IST",
+  "rotation_last_run_at": "2026-12-01 09:00 IST",
   "cycle_started_at": "2026-11-19 09:36 IST",
-  "universe_size": 4958,
-  "ranked_count": 1398,
+  "universe_size": 4998,
+  "ranked_count": 1480,
   "excluded_count": 0,
   "top": [
     {
@@ -103,6 +103,22 @@
       "rank": 6
     },
     {
+      "symbol": "TCS",
+      "exchange": "BSE",
+      "verdict": "neutral - balanced 63.5, stored risk 0.0",
+      "name": "Tata Consultancy Services Limited",
+      "balanced": 63.5,
+      "long_term": 63.7,
+      "short_term": 63.3,
+      "risk": 0.0,
+      "data_confidence": 72.0,
+      "classification": "neutral",
+      "status": "complete",
+      "data_date": "2026-12-01 08:54 IST",
+      "missing_agents": [],
+      "rank": 7
+    },
+    {
       "symbol": "TPLPLASTEH",
       "exchange": "BSE",
       "verdict": "neutral - balanced 63.0, stored risk 10.0",
@@ -116,7 +132,7 @@
       "status": "complete",
       "data_date": "2026-11-25 04:24 IST",
       "missing_agents": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "symbol": "KOVAI",
@@ -132,7 +148,7 @@
       "status": "complete",
       "data_date": "2026-11-24 05:59 IST",
       "missing_agents": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "symbol": "PRIVISCL",
@@ -148,7 +164,7 @@
       "status": "complete",
       "data_date": "2026-11-26 03:33 IST",
       "missing_agents": [],
-      "rank": 9
+      "rank": 10
     },
     {
       "symbol": "HMVL",
@@ -163,22 +179,6 @@
       "classification": "attractive_valuation,strong_technical_trend",
       "status": "complete",
       "data_date": "2026-11-27 03:35 IST",
-      "missing_agents": [],
-      "rank": 10
-    },
-    {
-      "symbol": "JAMNAAUTO",
-      "exchange": "BSE",
-      "verdict": "neutral - balanced 61.7, stored risk 10.0",
-      "name": "Jamna Auto Industries Limited",
-      "balanced": 61.7,
-      "long_term": 61.6,
-      "short_term": 61.8,
-      "risk": 10.0,
-      "data_confidence": 72.0,
-      "classification": "neutral",
-      "status": "complete",
-      "data_date": "2026-11-21 02:22 IST",
       "missing_agents": [],
       "rank": 11
     },
@@ -263,20 +263,36 @@
       "rank": 16
     },
     {
-      "symbol": "ALLDIGI",
+      "symbol": "JINDRILL",
       "exchange": "NSE",
-      "verdict": "attractive_valuation - balanced 60.5, stored risk 0.0",
-      "name": "Alldigi Tech Limited",
-      "balanced": 60.5,
-      "long_term": 63.5,
-      "short_term": 57.5,
-      "risk": 0.0,
+      "verdict": "neutral - balanced 61.0, stored risk 10.0",
+      "name": "Jindal Drilling & Industries Limited",
+      "balanced": 61.0,
+      "long_term": 61.4,
+      "short_term": 60.6,
+      "risk": 10.0,
       "data_confidence": 72.0,
-      "classification": "attractive_valuation",
+      "classification": "neutral",
       "status": "complete",
-      "data_date": "2026-11-19 09:58 IST",
+      "data_date": "2026-12-01 08:56 IST",
       "missing_agents": [],
       "rank": 17
+    },
+    {
+      "symbol": "JAYBARMARU",
+      "exchange": "NSE",
+      "verdict": "neutral - balanced 60.7, stored risk 10.0",
+      "name": "Jay Bharat Maruti Limited",
+      "balanced": 60.7,
+      "long_term": 59.8,
+      "short_term": 61.6,
+      "risk": 10.0,
+      "data_confidence": 72.0,
+      "classification": "neutral",
+      "status": "complete",
+      "data_date": "2026-12-01 08:55 IST",
+      "missing_agents": [],
+      "rank": 18
     },
     {
       "symbol": "CUPID",
@@ -292,7 +308,7 @@
       "status": "complete",
       "data_date": "2026-11-20 03:54 IST",
       "missing_agents": [],
-      "rank": 18
+      "rank": 19
     },
     {
       "symbol": "ENDURANCE",
@@ -308,7 +324,23 @@
       "status": "complete",
       "data_date": "2026-11-21 02:28 IST",
       "missing_agents": [],
-      "rank": 19
+      "rank": 20
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "exchange": "NSE",
+      "verdict": "high_risk - balanced 60.2, stored risk 20.0",
+      "name": "JSW Steel Limited",
+      "balanced": 60.2,
+      "long_term": 59.1,
+      "short_term": 61.3,
+      "risk": 20.0,
+      "data_confidence": 72.0,
+      "classification": "high_risk",
+      "status": "complete",
+      "data_date": "2026-12-01 09:00 IST",
+      "missing_agents": [],
+      "rank": 21
     },
     {
       "symbol": "GULFOILLUB",
@@ -324,7 +356,7 @@
       "status": "complete",
       "data_date": "2026-11-26 03:37 IST",
       "missing_agents": [],
-      "rank": 20
+      "rank": 22
     },
     {
       "symbol": "IGIL",
@@ -340,7 +372,7 @@
       "status": "complete",
       "data_date": "2026-11-27 03:39 IST",
       "missing_agents": [],
-      "rank": 21
+      "rank": 23
     },
     {
       "symbol": "INDGN",
@@ -356,7 +388,7 @@
       "status": "complete",
       "data_date": "2026-11-28 03:16 IST",
       "missing_agents": [],
-      "rank": 22
+      "rank": 24
     },
     {
       "symbol": "BBOX",
@@ -371,38 +403,6 @@
       "classification": "strong_technical_trend",
       "status": "complete",
       "data_date": "2026-11-19 14:11 IST",
-      "missing_agents": [],
-      "rank": 23
-    },
-    {
-      "symbol": "ARYAMAN",
-      "exchange": "BSE",
-      "verdict": "strong_technical_trend - balanced 59.5, stored risk 10.0",
-      "name": "Aryaman Financial Services Limited",
-      "balanced": 59.5,
-      "long_term": 55.3,
-      "short_term": 63.7,
-      "risk": 10.0,
-      "data_confidence": 72.0,
-      "classification": "strong_technical_trend",
-      "status": "complete",
-      "data_date": "2026-11-26 03:34 IST",
-      "missing_agents": [],
-      "rank": 24
-    },
-    {
-      "symbol": "BROOKS",
-      "exchange": "NSE",
-      "verdict": "neutral - balanced 59.5, stored risk 20.0",
-      "name": "Brooks Laboratories Limited",
-      "balanced": 59.5,
-      "long_term": 59.3,
-      "short_term": 59.7,
-      "risk": 20.0,
-      "data_confidence": 72.0,
-      "classification": "neutral",
-      "status": "complete",
-      "data_date": "2026-11-19 20:39 IST",
       "missing_agents": [],
       "rank": 25
     }

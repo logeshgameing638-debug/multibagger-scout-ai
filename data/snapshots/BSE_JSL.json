@@ -1,7 +1,7 @@
 {
   "symbol": "JSL",
   "exchange": "BSE",
-  "updated_at": "2026-11-28 03:22 IST",
+  "updated_at": "2026-12-01 08:52 IST",
   "status": "complete",
   "agent_statuses": {
     "fundamental": "success",
@@ -15,12 +15,12 @@
   "name": "Jindal Stainless Limited",
   "scores": {
     "fundamental": 58.5,
-    "technical": 39.0,
+    "technical": 47.0,
     "data_confidence": 72.0,
     "risk": 0.0,
-    "long_term": 52.6,
-    "short_term": 44.8,
-    "balanced": 48.7
+    "long_term": 55.0,
+    "short_term": 50.5,
+    "balanced": 52.8
   },
   "classification": "neutral",
   "explanation": {
@@ -93,17 +93,17 @@
         ]
       },
       "ema_alignment": {
-        "points": 0,
+        "points": 8,
         "max": 15,
         "detail": [
-          "below key EMAs"
+          "price above EMA50, partial alignment"
         ]
       },
       "momentum": {
         "points": 12.0,
         "max": 15,
         "detail": [
-          "RSI 46: 4/7 (value 46.5 vs threshold 45)",
+          "RSI 52: 4/7 (value 52.3 vs threshold 45)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 5,
         "max": 15,
         "detail": [
-          "relative volume: value 0.868 vs threshold 0.7"
+          "relative volume: value 0.707 vs threshold 0.7"
         ]
       },
       "price_structure": {
@@ -125,7 +125,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (50% of range)"
+          "price mid-range between S/R (66% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -204,11 +204,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 46.457175887780544,
+    "rsi_14": 52.27115988776755,
     "breakout": false,
     "breakdown": false,
     "support": 665.2000122070312,
     "resistance": 747.0,
-    "trend": "bearish"
+    "trend": "sideways"
   }
 }

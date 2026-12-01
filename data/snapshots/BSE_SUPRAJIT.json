@@ -1,7 +1,7 @@
 {
   "symbol": "SUPRAJIT",
   "exchange": "BSE",
-  "updated_at": "2026-11-28 03:23 IST",
+  "updated_at": "2026-12-01 08:52 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "success",
@@ -73,7 +73,7 @@
         "points": 3,
         "max": 10,
         "detail": [
-          "P/E 33.4 (no industry benchmark): value 33.4 vs threshold 40"
+          "P/E 33.0 (no industry benchmark): value 33 vs threshold 40"
         ]
       },
       "industry_growth": {

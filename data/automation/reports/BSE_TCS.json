@@ -1,0 +1,311 @@
+{
+  "1_company_profile": {
+    "symbol": "TCS",
+    "exchange": "BSE",
+    "name": "Tata Consultancy Services Limited",
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "market_cap": 9421499400192,
+    "website": "https://www.tcs.com"
+  },
+  "2_source_and_timestamp": {
+    "generated_at": "2026-12-01 03:31:04.237846+00:00",
+    "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
+    "agent_statuses": {
+      "fundamental": "success",
+      "technical": "success",
+      "business": "success",
+      "valuation": "success",
+      "risk": "success",
+      "news": "success",
+      "scoring": "success"
+    }
+  },
+  "3_financial_analysis": {
+    "is_financial_sector": false,
+    "growth": {
+      "sales_growth_1y": 0.04581237956478827,
+      "sales_cagr_3y": 0.05801848619364591,
+      "sales_cagr_5y": null,
+      "profit_growth_1y": 0.013531604638230388,
+      "profit_cagr_3y": 0.05300128040832486,
+      "profit_cagr_5y": null,
+      "eps_growth_1y": 0.013562858633281117
+    },
+    "profitability": {
+      "roe": 0.45887728459530025,
+      "roce": 0.5628780911721776,
+      "operating_margin": 0.2509989850985503,
+      "net_margin": 0.1842926211796076,
+      "gross_margin": 0.4509682759033934
+    },
+    "balance_sheet": {
+      "total_debt": 112830000000.0,
+      "debt_to_equity": 0.10521260723610593,
+      "interest_coverage": 54.37163814180929,
+      "current_ratio": 2.2278129822372525,
+      "working_capital": 747910000000.0
+    },
+    "cash_flow": {
+      "operating_cash_flow": 520940000000.0,
+      "free_cash_flow": 479480000000.0,
+      "ocf_to_net_profit": 1.0586059743954481,
+      "fcf_conversion": 0.9204130993972435
+    },
+    "ownership": {
+      "promoter_or_insider_holding_pct": 0.71795,
+      "institutional_holding_pct": 0.17790002,
+      "promoter_pledge_pct": null
+    },
+    "red_flags": [],
+    "annual_periods": [
+      "2023-03-31",
+      "2024-03-31",
+      "2025-03-31",
+      "2026-03-31"
+    ],
+    "quarterly_periods": [
+      "2025-06-30",
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "_run_id": 1093
+  },
+  "4_technical_analysis": {
+    "assessment": "sideways",
+    "daily": {
+      "timeframe": "1d",
+      "last_close": 2575.0,
+      "emas": {
+        "ema_20": 2457.785546962051,
+        "ema_50": 2385.996352402172,
+        "ema_100": 2359.2490086119956,
+        "ema_200": 2465.2670975244023
+      },
+      "smas": {
+        "sma_20": 2465.6175170898437,
+        "sma_50": 2326.5150048828127,
+        "sma_100": 2306.6810009765627,
+        "sma_200": 2366.8980004882815
+      },
+      "rsi_14": 61.88227655153441,
+      "macd": {
+        "macd_line": 43.25051089513954,
+        "signal_line": 34.399130841774095,
+        "histogram": 8.851380053365446
+      },
+      "adx_14": 25.474336522791962,
+      "atr_14": 75.95154150065075,
+      "bollinger": {
+        "middle": 2465.6175170898437,
+        "upper": 2603.3454015971856,
+        "lower": 2327.8896325825017
+      },
+      "volume_sma_20": 251187.2,
+      "relative_volume": 1.0322261643905422,
+      "support": 2318.0,
+      "resistance": 2640.0,
+      "price_structure": {
+        "structure": "uptrend (higher highs, higher lows)",
+        "higher_highs": true,
+        "higher_lows": true,
+        "lower_highs": false,
+        "lower_lows": false
+      },
+      "trend": "sideways",
+      "trend_strength": "strong",
+      "breakout": false,
+      "breakdown": false,
+      "momentum_divergence": null,
+      "entry_zone": {
+        "low": 2318.0,
+        "high": 2355.98,
+        "basis": "near identified support plus half ATR buffer"
+      },
+      "invalidation_level": 2166.1,
+      "atr_risk_distance": 75.95154150065075,
+      "provisional_last_bar": false
+    },
+    "short_term_report": {
+      "timeframe": "daily",
+      "trend": "sideways",
+      "rsi_14": 61.88227655153441,
+      "macd_histogram": 8.851380053365446,
+      "breakout": false,
+      "breakdown": false
+    },
+    "long_term_report": {
+      "timeframes": [
+        "weekly",
+        "monthly"
+      ],
+      "trend": "sideways",
+      "ema_200_daily": 2465.2670975244023,
+      "price_vs_ema_200": "above"
+    }
+  },
+  "5_business_quality": {
+    "classification": "average",
+    "positive_evidence_count": 2,
+    "negative_evidence_count": 0,
+    "evidence": [
+      "ROE 45.9% (>15%): capital allocated effectively",
+      "operating margin 25.1%: pricing power evidence"
+    ],
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "market_cap": 9421499400192,
+    "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
+    "unassessed_areas": [
+      "business model detail (needs annual report reading)",
+      "industry growth rate",
+      "market share and competitor comparison",
+      "customer concentration",
+      "supplier dependency",
+      "expansion projects / order book",
+      "management quality and corporate governance depth"
+    ],
+    "_run_id": 1095
+  },
+  "6_valuation": {
+    "multiples": {
+      "pe_trailing": 18.71362,
+      "pe_forward": 16.208574,
+      "pb": 7.9181666,
+      "ev_ebitda": 12.41,
+      "ev_sales": 3.192,
+      "peg": 2.41,
+      "dividend_yield": 1.86,
+      "industry_pe": null
+    },
+    "valuation_view_vs_industry": null,
+    "dcf": {
+      "scenarios": {
+        "bear": 1622.0731130422437,
+        "base": 2148.1919911380587,
+        "bull": 2475.3717846716777
+      },
+      "assumptions": {
+        "base_fcf": 479480000000.0,
+        "growth_rates": {
+          "bear": 0.04,
+          "base": 0.08,
+          "bull": 0.1
+        },
+        "cost_of_equity": 0.13,
+        "terminal_growth": 0.05,
+        "projection_years": 10,
+        "shares_outstanding": 3618087518
+      }
+    },
+    "dcf_not_calculated_reason": null,
+    "margin_of_safety_vs_base_case": -0.19868243184159207,
+    "current_price": 2575.0,
+    "_run_id": 1096
+  },
+  "7_news_intelligence": {
+    "items": [],
+    "stored_new": 0,
+    "duplicates_skipped": 14,
+    "note": "headlines are unverified signals, not confirmed financial evidence",
+    "_run_id": 1098
+  },
+  "8_risk_analysis": {
+    "classification": "LOW",
+    "findings": [],
+    "unassessed_governance_items": [
+      "auditor resignation history",
+      "qualified audit opinions",
+      "related-party transactions",
+      "regulatory actions",
+      "promoter pledging (source unavailable)",
+      "promoter selling (source unavailable)"
+    ],
+    "shares_outstanding_growth_yoy": 0.0,
+    "atr_pct_of_price": 0.029495744272097377,
+    "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
+    "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
+    "_run_id": 1097
+  },
+  "9_fundamental_score": 64.0,
+  "10_technical_score": 63.0,
+  "11_data_confidence": 72.0,
+  "12_short_term_assessment": {
+    "score": 63.3,
+    "technical_view": {
+      "timeframe": "daily",
+      "trend": "sideways",
+      "rsi_14": 61.88227655153441,
+      "macd_histogram": 8.851380053365446,
+      "breakout": false,
+      "breakdown": false
+    },
+    "entry_zone": {
+      "low": 2318.0,
+      "high": 2355.98,
+      "basis": "near identified support plus half ATR buffer"
+    },
+    "invalidation_level": 2166.1
+  },
+  "13_long_term_assessment": {
+    "score": 63.7,
+    "trend": {
+      "timeframes": [
+        "weekly",
+        "monthly"
+      ],
+      "trend": "sideways",
+      "ema_200_daily": 2465.2670975244023,
+      "price_vs_ema_200": "above"
+    },
+    "business_classification": "average"
+  },
+  "14_investment_thesis": "Tata Consultancy Services Limited (TCS) is classified as a 'average' business with a sideways technical trend. Balanced research score 63.5/100 (fundamental 64.0, technical 63.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 45.9% (>15%): capital allocated effectively; operating margin 25.1%: pricing power evidence.",
+  "15_thesis_invalidation": [
+    "Daily close below invalidation level 2166.1 (2x ATR under support)",
+    "Operating cash flow turning negative in the next annual report",
+    "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
+  ],
+  "16_missing_evidence": {
+    "fundamental_gaps": [],
+    "unassessed_governance": [
+      "auditor resignation history",
+      "qualified audit opinions",
+      "related-party transactions",
+      "regulatory actions",
+      "promoter pledging (source unavailable)",
+      "promoter selling (source unavailable)"
+    ],
+    "valuation_gaps": null,
+    "business_unassessed": [
+      "business model detail (needs annual report reading)",
+      "industry growth rate",
+      "market share and competitor comparison",
+      "customer concentration",
+      "supplier dependency",
+      "expansion projects / order book",
+      "management quality and corporate governance depth"
+    ]
+  },
+  "17_sources": [
+    "yahoo_finance (prices, statements, profile)",
+    "rss_news (headlines, unverified)"
+  ],
+  "labels": [
+    "neutral"
+  ],
+  "combined_scores": {
+    "long_term": 63.7,
+    "short_term": 63.3,
+    "balanced": 63.5,
+    "risk_score_higher_is_worse": 0
+  },
+  "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
+  "automation": {
+    "generated_at": "2026-12-01 09:01 IST",
+    "source": "scheduled GitHub Actions run",
+    "rotation_data_date": "2026-12-01 08:54 IST"
+  }
+}

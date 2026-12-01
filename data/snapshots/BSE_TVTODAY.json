@@ -1,7 +1,7 @@
 {
   "symbol": "TVTODAY",
   "exchange": "BSE",
-  "updated_at": "2026-11-28 03:23 IST",
+  "updated_at": "2026-12-01 08:53 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "success",
@@ -15,12 +15,12 @@
   "name": "T.V. Today Network Limited",
   "scores": {
     "fundamental": 39.0,
-    "technical": 29.0,
+    "technical": 35.0,
     "data_confidence": 72.0,
     "risk": 10.0,
-    "long_term": 36.0,
-    "short_term": 32.0,
-    "balanced": 34.0
+    "long_term": 37.8,
+    "short_term": 36.2,
+    "balanced": 37.0
   },
   "classification": "neutral",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 6,
         "max": 10,
         "detail": [
-          "P/E 23.7 (no industry benchmark): value 23.7 vs threshold 25"
+          "P/E 24.3 (no industry benchmark): value 24.3 vs threshold 25"
         ]
       },
       "industry_growth": {
@@ -100,18 +100,18 @@
         ]
       },
       "momentum": {
-        "points": 4.0,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 47: 4/7 (value 46.8 vs threshold 45)",
+          "RSI 44: 0.0/7 (value 43.9 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 0.0,
+        "points": 10,
         "max": 15,
         "detail": [
-          "relative volume: value 0.0848 below all bands"
+          "relative volume: value 1.05 vs threshold 1"
         ]
       },
       "price_structure": {
@@ -125,7 +125,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (40% of range)"
+          "price mid-range between S/R (31% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -204,7 +204,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 46.796629374919455,
+    "rsi_14": 43.87853279607896,
     "breakout": false,
     "breakdown": false,
     "support": 96.0,

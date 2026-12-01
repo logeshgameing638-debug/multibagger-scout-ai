@@ -1,7 +1,7 @@
 {
   "symbol": "NAVINFLUOR",
   "exchange": "BSE",
-  "updated_at": "2026-11-28 03:22 IST",
+  "updated_at": "2026-12-01 08:52 IST",
   "status": "complete",
   "agent_statuses": {
     "fundamental": "success",
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 58.7 (no industry benchmark): value 58.7 below all bands"
+          "P/E 57.9 (no industry benchmark): value 57.9 below all bands"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 15.0,
         "max": 15,
         "detail": [
-          "RSI 70: 7/7 (value 69.7 vs threshold 55)",
+          "RSI 72: 7/7 (value 71.5 vs threshold 55)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.456 below all bands"
+          "relative volume: value 0.606 below all bands"
         ]
       },
       "price_structure": {
@@ -204,11 +204,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 69.72125491460397,
+    "rsi_14": 71.50566799583936,
     "breakout": false,
     "breakdown": false,
-    "support": 8206.150390625,
-    "resistance": 10356.0,
+    "support": 8235.5,
+    "resistance": 10511.650390625,
     "trend": "bullish"
   }
 }

@@ -1,6 +1,198 @@
 {
-  "generated_at": "2026-11-28 03:24 IST",
+  "generated_at": "2026-12-01 09:00 IST",
   "alerts": [
+    {
+      "symbol": "3IINFOLTD",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "3IINFOLTD RSI(14) 29 <= 30 (oversold zone)",
+      "data_date": "2026-12-01 08:56 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "AIAENG",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "AIAENG balanced score moved -15.4 pts (43.2 -> 27.8)",
+      "data_date": "2026-12-01 08:59 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "ASMS",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "ASMS balanced score moved -12.5 pts (37.0 -> 24.5)",
+      "data_date": "2026-12-01 08:59 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "AURIONPRO",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "AURIONPRO balanced score moved -11.0 pts (38.0 -> 27.0)",
+      "data_date": "2026-12-01 08:58 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "BASML",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "BASML balanced score moved -24.0 pts (42.5 -> 18.5)",
+      "data_date": "2026-12-01 08:59 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "ISGEC",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "ISGEC RSI(14) 73 >= 70 (overbought zone)",
+      "data_date": "2026-12-01 08:51 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "ISHANCH",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "ISHANCH RSI(14) 26 <= 30 (oversold zone)",
+      "data_date": "2026-12-01 08:52 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "ITC",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "ITC RSI(14) 74 >= 70 (overbought zone)",
+      "data_date": "2026-12-01 08:52 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "ITCHOTELS",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "ITCHOTELS RSI(14) 76 >= 70 (overbought zone)",
+      "data_date": "2026-12-01 08:52 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "IVC",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "IVC balanced score moved +16.0 pts (13.5 -> 29.5)",
+      "data_date": "2026-12-01 08:53 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "J&KBANK",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "J&KBANK balanced score moved +30.5 pts (15.5 -> 46.0)",
+      "data_date": "2026-12-01 08:53 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "JAMNAAUTO",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "JAMNAAUTO balanced score moved -13.9 pts (61.7 -> 47.8)",
+      "data_date": "2026-12-01 08:54 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "JAYAGROGN",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "JAYAGROGN balanced score moved -11.6 pts (51.8 -> 40.2)",
+      "data_date": "2026-12-01 08:55 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "JAYBARMARU",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "JAYBARMARU balanced score moved +30.5 pts (30.2 -> 60.7)",
+      "data_date": "2026-12-01 08:55 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "JBMA",
+      "type": "risk_high",
+      "severity": "critical",
+      "message": "JBMA stored risk score 75 >= 70 (high stored risk)",
+      "data_date": "2026-12-01 08:55 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "JINDRILL",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "JINDRILL balanced score moved +29.0 pts (32.0 -> 61.0)",
+      "data_date": "2026-12-01 08:56 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "JINDRILL",
+      "type": "classification_change",
+      "severity": "info",
+      "message": "JINDRILL classification changed attractive_valuation -> neutral",
+      "data_date": "2026-12-01 08:56 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "JITFINFRA",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "JITFINFRA RSI(14) 30 <= 30 (oversold zone)",
+      "data_date": "2026-12-01 08:57 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "JKTYRE",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "JKTYRE balanced score moved +21.4 pts (25.8 -> 47.2)",
+      "data_date": "2026-12-01 08:57 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "JMFINANCIL",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "JMFINANCIL balanced score moved +16.0 pts (19.0 -> 35.0)",
+      "data_date": "2026-12-01 08:58 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "JTEKTINDIA",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "JTEKTINDIA balanced score moved -13.0 pts (45.0 -> 32.0)",
+      "data_date": "2026-12-01 09:00 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "NAVINFLUOR RSI(14) 72 >= 70 (overbought zone)",
+      "data_date": "2026-12-01 08:52 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "NDTV",
+      "type": "risk_high",
+      "severity": "critical",
+      "message": "NDTV stored risk score 75 >= 70 (high stored risk)",
+      "data_date": "2026-12-01 08:54 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
+    {
+      "symbol": "SALSTEEL",
+      "type": "risk_high",
+      "severity": "critical",
+      "message": "SALSTEEL stored risk score 85 >= 70 (high stored risk)",
+      "data_date": "2026-12-01 08:55 IST",
+      "detected_at": "2026-12-01 09:00 IST"
+    },
     {
       "symbol": "AMBICAAGAR",
       "type": "score_change",
@@ -1371,8 +1563,8 @@
     }
   ],
   "stats": {
-    "snapshots_scanned": 1398,
-    "new_alerts": 14,
-    "active_alerts": 171
+    "snapshots_scanned": 1480,
+    "new_alerts": 24,
+    "active_alerts": 195
   }
 }

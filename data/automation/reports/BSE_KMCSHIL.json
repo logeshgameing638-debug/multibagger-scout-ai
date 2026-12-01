@@ -5,11 +5,11 @@
     "name": "KMC Speciality Hospitals (India) Limited",
     "sector": "Healthcare",
     "industry": "Medical Care Facilities",
-    "market_cap": 30317498368,
+    "market_cap": 30586591232,
     "website": "https://www.kauveryhospital.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-11-27 21:54:36.773856+00:00",
+    "generated_at": "2026-12-01 03:30:57.826504+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "success",
@@ -78,34 +78,34 @@
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 187.75,
+      "last_close": 185.89999389648438,
       "emas": {
-        "ema_20": 177.55793832694985,
-        "ema_50": 164.09150422476858,
-        "ema_100": 149.53266492402423,
-        "ema_200": 129.43817762304602
+        "ema_20": 178.35241980976267,
+        "ema_50": 164.9467391138555,
+        "ema_100": 150.25281005218878,
+        "ema_200": 129.99998607103146
       },
       "smas": {
-        "sma_20": 171.50250015258788,
-        "sma_50": 163.78400024414063,
-        "sma_100": 148.09249969482423,
-        "sma_200": 121.13769973754883
+        "sma_20": 173.2775001525879,
+        "sma_50": 164.73,
+        "sma_100": 148.6149996948242,
+        "sma_200": 121.6976496887207
       },
-      "rsi_14": 60.37501940181828,
+      "rsi_14": 58.80234883328226,
       "macd": {
-        "macd_line": 10.449698759874536,
-        "signal_line": 8.371366850588785,
-        "histogram": 2.078331909285751
+        "macd_line": 9.79742124739414,
+        "signal_line": 8.656577729949857,
+        "histogram": 1.1408435174442833
       },
-      "adx_14": 30.68889128150112,
-      "atr_14": 10.505017540487614,
+      "adx_14": 30.50590761969639,
+      "atr_14": 10.226088152132473,
       "bollinger": {
-        "middle": 171.50250015258788,
-        "upper": 211.51654554654957,
-        "lower": 131.4884547586262
+        "middle": 173.2775001525879,
+        "upper": 212.49161614635318,
+        "lower": 134.0633841588226
       },
-      "volume_sma_20": 98130.15,
-      "relative_volume": 0.4598688578382893,
+      "volume_sma_20": 98967.5,
+      "relative_volume": 0.31130421603051506,
       "support": 139.0,
       "resistance": 210.0,
       "price_structure": {
@@ -122,18 +122,18 @@
       "momentum_divergence": null,
       "entry_zone": {
         "low": 139.0,
-        "high": 144.25,
+        "high": 144.11,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 117.99,
-      "atr_risk_distance": 10.505017540487614,
+      "invalidation_level": 118.55,
+      "atr_risk_distance": 10.226088152132473,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 60.37501940181828,
-      "macd_histogram": 2.078331909285751,
+      "rsi_14": 58.80234883328226,
+      "macd_histogram": 1.1408435174442833,
       "breakout": false,
       "breakdown": false
     },
@@ -143,7 +143,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 129.43817762304602,
+      "ema_200_daily": 129.99998607103146,
       "price_vs_ema_200": "above"
     }
   },
@@ -157,7 +157,7 @@
     ],
     "sector": "Healthcare",
     "industry": "Medical Care Facilities",
-    "market_cap": 30317498368,
+    "market_cap": 30586591232,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -172,12 +172,12 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 49.57333,
+      "pe_trailing": 50.552563,
       "pe_forward": null,
-      "pb": 12.530331,
-      "ev_ebitda": 28.961,
-      "ev_sales": 8.719,
-      "peg": 2.12,
+      "pb": 12.641547,
+      "ev_ebitda": 29.218,
+      "ev_sales": 8.796,
+      "peg": 2.09,
       "dividend_yield": 0.0,
       "industry_pe": null
     },
@@ -202,8 +202,8 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -2.0242761508243983,
-    "current_price": 187.75,
+    "margin_of_safety_vs_base_case": -1.9944762608763722,
+    "current_price": 185.89999389648438,
     "_run_id": 1082
   },
   "7_news_intelligence": {
@@ -245,10 +245,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "KMC Speciality net profit up 120% in Q1FY26 to \u20b9165.7 million - scanx.trade",
+        "headline": "KMC Speciality Hospitals sets \u20b965 crore related-party limit for FY27 - scanx.trade",
         "source": "scanx.trade",
-        "published": "Thu, 13 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRE1WSHBpbmc3NHhkS1VLWEZjb2FWRXZkTjVLV19hZXlkdHNIeXRvX1l0RlFlUVhCSXpSMHlvY0pKeWNJUlJOck9JbmJiYWNFYzBFeC1pNVE3VGVvQlJpX2RrdWszQWVDRHY1QzdWcmVaOGJFY3hUTm5UR1JPb2lqUmZyaWtyVEVGVHNWcUdPWERaN21vMTIzSzhKQm5KaWdkMl9rVXZ5V1ZGUzBCOVlBeW9naFVfN28?oc=5",
+        "published": "Mon, 28 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX1hHNURRN3E1VWx5OTRQR0RYYjFuRG9hTmtiUUh5eFdXcFlKMFNlVmFCdGJheFJRWXZSeXRPN2RWdG8wM0tBcDVVQ3k1Z3ZpeEFhT0d0VnlTeEs4ZmVWbXVVVGtmRWJpd2J4R3RMTWZkRXVFSmRsVG0yVWJ0UU5xQUxjcHV4UnZDSjhCdlItSnVMUlQtR1UxVkFSWDA0ZGtDNlNTb1dkcTNINjZHN3hrQVZfQQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -263,10 +263,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "KMC Speciality Hospitals sets \u20b965 crore related-party limit for FY27 - scanx.trade",
+        "headline": "KMC Speciality net profit up 120% in Q1FY26 to \u20b9165.7 million - scanx.trade",
         "source": "scanx.trade",
-        "published": "Mon, 28 Sep 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX1hHNURRN3E1VWx5OTRQR0RYYjFuRG9hTmtiUUh5eFdXcFlKMFNlVmFCdGJheFJRWXZSeXRPN2RWdG8wM0tBcDVVQ3k1Z3ZpeEFhT0d0VnlTeEs4ZmVWbXVVVGtmRWJpd2J4R3RMTWZkRXVFSmRsVG0yVWJ0UU5xQUxjcHV4UnZDSjhCdlItSnVMUlQtR1UxVkFSWDA0ZGtDNlNTb1dkcTNINjZHN3hrQVZfQQ?oc=5",
+        "published": "Thu, 13 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRE1WSHBpbmc3NHhkS1VLWEZjb2FWRXZkTjVLV19hZXlkdHNIeXRvX1l0RlFlUVhCSXpSMHlvY0pKeWNJUlJOck9JbmJiYWNFYzBFeC1pNVE3VGVvQlJpX2RrdWszQWVDRHY1QzdWcmVaOGJFY3hUTm5UR1JPb2lqUmZyaWtyVEVGVHNWcUdPWERaN21vMTIzSzhKQm5KaWdkMl9rVXZ5V1ZGUzBCOVlBeW9naFVfN28?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -281,10 +281,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "KMC Speciality Hospitals (India) Limited (KMCSHIL.BO) stock price, news, quote and history - Yahoo Finance Singapore",
-        "source": "Yahoo Finance Singapore",
-        "published": "Sun, 15 Apr 2018 17:24:07 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXSU5qdGF2MU50MzY0YkRBUkZsTDJmcEtaMXJwTXdrYU45aGE0MEhJLTBNd2gxSGJDZG9tTDRlck9xMkhMMGJQUXJuLTdqZ29VcUMyMWJ1NFpWUQ?oc=5",
+        "headline": "KMC Speciality Hospitals (India) Limited (KMCSHIL.BO) stock price, news, quote and history - Yahoo Finance UK",
+        "source": "Yahoo Finance UK",
+        "published": "Sun, 12 Nov 2017 12:15:39 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaVGI5Qk0yMy1YN0I1VFljLWw4cVdyZ2lPdnlZek42OElvQlI4VXFvRWpxbVVSVF9ZVFVUWURxVlowbmF4RDZxTnpqQURTRk9oYmJTajB0VWZLZw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -317,10 +317,46 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "KMC Speciality Hospitals (India) Limited Trade Ideas \u2014 BSE:KMCSHIL - TradingView",
+        "source": "TradingView",
+        "published": "Tue, 26 Jun 2018 02:11:46 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85bGliaVVSeDAyMUpkS2hCeHhjOEFwUmZrQmlHTm5QalNiNEo4WnhPeUZVS0xaNnJRbnAxT19vTVlWYmR1SHhrbU4yZ0xVNUJiOVFxdHhPMXZ0bTVFYUhMUGJCSXU?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "KMC Speciality Hospitals (India) Limited Insider Trading & Ownership Structure - Simply Wall St",
         "source": "Simply Wall St",
         "published": "Mon, 14 Nov 2022 16:19:22 GMT",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdlJ0SEdtU1pteVBFMndEVnZvLVc5TDJMZ2VSc2FhSFQyVzRXckl4Qkd4UjhPNndVRlktbkJMNGc3THVGOEl3bk9RcThOMDdLMnYzRmNmSTdTQnFKWUs2Y2JUYUpTZnNQR0hrVU9rT2lsYkVXbExGVTg1TDlWWWZ6MjJLQzlCbTlnaTVFSDBrNE1Dd0JPalhPRzZrZTJRSTR5SFAw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "KMC Speciality Hospitals Q4 FY26 net profit jumps 223.5% - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Fri, 05 Jun 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYktWQzI2c1huMFYtcmQ4S3BhUTRlMUZhX1FTRE5WWFJWdGtTVTZUdUR2ZUx0Rm1wN2xmaFIyVTlmSnk0SWlOVm5SU2I5NzZhQVlPMFZrY1VJSFJtWW5LN3hLZnJhRWV3QUJ6b1JUVXNfdmY1d1U5Ynpkd0xKUVZ4dThDbVdPRE14aDlaVHlMd29ySVVfTndaSnduRjF6Tzl0eWJJX3Mta1FYT29SSkYwbUZR?oc=5",
+        "sentiment": "positive",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "JLHL Stock Price and Chart \u2014 NSE:JLHL - TradingView",
+        "source": "TradingView",
+        "published": "Fri, 29 Sep 2023 16:15:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JVXFMQ0JmS09XMXFzc1ozQ2VsdGpTZXpra25jOC15SEJseGtZQXZRRDRmUUItU3B4UE9qbHFoazBKY2JXWV9Demlxdk81Zzk4SzgwNENlQjg?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "KMC Speciality Hospitals (India) (BSE:524520) - Stock Analysis - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Sun, 03 Dec 2017 15:56:07 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ2czUmN3OS10RmwzaENyRTJHVkxjMl9TR0FJRU1jd2t1ODBIVDJJTVh1MGpodXFGZ0VRX0FVdWFPd2p2R0xEZGxNc2V5VjZodmdCcHVUSVp0eEdiZE9OYi1ZS3hCQkNMWGV4aS0xeEJ6Q3FKMWlzZ1BSem52MkdxMHdWdWVnRWFKLUJmZUkta0hnWTNyalE?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -335,30 +371,21 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "KMC Speciality Hospitals Reports Strong Q3 FY26 Performance with 33% Revenue Growth - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Sat, 28 Mar 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZjdQb216YTdMSUVhOWVieVVhLVZHVGJKYmhYTm5WV180M2ZPMjFPMVJPZG9VVUFOQjNRRm84NnpNV2R3ZVpJOWh4R3p4UEZVN0xOOGNlSzFud3luZUZoUlRTTU92MmdSb2xNSEc5ZE9MTTZKbTRzV1NCYm9OMjhNcXVWU3NsdzV0VFJpR0RfVDZTWHRPbXo2ZWRvdENZbzBxZEs2dVNwWnlXVHNrNW1jY0o0UHdadDBtMk1lUEMyNzB4OE5QVnRfZlV4Q0NzejFyWlByeDd3?oc=5",
-        "sentiment": "positive",
-        "relevance": "medium",
+        "headline": "RAINBOW Stock Price and Chart \u2014 NSE:RAINBOW - TradingView",
+        "source": "TradingView",
+        "published": "Sat, 14 May 2022 01:51:57 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtbE4za0lUb0gwZDVPRmpvV0dDOHV2SUxhVVJRMG9YWW03TEJIdEFod0RfNkJMbGNoX0xjdVM0ODNDVnJib3JET1hGNG1zZWVTTzBJNVpXZmhoRmhZ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
         "verification_status": "unverified"
       },
       {
-        "headline": "KMC Speciality Hospitals (India) (BSE:524520) - Stock Analysis - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Sun, 03 Dec 2017 15:56:07 GMT",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ2czUmN3OS10RmwzaENyRTJHVkxjMl9TR0FJRU1jd2t1ODBIVDJJTVh1MGpodXFGZ0VRX0FVdWFPd2p2R0xEZGxNc2V5VjZodmdCcHVUSVp0eEdiZE9OYi1ZS3hCQkNMWGV4aS0xeEJ6Q3FKMWlzZ1BSem52MkdxMHdWdWVnRWFKLUJmZUkta0hnWTNyalE?oc=5",
+        "headline": "KIMS Stock Price and Chart \u2014 NSE:KIMS - TradingView",
+        "source": "TradingView",
+        "published": "Mon, 28 Jun 2021 19:13:57 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JVGJBVnZsVEI0NkQxR3VuM29nTUNoX2c0a2p1ZFZWZGktMDVqTEpGTVNfYlYwZG9adXA1MElMSjBsT3h3ajFFb0pDT2NyZGl5OTlKUTZFZkw?oc=5",
         "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "KMC Speciality Hospitals (India) (524520) Balance Sheet & Financial Health Metrics - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Mon, 14 Nov 2022 15:58:21 GMT",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSk1FRWxmR3ZTeFdRZl9LRHAxbkNvd2J3eUY3OUVxYjNZTEh2dy1zWEc1WkpzRE8xMUFpMzdtUUMxZmpJTWhwWDJNUmNxcmJCSGt0V2R1em1hcXVSanB4Z1JiYTdrdG4zXzRfTGlPZUxPTTB0RkJaTXdTWnpUUjBjeHhuM1ZqbHpzOURZWmlaNjZReEtRc0NfUk8yV2Y0U2c?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
+        "relevance": "low",
         "verification_status": "unverified"
       },
       {
@@ -371,6 +398,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "INDRAMEDCO Stock Price and Chart \u2014 NSE:INDRAMEDCO - TradingView",
+        "source": "TradingView",
+        "published": "Thu, 24 Aug 2017 07:32:39 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RaFAyNlBJVmROUXAteGsxMktrN25WYlNXeWd1bFpWeS10T1F1TmRrc3RhWEhVTnVFQlo2MGhxbXlEWlZlemNkTTgweXpGczBnOVJOc25RcWcxckVleWQyeQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "KMC Speciality Hospitals (India) (BSE:524520) Stock Forecast & Analyst Predictions - Simply Wall St",
         "source": "Simply Wall St",
         "published": "Mon, 14 Nov 2022 15:58:21 GMT",
@@ -380,9 +416,18 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "ARTEMISMED Stock Price and Chart \u2014 NSE:ARTEMISMED - TradingView",
+        "source": "TradingView",
+        "published": "Mon, 27 Jan 2020 22:59:35 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3NjREdEZIdS11TVFzU2wxRUwxdGRSYW8xS3JnQi1tWGxXb3h2Y1RHejNnLU52UmFIcmxfeXd4b3l5RE5vQ3NyQ0psVkUwZ2owejhDSWJ0VFdvRDV3aGNMQg?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Healthcare stock under \u20b9100 jumps 14% after announcing 83% YoY increase in net profits - Trade Brains",
         "source": "Trade Brains",
-        "published": "Wed, 11 Feb 2026 08:00:00 GMT",
+        "published": "Wed, 11 Feb 2026 11:07:29 GMT",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVRxQjltX0xGOG5lTEFZQ0FXTXhqb21LOWUyN3AtV3VveGFBZjdZLWpmVHNxUEk4ZHdHWXRUcUQ2MV9xdE9KdUJHUmxqNHpPdnoxQXltWUlBdmNVSnlSOXB5UFdILUc3czV4Vm9uczE5aTBxV1cyM0t6M0xtc3BVdzhLdHhjZ1VCb3o3SUY1YTZIVnVkcENiZE1OSm5EbGlDaTRIY0JETTZyRFE?oc=5",
         "sentiment": "neutral",
         "relevance": "low",
@@ -398,7 +443,7 @@
         "verification_status": "unverified"
       }
     ],
-    "stored_new": 21,
+    "stored_new": 26,
     "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
     "_run_id": 1084
@@ -409,10 +454,10 @@
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 5.6% of price (>4%)",
+        "evidence": "ATR 5.5% of price (>4%)",
         "source": "computed",
-        "date": "2026-11-27",
-        "detected_at": "2026-11-27 21:54:36.408426+00:00"
+        "date": "2026-12-01",
+        "detected_at": "2026-12-01 03:30:57.520886+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -424,7 +469,7 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.0559521573394813,
+    "atr_pct_of_price": 0.05500854485141466,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1083
@@ -437,17 +482,17 @@
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 60.37501940181828,
-      "macd_histogram": 2.078331909285751,
+      "rsi_14": 58.80234883328226,
+      "macd_histogram": 1.1408435174442833,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 139.0,
-      "high": 144.25,
+      "high": 144.11,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 117.99
+    "invalidation_level": 118.55
   },
   "13_long_term_assessment": {
     "score": 62.1,
@@ -457,14 +502,14 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 129.43817762304602,
+      "ema_200_daily": 129.99998607103146,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
   "14_investment_thesis": "KMC Speciality Hospitals (India) Limited (KMCSHIL) is classified as a 'average' business with a bullish technical trend. Balanced research score 61.5/100 (fundamental 63.0, technical 60.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 22.2% (>15%): capital allocated effectively; operating margin 22.2%: pricing power evidence.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 117.99 (2x ATR under support)",
+    "Daily close below invalidation level 118.55 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -504,7 +549,7 @@
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-11-28 03:24 IST",
+    "generated_at": "2026-12-01 09:00 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-24 06:05 IST"
   }

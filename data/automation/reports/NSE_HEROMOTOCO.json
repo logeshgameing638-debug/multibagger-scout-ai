@@ -5,11 +5,11 @@
     "name": "Hero MotoCorp Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 1141122531328,
+    "market_cap": 1147327610880,
     "website": "https://www.heromotocorp.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-11-27 21:54:23.703917+00:00",
+    "generated_at": "2026-12-01 03:30:44.430046+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "success",
@@ -78,36 +78,36 @@
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 5789.0,
+      "last_close": 5701.0,
       "emas": {
-        "ema_20": 5436.083625910832,
-        "ema_50": 5339.861675993076,
-        "ema_100": 5301.640452661304,
-        "ema_200": 5266.366380854765
+        "ema_20": 5461.313756776467,
+        "ema_50": 5354.023963209034,
+        "ema_100": 5309.54856250882,
+        "ema_200": 5270.690913816809
       },
       "smas": {
-        "sma_20": 5405.275,
-        "sma_50": 5269.46,
-        "sma_100": 5308.112998046875,
-        "sma_200": 5261.718500976563
+        "sma_20": 5424.2,
+        "sma_50": 5279.05,
+        "sma_100": 5316.596997070313,
+        "sma_200": 5261.408500976562
       },
-      "rsi_14": 69.12782136819152,
+      "rsi_14": 63.66981358424587,
       "macd": {
-        "macd_line": 111.83335370559507,
-        "signal_line": 70.26116842164117,
-        "histogram": 41.5721852839539
+        "macd_line": 118.57032648564655,
+        "signal_line": 79.92300003444225,
+        "histogram": 38.64732645120429
       },
-      "adx_14": 20.00247202297623,
-      "atr_14": 145.17072354385974,
+      "adx_14": 21.24179997184789,
+      "atr_14": 145.37281471929833,
       "bollinger": {
-        "middle": 5405.275,
-        "upper": 5759.593541636722,
-        "lower": 5050.956458363277
+        "middle": 5424.2,
+        "upper": 5799.702806773722,
+        "lower": 5048.697193226278
       },
-      "volume_sma_20": 679286.05,
-      "relative_volume": 1.1242848281662783,
+      "volume_sma_20": 691224.15,
+      "relative_volume": 0.9454718849160579,
       "support": 5051.5,
-      "resistance": 5828.0,
+      "resistance": 5848.0,
       "price_structure": {
         "structure": "uptrend (higher highs, higher lows)",
         "higher_highs": true,
@@ -122,18 +122,18 @@
       "momentum_divergence": null,
       "entry_zone": {
         "low": 5051.5,
-        "high": 5124.09,
+        "high": 5124.19,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 4761.16,
-      "atr_risk_distance": 145.17072354385974,
+      "invalidation_level": 4760.75,
+      "atr_risk_distance": 145.37281471929833,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 69.12782136819152,
-      "macd_histogram": 41.5721852839539,
+      "rsi_14": 63.66981358424587,
+      "macd_histogram": 38.64732645120429,
       "breakout": false,
       "breakdown": false
     },
@@ -143,7 +143,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 5266.366380854765,
+      "ema_200_daily": 5270.690913816809,
       "price_vs_ema_200": "above"
     }
   },
@@ -156,7 +156,7 @@
     ],
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 1141122531328,
+    "market_cap": 1147327610880,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -171,13 +171,13 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 19.02553,
-      "pe_forward": 17.701187,
-      "pb": 4.874758,
-      "ev_ebitda": 14.533,
-      "ev_sales": 1.977,
-      "peg": 1.19,
-      "dividend_yield": 3.2,
+      "pe_trailing": 19.128984,
+      "pe_forward": 17.79744,
+      "pb": 4.901265,
+      "ev_ebitda": 14.619,
+      "ev_sales": 1.988,
+      "peg": 1.24,
+      "dividend_yield": 3.23,
       "industry_pe": null
     },
     "valuation_view_vs_industry": null,
@@ -201,8 +201,8 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": 0.009177890065470571,
-    "current_price": 5789.0,
+    "margin_of_safety_vs_base_case": 0.024239618459707672,
+    "current_price": 5701.0,
     "_run_id": 1054
   },
   "7_news_intelligence": {
@@ -217,10 +217,28 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "HERO MOTOCORP LIMITED Option Chain - Live HERO MOTOCORP LIMITED Option Chain Data, OI & Price - Upstox",
-        "source": "Upstox",
-        "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05QmkyRXlYM2FrR1N5OFhmMjRMMEh0cUwzdHNwQndrRHdzeDJiMXlXX2JiNkV0bXM3VUFCV2FabGhURWtnRExYTzQwbnQ3Tm92Tlc1Q0RRV29PZ1hySzFKa2NGU1o?oc=5",
+        "headline": "Hero MotoCorp (NSEI:HEROMOTOCO) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemF0bEtzdXRzc3I2b1N3bnVwRW9paTl3UzBZNzZwaEpOWFUxOFRGaHZWTmxGbWJqSk1VWnRoY3o4T2hSZkdacDJoZ1QxbmRsQ19KRGpHQ01QNXNyX1VTSVAzcTRFeXVEMU1GOEEwWUZxSDgyZzRvc0ttamptREl2MTRHT0JNMDFseUowSGcyTQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hero MotoCorp Q2 Profit Miss Sends Shares 4% Lower After Results - Multibagg AI",
+        "source": "Multibagg AI",
+        "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTlF0S0tfUlh5TjNYaXkzakpfZmMyZTdLSko0NDJDMXhHUW9LYmdoQ2hUOTI5UlFKWmFBMkNFZWxab0xjWjVUZ3hDUF9sR0dKVzdZTHBrbE5EZkNZMVNKWnA0VTdKZGtIa1ctU205aFFQdFlUbXdHeHV5OTFiTDdzX29GeFlEem9mTkRURG5jMjlrbUxVOVY3eTZPRWMtY0RiMS00?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hero Motocorp Limited (HEROMOTOCO/INR) Stock Price Prediction for 2026, 2030-2040 - Traders Union",
+        "source": "Traders Union",
+        "published": "Mon, 19 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pdkRobWJSV1RITXhvczViYVYzRElJZy1YN1FTdG82azI2WWRxclpSV3ZGdktoUE92U2tqSkZ2VEpZOGNFcVZJaEthLXVuREtkV0pRWFlPbzVwMkZTYTlVeWIxN0lVbWZxTkI1cw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -235,28 +253,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero MotoCorp Q2 Profit Miss Sends Shares 4% Lower After Results - Multibagg AI",
-        "source": "Multibagg AI",
-        "published": "Mon, 16 Nov 2026 09:00:42 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTlF0S0tfUlh5TjNYaXkzakpfZmMyZTdLSko0NDJDMXhHUW9LYmdoQ2hUOTI5UlFKWmFBMkNFZWxab0xjWjVUZ3hDUF9sR0dKVzdZTHBrbE5EZkNZMVNKWnA0VTdKZGtIa1ctU205aFFQdFlUbXdHeHV5OTFiTDdzX29GeFlEem9mTkRURG5jMjlrbUxVOVY3eTZPRWMtY0RiMS00?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Hero MotoCorp schedules investor meetings and conferences for Nov 2026 - scanx.trade",
         "source": "scanx.trade",
         "published": "Mon, 02 Nov 2026 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZlFzUHJSUzdHbExqV0RXeGxIUW12R3lfb0hxTXU4RVQxdXRMRlNtVDlZVWJueXpuYTRmV3ZNMy1ZVGJGWnFCQ2xlSUNkZTVwaG9PTlRZV1NsN1VHMjFjSWlNQnN3MW10NGVaUngwd2tIUWpuYWZkT1hOUnJKbUpxZnZlaVpFQ1ZyLVBibDVZUDJCUFRwYWtQSGFudlRCeFVZeHc3ZF8wT04wMUNGYVUyNy1wN2F2bW93LWlV?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Hero Motocorp Limited (HEROMOTOCO/INR) Stock Price Prediction for 2026, 2030-2040 - Traders Union",
-        "source": "Traders Union",
-        "published": "Mon, 19 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pdkRobWJSV1RITXhvczViYVYzRElJZy1YN1FTdG82azI2WWRxclpSV3ZGdktoUE92U2tqSkZ2VEpZOGNFcVZJaEthLXVuREtkV0pRWFlPbzVwMkZTYTlVeWIxN0lVbWZxTkI1cw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -280,12 +280,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero MotoCorp (NSE:HEROMOTOCO) Could Be A Buy For Its Upcoming Dividend - Simply Wall St",
+        "headline": "Hero MotoCorp (BSE:500182) Stock Forecast & Analyst Predictions - Simply Wall St",
         "source": "Simply Wall St",
-        "published": "Mon, 20 Jul 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVHFyWXFacENUWlg1bk5wMmxtaXJrM3ZQU0RTY0ljZUUya2ZleDdabWI4encxbl9GU0pydGhFM3ZKSG5ZWnR1UWlGS05NY204cG9BQW9BSkJKLUV5bEhtQzQxTHFBcTB1dk9iLWc4T24xLVQ5QktfZDM0NnBoUGdkWGpKYzNMNDhWS2xFOS1jRHdQRExMUzdkYzEzS0lOQmttRkw1RFIwNXFlb0ItS1pPZG1YMlRJTkU2ZmtoaWlHajdrN2tNX3Z4OHdDWkxuR1F1b0VfYjdmWkVGXy1i0gHiAUFVX3lxTE9qZENnOWhaOGFjMlduM0xiWl9aQXZKdEpDakJ2XzdQRzRNLU9jUms5aGx2SmRlazBfYlhTcjBfTGVDNW81REVtVDZPNGdmS0E5aUhWbllaOU1VMVgtaU8tSkl4U3JoVzBCUkhuNFFTd0QwUnhjZHgyU0tBYzdLUU5BVVFHc2hHTUUyTHVWTDlKWTJ1NmZOZ1k2Y0F1MFVKUEpQcXUtbjhKQWJrUm1TdWgzeGpObWJLVGE4MzczYWhMMmFISEFJUmxPNWoyd2JhQUVWUU1EY1B5WGFkX0RZeFpPUnc?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
+        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRF9vMm5fbjdNM2FHVEQxalNyNk9DZHgtUTRVbUxwNEdaN2ZNRlhiWm1DRjFtZGx4dC1UbnF2RW53RlYyUjlsY2JoZEhkUm5HeHpzY05mSTNtdW5pWEVvdHd3dXZSbVdVWjVOWW4tQVNydW96eHFZV2o0cHZfbW1mQWZUVzk2cWxjLXc?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -300,7 +300,7 @@
       {
         "headline": "Hero Motocorp Limited Stock Price Today | HEROMOTOCO/INR Live Chart & News - Traders Union",
         "source": "Traders Union",
-        "published": "Mon, 19 Oct 2026 07:00:00 GMT",
+        "published": "Thu, 18 Jun 2026 01:12:03 GMT",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tZm5PR2xjTXR1aE5tNkZGdnhjeVlvbDJJTGVudkFpWEZ2RmNkY3g3Qkh1eno0R3Y2dFBXYkF0X3ZOX2xONnU1Mlpidkg4eHMxZm9nMnVYQk5rNGtGZHY2ckNJNHpoM1VD?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
@@ -325,15 +325,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero MotoCorp's (NSE:HEROMOTOCO) Strong Earnings Are Of Good Quality - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Wed, 13 May 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYnVjMnFlN0U0OFJibEFFdTN4R3FlSHlMQ1pYQmpPT3Rhd0xOS3RmOHVsdnpDZXdYVUo5SnFyTVFxQ2RlS0t3bEFjVnFiRzBJNktNUENUYl9LNy1zaFB6ZXQ1MWlKTjUwZjlDN0lzbmNmNWJhRExYVHJsTHBRWEs3a0ZLc0ZkSjlkMEJla3RQUGwxenBXaThvVERfd2Y5YTRSdlkzSFQyTk4tcVY2M1BvSDhfUjV5bjZVVnlLOFhmSVNpRmtnb0hXSmdXTUpFZFF1eUFUS0pUemZ0ZG9zRlHSAeMBQVVfeXFMTWc4RVBKMllORzM0Zy1fTDZxUktDejJfTkJJZ1ZUV2VZc05sWDJzaWlMb2N1SGlBMGRIaGFHQXh1cUtoS3pwS205clRPRW1KZ1JvMnp2NHpzTnFLMF9DTjJaYlBpLThudXhTSzcxb2dSMUZheDVDcnZabWl3ci1rNW9YcDVVX0R2Ynp6ZTdJQ1RhVG11Uzc1S24zay1jdnFVSENfeUdTVGQ0cy15dHdTYU9nczhlOHdwRU1IZFdlbkRGT2F0X0Q1OFhyOWxjX3RGTnpCTUlVVzItUWVuSjJhNkZKYVk?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Hero MotoCorp Ltd. Allots 3,161 Equity Shares Under Employee Incentive Scheme 2014 - scanx.trade",
         "source": "scanx.trade",
         "published": "Mon, 04 May 2026 06:26:53 GMT",
@@ -343,11 +334,29 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero MotoCorp Share Price Rise 1.23% On Dividend KYC Disclosure - HDFC Sky",
-        "source": "HDFC Sky",
-        "published": "Wed, 18 Mar 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DRkFHd3RMYy1OQVVlZzlib3Y3bU5adXA3NVBoVy1JUWUyczdidi03OFJBeVY4YkJrT2MwY1JmVHpSb3U3c2d1aGsxRFRoSTVHYzN4R1FfTHk4Tm5hZm42b2o4WUN6MzFib0lZUEJMOWlWLXZlWXZv?oc=5",
+        "headline": "Hero MotoCorp (NSE:HEROMOTOCO) Could Be A Buy For Its Upcoming Dividend - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Mon, 20 Jul 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVHFyWXFacENUWlg1bk5wMmxtaXJrM3ZQU0RTY0ljZUUya2ZleDdabWI4encxbl9GU0pydGhFM3ZKSG5ZWnR1UWlGS05NY204cG9BQW9BSkJKLUV5bEhtQzQxTHFBcTB1dk9iLWc4T24xLVQ5QktfZDM0NnBoUGdkWGpKYzNMNDhWS2xFOS1jRHdQRExMUzdkYzEzS0lOQmttRkw1RFIwNXFlb0ItS1pPZG1YMlRJTkU2ZmtoaWlHajdrN2tNX3Z4OHdDWkxuR1F1b0VfYjdmWkVGXy1i0gHiAUFVX3lxTE9qZENnOWhaOGFjMlduM0xiWl9aQXZKdEpDakJ2XzdQRzRNLU9jUms5aGx2SmRlazBfYlhTcjBfTGVDNW81REVtVDZPNGdmS0E5aUhWbllaOU1VMVgtaU8tSkl4U3JoVzBCUkhuNFFTd0QwUnhjZHgyU0tBYzdLUU5BVVFHc2hHTUUyTHVWTDlKWTJ1NmZOZ1k2Y0F1MFVKUEpQcXUtbjhKQWJrUm1TdWgzeGpObWJLVGE4MzczYWhMMmFISEFJUmxPNWoyd2JhQUVWUU1EY1B5WGFkX0RZeFpPUnc?oc=5",
         "sentiment": "positive",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hero MotoCorp appoints Srihari Mulgund as chief strategy officer - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Sun, 16 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMEJtMFhmRXBQV0syQUV5NEljQ3EyUTdQNlRCUGJibzVidnRRdmE1OGxHdjcxMUloVFAyQVdHRWdabUVqNlppNkFxZ0hOSWxTOG5DaWRrOTJ3ME5LMDlDOHZGcEtLSVhOZXlWYkhiaEpsLWRDZ0xjMEttUkpUVTM4ZXFLbElqZ194djloOXFLZUJhZEdDNjJ4b1M5bDhobEwtUXlEODVMVG1fQ08wMjhuRzFUZEluXy04dlE?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hero MotoCorp's (NSE:HEROMOTOCO) Strong Earnings Are Of Good Quality - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Wed, 13 May 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYnVjMnFlN0U0OFJibEFFdTN4R3FlSHlMQ1pYQmpPT3Rhd0xOS3RmOHVsdnpDZXdYVUo5SnFyTVFxQ2RlS0t3bEFjVnFiRzBJNktNUENUYl9LNy1zaFB6ZXQ1MWlKTjUwZjlDN0lzbmNmNWJhRExYVHJsTHBRWEs3a0ZLc0ZkSjlkMEJla3RQUGwxenBXaThvVERfd2Y5YTRSdlkzSFQyTk4tcVY2M1BvSDhfUjV5bjZVVnlLOFhmSVNpRmtnb0hXSmdXTUpFZFF1eUFUS0pUemZ0ZG9zRlHSAeMBQVVfeXFMTWc4RVBKMllORzM0Zy1fTDZxUktDejJfTkJJZ1ZUV2VZc05sWDJzaWlMb2N1SGlBMGRIaGFHQXh1cUtoS3pwS205clRPRW1KZ1JvMnp2NHpzTnFLMF9DTjJaYlBpLThudXhTSzcxb2dSMUZheDVDcnZabWl3ci1rNW9YcDVVX0R2Ynp6ZTdJQ1RhVG11Uzc1S24zay1jdnFVSENfeUdTVGQ0cy15dHdTYU9nczhlOHdwRU1IZFdlbkRGT2F0X0Q1OFhyOWxjX3RGTnpCTUlVVzItUWVuSjJhNkZKYVk?oc=5",
+        "sentiment": "neutral",
         "relevance": "high",
         "verification_status": "unverified"
       },
@@ -370,10 +379,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero MotoCorp to host investor conference in Mumbai on Aug 18 - scanx.trade",
+        "headline": "Hero MotoCorp appoints Suresh Kumar P as chief digital officer - scanx.trade",
         "source": "scanx.trade",
-        "published": "Tue, 18 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUklYRDlrOUl4ZkFadGZSQ08wZ2loM0plR212bWtSaW9vbEJLOVlSMGpQa05DYXVia2w5MHFaRENRM3NLdDdmYzl6X2VvTDgzWVd3WmdGMXNYaE9kNTk5cUFnT2xNMGFNTXRQdkJ0YlVMYTRGT2NXZ2tqNFctZTFPcHJXV0pWN1JnTUZfdUJoai05UDdrRXFjSGxRcVZqQTM0cG8xNkR2VGdRejBfNFE?oc=5",
+        "published": "Mon, 31 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTGlTUEVrRUgtcVJxdWRjNV9KNE9mYU5SNDgwcEFvZXZCSzNsYzI4bXAzZlRYZXdXZ19sOUdCZWtmNUpvSm41WHhLUDVCeFJxcTdJbFBLNkQxYXNuMGFiLTItUHItNmNkdkRuZ0JUTm8waTNWclk1YVF4X0dJZ1NQNFlaWEZBQURlNUVBMmhSS0pzaF82XzJET0NLVGNKekt5RlZIMHdPcFVhUHVQUUc2SXpqT0tnS2c?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -388,6 +397,33 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Hero MotoCorp to host investor conference in Mumbai on Aug 18 - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Tue, 18 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUklYRDlrOUl4ZkFadGZSQ08wZ2loM0plR212bWtSaW9vbEJLOVlSMGpQa05DYXVia2w5MHFaRENRM3NLdDdmYzl6X2VvTDgzWVd3WmdGMXNYaE9kNTk5cUFnT2xNMGFNTXRQdkJ0YlVMYTRGT2NXZ2tqNFctZTFPcHJXV0pWN1JnTUZfdUJoai05UDdrRXFjSGxRcVZqQTM0cG8xNkR2VGdRejBfNFE?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hero MotoCorp Q1 Results: Standalone PAT rises 29% YoY to \u20b91,454 crore - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGhtMV9mVHBMMVNKdHIzRVlhM0c1MHlJTGRQT2NjRk03UGc0bmlTczhrakoxcTc4ck9GVHVybjJhNkItbFgtRTFuenFUQjlCYWN5YXRNX1BTOTR6N1JCOE5mTTFRS1JnYUZ2VUxvNGgzTWV6SW5sQ2doczJ1VWdWNlNmbzFoWnZSWldLNU9YMWxjWFZfMFkzZ0lpWW1jT1YxekdiRnRvcUZiZzNDZnBNUGExcHNWSmU3MnpsVk5wa0Ytdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hero MotoCorp Share Price Rise 1.23% On Dividend KYC Disclosure - HDFC Sky",
+        "source": "HDFC Sky",
+        "published": "Wed, 18 Mar 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DRkFHd3RMYy1OQVVlZzlib3Y3bU5adXA3NVBoVy1JUWUyczdidi03OFJBeVY4YkJrT2MwY1JmVHpSb3U3c2d1aGsxRFRoSTVHYzN4R1FfTHk4Tm5hZm42b2o4WUN6MzFib0lZUEJMOWlWLXZlWXZv?oc=5",
+        "sentiment": "positive",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Rs 1,758 Crore Investment: This Large-Cap Auto Stock Raises Stake in Ather Energy to 32.8%; Check Details - Dalal Street Investment Journal",
         "source": "Dalal Street Investment Journal",
         "published": "Fri, 28 Aug 2026 07:00:00 GMT",
@@ -397,66 +433,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero MotoCorp appoints Suresh Kumar P as chief digital officer - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Mon, 31 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTGlTUEVrRUgtcVJxdWRjNV9KNE9mYU5SNDgwcEFvZXZCSzNsYzI4bXAzZlRYZXdXZ19sOUdCZWtmNUpvSm41WHhLUDVCeFJxcTdJbFBLNkQxYXNuMGFiLTItUHItNmNkdkRuZ0JUTm8waTNWclk1YVF4X0dJZ1NQNFlaWEZBQURlNUVBMmhSS0pzaF82XzJET0NLVGNKekt5RlZIMHdPcFVhUHVQUUc2SXpqT0tnS2c?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Unpleasant Surprises Could Be In Store For Hero MotoCorp Limited's (NSE:HEROMOTOCO) Shares - Simply Wall St",
         "source": "Simply Wall St",
         "published": "Tue, 03 Feb 2026 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVWM0UTFTMjYwS0FGUUxfYllkM2c0d050N2lSM04taWZQYWpDT3pTVlNxalpvckt1VklkNl9hX0w0N2NFcE9wQnFQdjhoVm9Lem5iaWlwQjVKRFBkMHB0LTFRX1JNTm5WYlhKZ2tHUVladEFzYzRtWTV3WUxPOG95RFFyNnF0NXVyUVp1cng2WDBIdFlGc2ZEZXdaVnpTaDZfM3NRRUVVemVWYktyd09ZZkkxSDNod3o0RVNZc1N5elM4YTlwMXpYTWhDRV9CSU1RMXhRS2pielFXOFV5WmfSAeMBQVVfeXFMT05zUjA2eE9yZkpWX0pQUWpvQXZhT2VZWlF1M015M1FjNXFEVE1MQ2dNSVlaTTN0d184eG9CamJxMEpfVXBpX0NoSFBlR3dNSEhhei1aQk8tSWRndlRLZndjdWNLU0pQLU9lLThOcEhlUFNxQ25ORnd5QTZka0pLSXVHald3Szl1Z0R1dG5JSWNtalZESDFqTFlKdjRudXJtWEVYOVJGcUxsY2xuRFpVYXdwWjRiRE5RRFZwQWlSVk9lRUNuNXVIT1dMLU9oWDFDZDJEeEpMLUg4SmV6aFQyQ0o3Umc?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Hero MotoCorp Invests Rs. 210 Crore in Euler Motors, Stake Rises to 36.67% - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Wed, 01 Apr 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWWN1WjFjSjdyaVZuX0p1Y2FVX1FQVG5WcXQwSFpyNFkzR0luTzgzZlJoSWhLbWp5cmY3SWhYX0NjZEIxWmU5OG5YTWZ6ckxDTHc2UFNYOERJR1ZlQnhfX0R0Z0N1MnYzOUxjZzlKX25XeUZ3SVo0Szl4WmhwQXltdFZfcUdTTlA5czFvT1o4QjFEXzBOWEJ5SnBKQXJTQ2lERVJtMjBTVlhjQ2tpU3plR2ItbS1lQ2Q3cks1ZnpxeXZBN0h2bkdXN3BuTDFHU21EaHNHNE01NFg?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Is Hero MotoCorp Limited's (NSE:HEROMOTOCO) Recent Stock Performance Influenced By Its Financials In Any Way? - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Fri, 19 Dec 2025 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYWxwOGRaV09YTkp1YzROVkdla3Z1TmRRMU9NaUFkYTFtLVhrX1VKakxLZ0JUcnZtYW5TaGtEREFMeWZtaGY0aDFnVk1LamVOV1FpSVprTnNGbGY4SlJiWDBxakFWLTMwWUs0YkhWbm9zYks3cWRYLVdvSXhqakhOeGQxU0FpVG9QWURZNmlGcG1sMTVIU2lpeTVxeXRQODVmc2hXUGFQUmU3YjJ5TGtEdWlVNDNQYjVZWHVyNWJzVUNxbGV5eWNUS0FHcnpvSHhBVkVSVkJ1X29IdEswWGUtbtIB5gFBVV95cUxQRlU3bzlvNU5mN2tKcjdvUjVTR19sU1FjN2owNE5hN2VhQXhweXpieV9DZ3YzTENxOFdBUms0cUJzemtiSVNPcENYSUNoY0N5Z1Y1NVZwSkJZQmloejhVWnRNUm50cExtRUxNRDlPVmFGczBiNkxWVnlIV2xPQURxTXVDVkMzZ3M2VFhWTG5EcjIzdTNkTkFpR3BXQ1VmMVJIU3UwRzZYZGF0ZzdoLUlqSFYweFBUS2RSMVl4NjZUTjc1U0xrOXhvNXlWYlpIdDNWdDdOSUxuWEFNRHdDT3dFZGtpZllLdw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Hero MotoCorp Ltd Share Price Today NSE/BSE Charts - Alice Blue",
-        "source": "Alice Blue",
-        "published": "Sun, 30 Aug 2026 16:24:37 GMT",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ReGt5RFFqUGFZWnZuMmRFMHpvUDNBSXdILXdGNFhRNGt2MHVuMHpYbGs5Q0ZXbmRLVnpNYmpMN1haSTd6LVdoRU52ZVRvNkljSjJjRmF5RnM0WC1hVHFtSm9xR1NlcXZEaFlfbFNHakM?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Investors in Hero MotoCorp (NSE:HEROMOTOCO) have seen stellar returns of 129% over the past three years - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Mon, 19 Jan 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORTNzendxZlpMTERjVEJlajBYYXpJRXNJRWpXMkZ1cGQzZnVGNFRHc2tNZ0lnUTg2X3AwQms3RmFrTGI0QTBPaVJ2SWFzMC14ZG1tbV9COTFIUTc0VFczLXFHMHU1Y3BCelZDTkhjclBFbWVVVEpkQ1VPdU5PRzZxT1hENWxTOHFzam5XUjZmd1FoZDgxcklfamd3YW9LTlpicEg1NWZaYWd0S0U3OHpRRW04YlpRN04zMU8yZThVRkxVZDBIWkdhRnhQUHZfU1RuZlUxREJhMEVMYXFkQkHSAeMBQVVfeXFMTlBCdjAxOWQ1Wi1sRTFCWGYwc25WSlhhTzVhYThLOW1aUDF6WURiQ19MbnVpTzBpZXB4cFFqOWpOTXRwSjV0N2paQkJzUnpkR0FaYXFKSExZNXVZSkxJQ1k3OHM5WkJHT3FNX2YyRDRCcW80aFU0R0tSYzhTS0FzTGE5ZzVRMGxHei1EdFJqT3dkRzZ1WEt4eF91dG9aSGl5VzN5emtBYzQ0OGRFaG1TTjlheEJLM3JSQ25MSXh2TXNhS1lVbjNPS3RTYlgwZmJzWFNIUmJneDBmWnNSenJUSGsya0k?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Hero MotoCorp (NSE:HEROMOTOCO) Has Announced That It Will Be Increasing Its Dividend To \u20b9110.00 - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Mon, 09 Feb 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMVdTeDJjQkNYajVVOHpEUFAxbldMYUp4WUVvT0JWQm5PWi1uY21namplZzZaUXBmaG5LcjB1aDJiTjM0UDhEbEt0TXd4clEyNDhJSXFaOXlfN0Y4OU1SdHpfZzR3VXJiQUtWZzRGMExaV3ppNEstNHhHV2IzQXRDQWVvZUktN1VlQ2ZreDFoS2FZV29xLXY1Tkxnc2EyMmFrRmhRZjFadEY2QzdIV2dXaEFxTWxmNUNBUm10eXFNcTVRSzBvN3JJY1hHZzUwd2oxQU9HQ1BEb2pGZ2ZQMEp6UdIB5gFBVV95cUxQdTRXOEdrZ1J3TEo2TmVQa0o1VXVHbmFKcVNXRE5pWGNrb3N1QkF3RUthZ1psVWVKUm1uQXFFcGZ2ejZCU2FsTEMzNm92TlkyZW00Wk9LUGNMM1lhVEgwX3ltNmduWUp5OWFaSTFxN19QX3M1THpUVXVCZnl2cmx1UnRoUE94LU5ZMFpiSlh6Zy0wYzkwT3E0OFdURG83eVJXT3p2OVl6U1FnQXVqUTAzZWpMV3haeGlCdG9IR3FIcWNmVG9LX05BaHNXcFZiQ01GS3gyV0hZR2tZd0pUUzJVRlhQcm0tQQ?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -541,15 +523,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero MotoCorp Limited (HEROMOTOCO.NS) stock historical prices and data - Yahoo Finance UK",
-        "source": "Yahoo Finance UK",
-        "published": "Fri, 07 Jul 2017 08:43:06 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyV3hQR2ctdnlLaEFXZXgzOG9kT0tMS01qeEdqWTF2RkJobDQ3SFZzQWJZZ2djWks2dXgydG5BX3dGa1VzR2MtbzhmaWVZOWVNbm8xRkk1ZS1MNlNrcF80NUg0ZVduZ2hM?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Hero MotoCorp shares surge sharply today. Check what's driving the rally - India Today",
         "source": "India Today",
         "published": "Fri, 02 Jun 2023 07:00:00 GMT",
@@ -559,10 +532,37 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "HERO MOTOCORP LIMITED Option Chain - Live HERO MOTOCORP LIMITED Option Chain Data, OI & Price - Upstox",
+        "source": "Upstox",
+        "published": "Fri, 19 Aug 2022 10:12:28 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05QmkyRXlYM2FrR1N5OFhmMjRMMEh0cUwzdHNwQndrRHdzeDJiMXlXX2JiNkV0bXM3VUFCV2FabGhURWtnRExYTzQwbnQ3Tm92Tlc1Q0RRV29PZ1hySzFKa2NGU1o?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Hero MotoCorp Limited (HEROMOTOCO.BO) stock price, news, quote and history - Yahoo Finance Australia",
         "source": "Yahoo Finance Australia",
         "published": "Wed, 21 Feb 2018 18:38:09 GMT",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwNmRxWFByYS1ra2tDMTRnc1lzcnh2aF9IYmF5MV91bkJYSFhQQ1FEZGhDQnB5bnRFTEM1SkFiZDFEdEFHQXplWXA2R0oxSjFrTE8wSmVEQTNlMld4U0E?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hero MotoCorp vs TVS Motor: Which Stock Rides Ahead? - Alice Blue",
+        "source": "Alice Blue",
+        "published": "Tue, 21 Jan 2025 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFhuZmUtX0pjdHFvXzlLOUh1ZGNJMnV3M2ZxZkw4NHNNVkg3aVMxbUNUcEVXUWhOck9TWVN0R1lVSnVna1JPX1ptb1hCYW8xZnhCcElYRG83RG81enZ4Q0oxTElsMFJGTEg1aG04WEZaTGdxNm84LXROZTUzd2cxQ3ozM1NqeG56WDdUMnQ1UDkteXZUZDNlTmJGLVJfcHc?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hero MotoCorp Share Price In Focus As Harshavardhan Chitale Named New CEO | Stock Market Today - Samco",
+        "source": "Samco",
+        "published": "Mon, 08 Sep 2025 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUjhadHNxRUp6SWZOaFk2WlVfRTdBSkpkV1hiWHBtTTZyXzZnS0xPd3JjbWNSRlZBVDFvbUJaLXFPOHdsWmlnM1ZpQXlLSy1RbHVZWmlTM19aQUNtUk1JSlYwRThqVFV0U1A0RWk0VXM2b3ZmS2wybzgtRVItbW9PVkRVVjU3czQwNW51YlVubGxQTWV5TjM4Vk4zbmtCN3hHMWZQZzlzMkFVak9mTXFodVZLbUZqRUprVUZYM2ZGUWZ0V3VweDZQcFhVTlNLN2pI?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -585,47 +585,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.00039468361604168284,
-    "atr_pct_of_price": 0.02507699491170491,
+    "atr_pct_of_price": 0.02549952898075747,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1055
   },
   "9_fundamental_score": 66.0,
-  "10_technical_score": 66.0,
+  "10_technical_score": 61.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 66.0,
+    "score": 62.5,
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 69.12782136819152,
-      "macd_histogram": 41.5721852839539,
+      "rsi_14": 63.66981358424587,
+      "macd_histogram": 38.64732645120429,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 5051.5,
-      "high": 5124.09,
+      "high": 5124.19,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 4761.16
+    "invalidation_level": 4760.75
   },
   "13_long_term_assessment": {
-    "score": 66.0,
+    "score": 64.5,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 5266.366380854765,
+      "ema_200_daily": 5270.690913816809,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "Hero MotoCorp Limited (HEROMOTOCO) is classified as a 'average' business with a bullish technical trend. Balanced research score 66.0/100 (fundamental 66.0, technical 66.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 26.6% (>15%): capital allocated effectively.",
+  "14_investment_thesis": "Hero MotoCorp Limited (HEROMOTOCO) is classified as a 'average' business with a bullish technical trend. Balanced research score 63.5/100 (fundamental 66.0, technical 61.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 26.6% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 4761.16 (2x ATR under support)",
+    "Daily close below invalidation level 4760.75 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -655,17 +655,17 @@
     "rss_news (headlines, unverified)"
   ],
   "labels": [
-    "strong_technical_trend"
+    "neutral"
   ],
   "combined_scores": {
-    "long_term": 66.0,
-    "short_term": 66.0,
-    "balanced": 66.0,
+    "long_term": 64.5,
+    "short_term": 62.5,
+    "balanced": 63.5,
     "risk_score_higher_is_worse": 0
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-11-28 03:24 IST",
+    "generated_at": "2026-12-01 09:00 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-27 03:32 IST"
   }

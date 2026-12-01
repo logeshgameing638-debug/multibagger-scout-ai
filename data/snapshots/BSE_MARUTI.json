@@ -1,7 +1,7 @@
 {
   "symbol": "MARUTI",
   "exchange": "BSE",
-  "updated_at": "2026-11-28 03:22 IST",
+  "updated_at": "2026-12-01 08:51 IST",
   "status": "complete",
   "agent_statuses": {
     "fundamental": "success",
@@ -73,7 +73,7 @@
         "points": 3,
         "max": 10,
         "detail": [
-          "P/E 32.2 (no industry benchmark): value 32.2 vs threshold 40"
+          "P/E 32.9 (no industry benchmark): value 32.9 vs threshold 40"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 15.0,
         "max": 15,
         "detail": [
-          "RSI 74: 7/7 (value 73.8 vs threshold 55)",
+          "RSI 67: 7/7 (value 67.2 vs threshold 55)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.5 below all bands"
+          "relative volume: value 0.618 below all bands"
         ]
       },
       "price_structure": {
@@ -204,10 +204,10 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 73.76415102760788,
+    "rsi_14": 67.18228339042653,
     "breakout": false,
     "breakdown": false,
-    "support": 11199.0498046875,
+    "support": 11100.0498046875,
     "resistance": 14317.25,
     "trend": "sideways"
   }

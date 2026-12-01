@@ -1,7 +1,7 @@
 {
   "symbol": "RKFORGE",
   "exchange": "BSE",
-  "updated_at": "2026-11-28 03:24 IST",
+  "updated_at": "2026-12-01 08:53 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "success",
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 76.9 (no industry benchmark): value 76.9 below all bands"
+          "P/E 78.0 (no industry benchmark): value 78 below all bands"
         ]
       },
       "industry_growth": {

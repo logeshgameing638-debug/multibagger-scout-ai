@@ -5,11 +5,11 @@
     "name": "Kovai Medical Center and Hospital Limited",
     "sector": "Healthcare",
     "industry": "Medical Care Facilities",
-    "market_cap": 71932788736,
+    "market_cap": 73771089920,
     "website": "https://www.kmchhospitals.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-11-27 21:54:46.261904+00:00",
+    "generated_at": "2026-12-01 03:31:10.715990+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "success",
@@ -71,40 +71,40 @@
       "2026-06-30",
       "2026-09-30"
     ],
-    "_run_id": 1100
+    "_run_id": 1107
   },
   "4_technical_analysis": {
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 6652.4501953125,
+      "last_close": 6573.85009765625,
       "emas": {
-        "ema_20": 6337.792994487983,
-        "ema_50": 6152.606061810518,
-        "ema_100": 6029.312776018527,
-        "ema_200": 5909.048284751051
+        "ema_20": 6360.2746233611515,
+        "ema_50": 6169.125435765253,
+        "ema_100": 6040.095693278471,
+        "ema_200": 5915.663181976625
       },
       "smas": {
-        "sma_20": 6245.907543945313,
-        "sma_50": 6091.42302734375,
-        "sma_100": 6034.988012695312,
-        "sma_200": 5747.665998535156
+        "sma_20": 6278.450048828125,
+        "sma_50": 6098.824033203125,
+        "sma_100": 6040.311513671875,
+        "sma_200": 5753.4275
       },
-      "rsi_14": 68.13500799429775,
+      "rsi_14": 63.42338001013692,
       "macd": {
-        "macd_line": 184.5841792454794,
-        "signal_line": 139.05877056035354,
-        "histogram": 45.52540868512585
+        "macd_line": 179.87182239479625,
+        "signal_line": 147.22138092724208,
+        "histogram": 32.650441467554174
       },
-      "adx_14": 32.26408790796957,
-      "atr_14": 182.1123799058278,
+      "adx_14": 32.86726425870702,
+      "atr_14": 180.66507403085797,
       "bollinger": {
-        "middle": 6245.907543945313,
-        "upper": 6899.429184034905,
-        "lower": 5592.38590385572
+        "middle": 6278.450048828125,
+        "upper": 6929.081609362687,
+        "lower": 5627.818488293562
       },
-      "volume_sma_20": 922.3,
-      "relative_volume": 0.9042610864143988,
+      "volume_sma_20": 941.95,
+      "relative_volume": 0.6932427411221402,
       "support": 5710.60009765625,
       "resistance": 6808.60009765625,
       "price_structure": {
@@ -121,18 +121,18 @@
       "momentum_divergence": null,
       "entry_zone": {
         "low": 5710.6,
-        "high": 5801.66,
+        "high": 5800.93,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 5346.38,
-      "atr_risk_distance": 182.1123799058278,
+      "invalidation_level": 5349.27,
+      "atr_risk_distance": 180.66507403085797,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 68.13500799429775,
-      "macd_histogram": 45.52540868512585,
+      "rsi_14": 63.42338001013692,
+      "macd_histogram": 32.650441467554174,
       "breakout": false,
       "breakdown": false
     },
@@ -142,7 +142,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 5909.048284751051,
+      "ema_200_daily": 5915.663181976625,
       "price_vs_ema_200": "above"
     }
   },
@@ -156,7 +156,7 @@
     ],
     "sector": "Healthcare",
     "industry": "Medical Care Facilities",
-    "market_cap": 71932788736,
+    "market_cap": 73771089920,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -167,16 +167,16 @@
       "expansion projects / order book",
       "management quality and corporate governance depth"
     ],
-    "_run_id": 1102
+    "_run_id": 1109
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 26.566378,
-      "pe_forward": 99.37793,
-      "pb": 4.95446,
-      "ev_ebitda": 14.821,
-      "ev_sales": 4.18,
-      "peg": 1.31,
+      "pe_trailing": 27.570646,
+      "pe_forward": 101.91761,
+      "pb": 5.081075,
+      "ev_ebitda": 15.198,
+      "ev_sales": 4.287,
+      "peg": 1.32,
       "dividend_yield": 0.23,
       "industry_pe": null
     },
@@ -201,9 +201,9 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -3.0868548790670007,
-    "current_price": 6652.4501953125,
-    "_run_id": 1103
+    "margin_of_safety_vs_base_case": -3.0385678294581315,
+    "current_price": 6573.85009765625,
+    "_run_id": 1110
   },
   "7_news_intelligence": {
     "items": [
@@ -226,19 +226,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Kovai Medical Center & Hospital Ltd Share Price Today NSE/BSE Charts - Alice Blue",
-        "source": "Alice Blue",
-        "published": "Fri, 04 Sep 2026 18:29:12 GMT",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQejRjUUsyVGxlTU80X0RUbFBPN29NVzJXNVRLdzVIbHRCNG15b1ZxNEl6ZHMzU3JnZllJVThWV2hQQ1dpdm9va0FleUFfTWFwMEt6YlFBUlJkQWNvbmdOUjVJQWg0Tm9hbHVQX2Y3bFoyOE5jVWJNUXBGbURRNWJOUl9GbThBUQ?oc=5",
+        "headline": "Kovai Medical Center Hospital schedules 40th AGM for August 26 - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Thu, 30 Jul 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ2xrdWZ1cXA3Um1aSUgzMzRJQWdldnlPRGJ2d0FaTTJYZGFBYUl4cUFKMzM1UnVMRnhNZHBiVnNULTEzTzlCRXY4ZG0tS1VaVEZna0dqZkhoQk1XTDBFVXYxVVp1d1lQdlQ0Um1OUkkwRUo5Rms1aFNKY3BmeVpjcEpvREVSejRrR3NmWmItMzd1SnhwaWRNRk1Bd0h6TVJSTmFjcThKaDBxZWFXWV9lX3ZhRnNJcUs3UERF?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Kovai Medical Center Hospital schedules 40th AGM for August 26 - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ2xrdWZ1cXA3Um1aSUgzMzRJQWdldnlPRGJ2d0FaTTJYZGFBYUl4cUFKMzM1UnVMRnhNZHBiVnNULTEzTzlCRXY4ZG0tS1VaVEZna0dqZkhoQk1XTDBFVXYxVVp1d1lQdlQ0Um1OUkkwRUo5Rms1aFNKY3BmeVpjcEpvREVSejRrR3NmWmItMzd1SnhwaWRNRk1Bd0h6TVJSTmFjcThKaDBxZWFXWV9lX3ZhRnNJcUs3UERF?oc=5",
+        "headline": "Kovai Medical Center & Hospital Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+        "source": "Alice Blue",
+        "published": "Fri, 04 Sep 2026 18:29:12 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQejRjUUsyVGxlTU80X0RUbFBPN29NVzJXNVRLdzVIbHRCNG15b1ZxNEl6ZHMzU3JnZllJVThWV2hQQ1dpdm9va0FleUFfTWFwMEt6YlFBUlJkQWNvbmdOUjVJQWg0Tm9hbHVQX2Y3bFoyOE5jVWJNUXBGbURRNWJOUl9GbThBUQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -271,24 +271,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Kovai Medical Center and Hospital (BSE:523323) Stock Price - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Tue, 29 Jul 2025 00:44:44 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52LTFEVlFpM0xZRktJQTh3ZWpJaEU0TEIyQWpzQllvd2Vqdko3SHVMZUd3S05udUN0eXowNFZ4SEREZ0JwYWNKWGNfUFVBaEE?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Kovai Medical FY26 Results: PAT rises 17% YoY - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Tue, 28 Jul 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUS1XRjZLRUNVZUxab0g2VFc3YWlsTEpING01ZlkzaEpreG5VbnBYb0xfSjhDN05PbTY5UE80d0hEekc1akdvcTFQRW9RbGFRWE5DLTBZcndtdGR2dVRkU1FwVmVaeGYzaUM5NnJLZVFEU01SQThSempyZUtIc3B2c2ZQNG1lc0RZMjU0U3dSemRSRU5tQXE2SElvakFjcm56SHc?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Kovai Medical Center and Hospital Limited Schedules Board Meeting for May 22, 2026 to Review FY26 Financial Results - scanx.trade",
         "source": "scanx.trade",
         "published": "Sat, 25 Apr 2026 07:00:00 GMT",
@@ -307,19 +289,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Kovai Medical Center receives \u20b92.01 crore customs order for duty non-compliance - scanx.trade",
+        "headline": "Kovai Medical FY26 Results: PAT rises 17% YoY - scanx.trade",
         "source": "scanx.trade",
-        "published": "Wed, 28 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS1dNVUg5UElsMlRIcU1VZXJBWk5yWkt3T013R01wcDREQlF3WE5tTk92aHVxNG1pMzkwWnlTNVprS3had01vUjlIT2RvYVFfYWdhSWZIc2pSaGVCUGx0N0pHcGRuN3JKOGlhdU9BejBqbGNXSWNKUmFEWXRuOXp5LWhVYlgzWFRfd3dTZ3cyZVFGVHR0M0xMVl9qcVhSU0JTQWE1UHNmQkctci0xSVVMcWt6ZGREQXdTNFNjOA?oc=5",
+        "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUS1XRjZLRUNVZUxab0g2VFc3YWlsTEpING01ZlkzaEpreG5VbnBYb0xfSjhDN05PbTY5UE80d0hEekc1akdvcTFQRW9RbGFRWE5DLTBZcndtdGR2dVRkU1FwVmVaeGYzaUM5NnJLZVFEU01SQThSempyZUtIc3B2c2ZQNG1lc0RZMjU0U3dSemRSRU5tQXE2SElvakFjcm56SHc?oc=5",
         "sentiment": "neutral",
         "relevance": "high",
         "verification_status": "unverified"
       },
       {
-        "headline": "Kovai Medical Center AGM passes all resolutions with 99.9% support - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Wed, 26 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUN6d0dDM1ctMGl3Y3ZTR2hFcEVRZUJtS0thY2s1R2JlWXM5bEVFZHo1bEhJeG95bE1JeTNiWTNtSEt4aVZDUmt4dEpCR0RRTUx1Wmt3VDAzMHZuQkFfdFlsZW5tNmZNdFE5Z25kVkdnWHllR1N0ZkdKNDRxVkZVUzlNTFRjSFVCZjNMYjNIemhTQTN5ejlQbkZVUVRRME1sSUg0OEpqM1lDSU0tcUtrU1BZV19Cdw?oc=5",
+        "headline": "Kovai Medical Center and Hospital (523323) Balance Sheet & Financial Health Metrics - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Thu, 11 Aug 2022 15:35:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2xhbFAwMmZTTzhoMXBla2IwbWVnLUROV0U3MmVvOGJFR3RBSkx3WV9MTUotODFHZ1lfekU4bk93NGZXUXBwRWJhUFVmMURpM2lRZ050MWQ4WXRxQnNFU0tJcTFrR0I4clFINkVJZ2ZOTmh0Q1ZwWEtJdWExSHRLTHNNYlhacEp1TWNCVnI0eEVqQU5HZHd1QmFhS3IyYlJPQ0RB?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -343,10 +325,28 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "KMCH Approves Slump Sale of Allied Health Sciences Division for \u20b984.54 Lakhs - scanx.trade",
+        "headline": "Kovai Medical Center receives \u20b92.01 crore customs order for duty non-compliance - scanx.trade",
         "source": "scanx.trade",
-        "published": "Mon, 11 May 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaTYzRDlETndBMEs3QWttOFd6aUU5NDVEbGE2blQydFJfZTFwaDFSOW5JeGZwQjlleHBEWmtQZ3A1NWI2TkdHc0FVUkUwcXkxSU82YW1iaVJzeC0wWGQtRUI4d0hDQ3VnMXY1dFBZTlB6Y0FjLXdUYnpOTHFGbkc4dlU0enVaRlBvRUF5dUZJMEhiWVNWYU9lbnJxVkV1dTdzWTJQcWF6SmtHZjQxM1ZBYm9OZkZBSTRVUV82Sm5zZWNNSWFLZFFXeEZZRHhwdEF6dHhEUjdnMWx1WkhBWTdqQnNHcTBHNC1hM2wtNnFvNlM4ekFZNl9HYlAyQVlDOWlnb01XR2Y5NElobmJrTUxrYTAwc3Y?oc=5",
+        "published": "Wed, 28 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS1dNVUg5UElsMlRIcU1VZXJBWk5yWkt3T013R01wcDREQlF3WE5tTk92aHVxNG1pMzkwWnlTNVprS3had01vUjlIT2RvYVFfYWdhSWZIc2pSaGVCUGx0N0pHcGRuN3JKOGlhdU9BejBqbGNXSWNKUmFEWXRuOXp5LWhVYlgzWFRfd3dTZ3cyZVFGVHR0M0xMVl9qcVhSU0JTQWE1UHNmQkctci0xSVVMcWt6ZGREQXdTNFNjOA?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "KMCH revises Q4FY26 net profit to \u20b9633.53 crore after tax correction - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Fri, 22 May 2026 17:05:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0t4eTVsQVFESVZaWmtTRUN6NmhFd1UteUFJS2lkbDU5ZV80ZzFSWWdsLU1XalBiekk0N1NFMUx6RnVIMUtVN0NMRzJWX1RobkZBZGQxZ3ZkanFVSmszU1o4bHJMMzJBdW1VYkRla3RQYUNfTmt5U1A1Zk41SkNYUk5TY1B5eDhhci1McWwwbTJsQThQXzNjQnVZT2RXZXhxSTBJ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "KMCH Hospitals files FY26 sustainability report with workforce and ESG data - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Mon, 27 Jul 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVWdYcUdob2RiMkJXQi04WTIwdUp5LWhtV2xkR1RJMlBIWi1XbktCdTRDLWF0c2U2UElDaUpkRVV6d1Zya240NGhOUHlGa1lCWjVUZE8tLTdxaWpKMWVJTU9SMUxwT3ExRmxjbWhpcFRfZy1sRTZ5Q2kwRTJEbGR6aHU1VkRaUWM3Q2xTVE1TdXRDVExwQkQ4VGMzMklMOFU3NzhQYjJ5amhBd2lick5SeDN3V2pSamt1ZnZ5WjZDUlA2S1FHdXNDc3VqT2w?oc=5",
         "sentiment": "neutral",
         "relevance": "low",
         "verification_status": "unverified"
@@ -361,19 +361,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Kovai Medical Center Issues Postal Ballot Notice for Independent Directors Re-appointment - scanx.trade",
+        "headline": "Kovai Medical Center and Hospital Limited Receives GST Show Cause Notice Worth Rs 1.75 Lakh - scanx.trade",
         "source": "scanx.trade",
-        "published": "Fri, 06 Mar 2026 06:49:53 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPem9ORkdtcFlkRGRaUHllOUc5X2lNbUFzcEVFX2lYQnBKZHNOblg5NU0xQjdGdmJwUGhDaVhxRFR3cHg1T1dMWDcxOUZUSi00RUlUeVBGdzN5dnUzLWlvTTNxU1QwSUpkM1JEbFlvenBMaUhTc1BncWJ0eFVIRnVVZV85NlFZaGVhMWU3SGo2dVh2LWpjYTI0RUlXOHU4aV93X1JCa2lLZTNFTVRteHQ3OEhKLXpMSnRtZjhnVk1tV0lxa1ZuYldKMjhvSk04SzF2ZWpOdlNrVHF6U2lVbFdCakJZRDExNEtJcTFGcjJGc0JISEhmU0RaM3hn?oc=5",
+        "published": "Tue, 27 Jan 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYTVZS0w5VWNJWVhsMmN1ZHRYOUIya2o3dUxIUkVERzRIRTh6TldsQktoSGNDMlJSU2dFMmpiLU4wQ0Nmb0drWkV3UjFCU1FlcHNyY1d3TzktOEp6ZVhOeDM5bzJabUdyM0U0Z3BFX20xLVRFc0RYQWc3YkFjVmNoSk96TEl1Y0tmTjdZdTFSa1RhMF8tZ1ItaGdubHpBSHdleUtySU9PbmRCUFRTYWJQVmpNNmhvVmVNcE9STFpjWmlUcXVuRmE1bkdjWHZvSzBOdDFmZ2MxR1NDRERNNWc?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Kovai Medical Center and Hospital Limited Receives GST Show Cause Notice Worth Rs 1.75 Lakh - scanx.trade",
+        "headline": "Kovai Medical Center Issues Postal Ballot Notice for Independent Directors Re-appointment - scanx.trade",
         "source": "scanx.trade",
-        "published": "Tue, 27 Jan 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYTVZS0w5VWNJWVhsMmN1ZHRYOUIya2o3dUxIUkVERzRIRTh6TldsQktoSGNDMlJSU2dFMmpiLU4wQ0Nmb0drWkV3UjFCU1FlcHNyY1d3TzktOEp6ZVhOeDM5bzJabUdyM0U0Z3BFX20xLVRFc0RYQWc3YkFjVmNoSk96TEl1Y0tmTjdZdTFSa1RhMF8tZ1ItaGdubHpBSHdleUtySU9PbmRCUFRTYWJQVmpNNmhvVmVNcE9STFpjWmlUcXVuRmE1bkdjWHZvSzBOdDFmZ2MxR1NDRERNNWc?oc=5",
+        "published": "Fri, 06 Mar 2026 06:49:53 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPem9ORkdtcFlkRGRaUHllOUc5X2lNbUFzcEVFX2lYQnBKZHNOblg5NU0xQjdGdmJwUGhDaVhxRFR3cHg1T1dMWDcxOUZUSi00RUlUeVBGdzN5dnUzLWlvTTNxU1QwSUpkM1JEbFlvenBMaUhTc1BncWJ0eFVIRnVVZV85NlFZaGVhMWU3SGo2dVh2LWpjYTI0RUlXOHU4aV93X1JCa2lLZTNFTVRteHQ3OEhKLXpMSnRtZjhnVk1tV0lxa1ZuYldKMjhvSk04SzF2ZWpOdlNrVHF6U2lVbFdCakJZRDExNEtJcTFGcjJGc0JISEhmU0RaM3hn?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -388,28 +388,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Kovai Medical Center and Hospital (NSEI:KOVAI) - Stock Analysis - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Tue, 10 Aug 2021 01:20:37 GMT",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRXBLRkNCbkRsZEN6UGEwVW5PaGdrN21UU3poejIwSEx0X3lJTlBKUGZIZWlieVJTUXVpdThjZDFNN2pMRTlPS25yRHRJUVZRRFdhQ1h1NTBYbWhsZnVmNS1hYmFINTI2VV9UUDk5cXZXU1BTekxxTnlRQVR1ajNBOFhxR3c2aGZqR29pX1hNX3NFODFpd3hpRA?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Kovai Medical Center and Hospital (523323) Balance Sheet & Financial Health Metrics - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Thu, 11 Aug 2022 15:35:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2xhbFAwMmZTTzhoMXBla2IwbWVnLUROV0U3MmVvOGJFR3RBSkx3WV9MTUotODFHZ1lfekU4bk93NGZXUXBwRWJhUFVmMURpM2lRZ050MWQ4WXRxQnNFU0tJcTFrR0I4clFINkVJZ2ZOTmh0Q1ZwWEtJdWExSHRLTHNNYlhacEp1TWNCVnI0eEVqQU5HZHd1QmFhS3IyYlJPQ0RB?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Kovai Medical Center and Hospital (BSE:523323) - Stock Analysis - Simply Wall St",
         "source": "Simply Wall St",
         "published": "Fri, 01 Dec 2017 07:44:15 GMT",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXU3VEtScFphS1N3VlFad2d6OUhBNzlfUmhZbVVadThiVTdIVXhWaEQxYXZBR2ZOVHQ4YTJiNjY1dHRzRXdaTkJGUWVXTWRSUVQ3dEY2RzE0MTNHNHFEcWRZYWpvWTJFT1dGLW53X3d3Sk1vVUtyeXpxeExBOUZfS2hsemVKaUFmUGtDTm16RmZKcXZMWFBTemVB?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Kovai Medical Center and Hospital (NSEI:KOVAI) - Stock Analysis - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Tue, 10 Aug 2021 01:20:37 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRXBLRkNCbkRsZEN6UGEwVW5PaGdrN21UU3poejIwSEx0X3lJTlBKUGZIZWlieVJTUXVpdThjZDFNN2pMRTlPS25yRHRJUVZRRFdhQ1h1NTBYbWhsZnVmNS1hYmFINTI2VV9UUDk5cXZXU1BTekxxTnlRQVR1ajNBOFhxR3c2aGZqR29pX1hNX3NFODFpd3hpRA?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -476,21 +467,12 @@
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
-      },
-      {
-        "headline": "Minor Fire at records storage room of Kovai Medical Center and Hospital Ltd - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Mon, 27 Sep 2021 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNFlnRDVtQzJudFQ0STdpR0FpMzBXRHEyVHQwNHV6WWFxbEZMOVpxdXkwdEcxMUlhdzI3am83WnNHTE81ZF8tQlNzbkF5WUJ4SmtlSWNNOG5CN3hWd3k1ZkthdmxQTVFydE1wNkxnNHoxc2FNTUpjRHQxMTBaX1pCLXY1LXU2d2hKVVhzRk9pblplSktzYXBHcnBRNEpnM0ViRUtRaG1MazQ2NTd4T2s5Qk1nN2dmZw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
       }
     ],
-    "stored_new": 31,
-    "duplicates_skipped": 0,
+    "stored_new": 29,
+    "duplicates_skipped": 1,
     "note": "headlines are unverified signals, not confirmed financial evidence",
-    "_run_id": 1105
+    "_run_id": 1112
   },
   "8_risk_analysis": {
     "classification": "LOW",
@@ -504,47 +486,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.02737523387009334,
+    "atr_pct_of_price": 0.02748238419602385,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
-    "_run_id": 1104
+    "_run_id": 1111
   },
   "9_fundamental_score": 63.0,
-  "10_technical_score": 56.0,
+  "10_technical_score": 55.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 58.1,
+    "score": 57.4,
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 68.13500799429775,
-      "macd_histogram": 45.52540868512585,
+      "rsi_14": 63.42338001013692,
+      "macd_histogram": 32.650441467554174,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 5710.6,
-      "high": 5801.66,
+      "high": 5800.93,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 5346.38
+    "invalidation_level": 5349.27
   },
   "13_long_term_assessment": {
-    "score": 60.9,
+    "score": 60.6,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 5909.048284751051,
+      "ema_200_daily": 5915.663181976625,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "Kovai Medical Center and Hospital Limited (KOVAI) is classified as a 'average' business with a bullish technical trend. Balanced research score 59.5/100 (fundamental 63.0, technical 56.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 18.5% (>15%): capital allocated effectively; operating margin 21.1%: pricing power evidence.",
+  "14_investment_thesis": "Kovai Medical Center and Hospital Limited (KOVAI) is classified as a 'average' business with a bullish technical trend. Balanced research score 59.0/100 (fundamental 63.0, technical 55.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 18.5% (>15%): capital allocated effectively; operating margin 21.1%: pricing power evidence.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 5346.38 (2x ATR under support)",
+    "Daily close below invalidation level 5349.27 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -577,14 +559,14 @@
     "neutral"
   ],
   "combined_scores": {
-    "long_term": 60.9,
-    "short_term": 58.1,
-    "balanced": 59.5,
+    "long_term": 60.6,
+    "short_term": 57.4,
+    "balanced": 59.0,
     "risk_score_higher_is_worse": 0
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-11-28 03:24 IST",
+    "generated_at": "2026-12-01 09:01 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-24 05:59 IST"
   }

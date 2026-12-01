@@ -1,7 +1,7 @@
 {
   "symbol": "RAJPALAYAM",
   "exchange": "BSE",
-  "updated_at": "2026-11-28 03:22 IST",
+  "updated_at": "2026-12-01 08:52 IST",
   "status": "complete",
   "agent_statuses": {
     "fundamental": "success",
@@ -15,12 +15,12 @@
   "name": "Rajapalayam Mills Limited",
   "scores": {
     "fundamental": 39.5,
-    "technical": 22.0,
+    "technical": 16.0,
     "data_confidence": 72.0,
     "risk": 10.0,
-    "long_term": 34.2,
-    "short_term": 27.2,
-    "balanced": 30.8
+    "long_term": 32.4,
+    "short_term": 23.0,
+    "balanced": 27.7
   },
   "classification": "neutral",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 6.0 (no industry benchmark): value 5.99 vs threshold 15"
+          "P/E 6.0 (no industry benchmark): value 6.05 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 45: 0.0/7 (value 45 below all bands)",
+          "RSI 42: 0.0/7 (value 42.3 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.177 below all bands"
+          "relative volume: value 0.36 below all bands"
         ]
       },
       "price_structure": {
@@ -122,10 +122,10 @@
         ]
       },
       "support_resistance": {
-        "points": 10,
+        "points": 4,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (39% of range)"
+          "near support: watch for breakdown or bounce confirmation"
         ]
       },
       "breakout_confirmation": {
@@ -204,7 +204,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 44.954805380192234,
+    "rsi_14": 42.256111553094215,
     "breakout": false,
     "breakdown": false,
     "support": 683.0,

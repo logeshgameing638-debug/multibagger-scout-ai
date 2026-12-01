@@ -1,7 +1,7 @@
 {
   "symbol": "PETRONET",
   "exchange": "BSE",
-  "updated_at": "2026-11-28 03:23 IST",
+  "updated_at": "2026-12-01 08:53 IST",
   "status": "complete",
   "agent_statuses": {
     "fundamental": "success",
@@ -15,12 +15,12 @@
   "name": "Petronet LNG Limited",
   "scores": {
     "fundamental": 62.5,
-    "technical": 48.0,
+    "technical": 52.0,
     "data_confidence": 72.0,
     "risk": 0.0,
-    "long_term": 58.1,
-    "short_term": 52.3,
-    "balanced": 55.2
+    "long_term": 59.4,
+    "short_term": 55.1,
+    "balanced": 57.2
   },
   "classification": "neutral",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 10.4 (no industry benchmark): value 10.4 vs threshold 15"
+          "P/E 11.0 (no industry benchmark): value 11 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 7.0,
         "max": 15,
         "detail": [
-          "RSI 63: 7/7 (value 63.1 vs threshold 55)",
+          "RSI 57: 7/7 (value 57.5 vs threshold 55)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.0996 below all bands"
+          "relative volume: value 0.241 below all bands"
         ]
       },
       "price_structure": {
@@ -122,10 +122,10 @@
         ]
       },
       "support_resistance": {
-        "points": 6,
+        "points": 10,
         "max": 10,
         "detail": [
-          "near resistance: reduced reward/risk"
+          "price mid-range between S/R (75% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -204,10 +204,10 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 63.086474809117135,
+    "rsi_14": 57.48311682820544,
     "breakout": false,
     "breakdown": false,
-    "support": 283.20001220703125,
+    "support": 279.5,
     "resistance": 336.20001220703125,
     "trend": "bullish"
   }

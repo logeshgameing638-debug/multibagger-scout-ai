@@ -1,7 +1,7 @@
 {
   "symbol": "RADICO",
   "exchange": "BSE",
-  "updated_at": "2026-11-28 03:22 IST",
+  "updated_at": "2026-12-01 08:51 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "success",
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 78.3 (no industry benchmark): value 78.3 below all bands"
+          "P/E 80.3 (no industry benchmark): value 80.3 below all bands"
         ]
       },
       "industry_growth": {

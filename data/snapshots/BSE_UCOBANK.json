@@ -1,7 +1,7 @@
 {
   "symbol": "UCOBANK",
   "exchange": "BSE",
-  "updated_at": "2026-11-28 03:22 IST",
+  "updated_at": "2026-12-01 08:52 IST",
   "status": "complete",
   "agent_statuses": {
     "fundamental": "success",
@@ -71,7 +71,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 10.2 (no industry benchmark): value 10.2 vs threshold 15"
+          "P/E 10.4 (no industry benchmark): value 10.4 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -101,7 +101,7 @@
         "points": 12.0,
         "max": 15,
         "detail": [
-          "RSI 54: 4/7 (value 53.5 vs threshold 45)",
+          "RSI 52: 4/7 (value 52.4 vs threshold 45)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -109,7 +109,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.554 below all bands"
+          "relative volume: value 0.695 below all bands"
         ]
       },
       "price_structure": {
@@ -123,7 +123,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (69% of range)"
+          "price mid-range between S/R (67% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -203,7 +203,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 53.54797742771499,
+    "rsi_14": 52.44567297676561,
     "breakout": false,
     "breakdown": false,
     "support": 21.329999923706055,
