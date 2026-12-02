@@ -16,7 +16,7 @@ growth,sales_cagr_5y,
 growth,profit_growth_1y,0.16996624011348377
 growth,profit_cagr_3y,0.28294725408128896
 growth,profit_cagr_5y,
-growth,eps_growth_1y,0.16999214454045566
+growth,eps_growth_1y,
 profitability,roe,0.18530012009715713
 profitability,roce,0.20769815594823823
 profitability,operating_margin,0.21064865256582765

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01 09:00 IST",
-  "rotation_last_run_at": "2026-12-01 09:00 IST",
+  "generated_at": "2026-12-02 17:05 IST",
+  "rotation_last_run_at": "2026-12-02 17:05 IST",
   "cycle_started_at": "2026-11-19 09:36 IST",
-  "universe_size": 4998,
-  "ranked_count": 1480,
+  "universe_size": 4984,
+  "ranked_count": 1571,
   "excluded_count": 0,
   "top": [
     {
@@ -71,18 +71,18 @@
       "rank": 4
     },
     {
-      "symbol": "KMCSHIL",
+      "symbol": "PGIL",
       "exchange": "BSE",
       "verdict": "strong_technical_trend - balanced 64.5, stored risk 10.0",
-      "name": "KMC Speciality Hospitals (India) Limited",
+      "name": "Pearl Global Industries Limited",
       "balanced": 64.5,
-      "long_term": 63.9,
-      "short_term": 65.1,
+      "long_term": 61.9,
+      "short_term": 67.1,
       "risk": 10.0,
       "data_confidence": 72.0,
       "classification": "strong_technical_trend",
       "status": "complete",
-      "data_date": "2026-11-24 06:05 IST",
+      "data_date": "2026-12-02 17:01 IST",
       "missing_agents": [],
       "rank": 5
     },
@@ -167,6 +167,22 @@
       "rank": 10
     },
     {
+      "symbol": "KMSUGAR",
+      "exchange": "NSE",
+      "verdict": "attractive_valuation,strong_technical_trend - balanced 61.8, stored risk 10.0",
+      "name": "K.M. Sugar Mills Limited",
+      "balanced": 61.8,
+      "long_term": 58.4,
+      "short_term": 65.0,
+      "risk": 10.0,
+      "data_confidence": 72.0,
+      "classification": "attractive_valuation,strong_technical_trend",
+      "status": "complete",
+      "data_date": "2026-12-02 17:04 IST",
+      "missing_agents": [],
+      "rank": 11
+    },
+    {
       "symbol": "HMVL",
       "exchange": "NSE",
       "verdict": "attractive_valuation,strong_technical_trend - balanced 61.7, stored risk 10.0",
@@ -180,7 +196,7 @@
       "status": "complete",
       "data_date": "2026-11-27 03:35 IST",
       "missing_agents": [],
-      "rank": 11
+      "rank": 12
     },
     {
       "symbol": "BANCOINDIA",
@@ -196,7 +212,7 @@
       "status": "complete",
       "data_date": "2026-11-19 14:11 IST",
       "missing_agents": [],
-      "rank": 12
+      "rank": 13
     },
     {
       "symbol": "CEMPRO",
@@ -212,7 +228,7 @@
       "status": "complete",
       "data_date": "2026-11-19 20:44 IST",
       "missing_agents": [],
-      "rank": 13
+      "rank": 14
     },
     {
       "symbol": "GABRIEL",
@@ -228,7 +244,23 @@
       "status": "complete",
       "data_date": "2026-11-24 06:05 IST",
       "missing_agents": [],
-      "rank": 14
+      "rank": 15
+    },
+    {
+      "symbol": "TANLA",
+      "exchange": "BSE",
+      "verdict": "neutral - balanced 61.2, stored risk 10.0",
+      "name": "Tanla Platforms Limited",
+      "balanced": 61.2,
+      "long_term": 62.9,
+      "short_term": 59.5,
+      "risk": 10.0,
+      "data_confidence": 72.0,
+      "classification": "neutral",
+      "status": "complete",
+      "data_date": "2026-12-02 17:00 IST",
+      "missing_agents": [],
+      "rank": 16
     },
     {
       "symbol": "TITANBIO",
@@ -244,7 +276,7 @@
       "status": "complete",
       "data_date": "2026-11-25 04:21 IST",
       "missing_agents": [],
-      "rank": 15
+      "rank": 17
     },
     {
       "symbol": "AJAXENGG",
@@ -260,7 +292,7 @@
       "status": "complete",
       "data_date": "2026-11-19 09:57 IST",
       "missing_agents": [],
-      "rank": 16
+      "rank": 18
     },
     {
       "symbol": "JINDRILL",
@@ -276,7 +308,7 @@
       "status": "complete",
       "data_date": "2026-12-01 08:56 IST",
       "missing_agents": [],
-      "rank": 17
+      "rank": 19
     },
     {
       "symbol": "JAYBARMARU",
@@ -292,7 +324,7 @@
       "status": "complete",
       "data_date": "2026-12-01 08:55 IST",
       "missing_agents": [],
-      "rank": 18
+      "rank": 20
     },
     {
       "symbol": "CUPID",
@@ -308,7 +340,7 @@
       "status": "complete",
       "data_date": "2026-11-20 03:54 IST",
       "missing_agents": [],
-      "rank": 19
+      "rank": 21
     },
     {
       "symbol": "ENDURANCE",
@@ -324,7 +356,7 @@
       "status": "complete",
       "data_date": "2026-11-21 02:28 IST",
       "missing_agents": [],
-      "rank": 20
+      "rank": 22
     },
     {
       "symbol": "JSWSTEEL",
@@ -340,7 +372,7 @@
       "status": "complete",
       "data_date": "2026-12-01 09:00 IST",
       "missing_agents": [],
-      "rank": 21
+      "rank": 23
     },
     {
       "symbol": "GULFOILLUB",
@@ -356,7 +388,7 @@
       "status": "complete",
       "data_date": "2026-11-26 03:37 IST",
       "missing_agents": [],
-      "rank": 22
+      "rank": 24
     },
     {
       "symbol": "IGIL",
@@ -371,38 +403,6 @@
       "classification": "neutral",
       "status": "complete",
       "data_date": "2026-11-27 03:39 IST",
-      "missing_agents": [],
-      "rank": 23
-    },
-    {
-      "symbol": "INDGN",
-      "exchange": "NSE",
-      "verdict": "neutral - balanced 60.0, stored risk 0.0",
-      "name": "Indegene Limited",
-      "balanced": 60.0,
-      "long_term": 59.6,
-      "short_term": 60.4,
-      "risk": 0.0,
-      "data_confidence": 72.0,
-      "classification": "neutral",
-      "status": "complete",
-      "data_date": "2026-11-28 03:16 IST",
-      "missing_agents": [],
-      "rank": 24
-    },
-    {
-      "symbol": "BBOX",
-      "exchange": "NSE",
-      "verdict": "strong_technical_trend - balanced 59.8, stored risk 30.0",
-      "name": "Black Box Limited",
-      "balanced": 59.8,
-      "long_term": 53.6,
-      "short_term": 65.8,
-      "risk": 30.0,
-      "data_confidence": 72.0,
-      "classification": "strong_technical_trend",
-      "status": "complete",
-      "data_date": "2026-11-19 14:11 IST",
       "missing_agents": [],
       "rank": 25
     }

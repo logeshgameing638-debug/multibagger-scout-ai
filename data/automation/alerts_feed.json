@@ -1,6 +1,118 @@
 {
-  "generated_at": "2026-12-01 09:00 IST",
+  "generated_at": "2026-12-02 17:05 IST",
   "alerts": [
+    {
+      "symbol": "ACE",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "ACE RSI(14) 73 >= 70 (overbought zone)",
+      "data_date": "2026-12-02 16:59 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "JUBLPHARMA",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "JUBLPHARMA balanced score moved +10.0 pts (28.5 -> 38.5)",
+      "data_date": "2026-12-02 16:57 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "JYOTISTRUC",
+      "type": "risk_high",
+      "severity": "critical",
+      "message": "JYOTISTRUC stored risk score 85 >= 70 (high stored risk)",
+      "data_date": "2026-12-02 16:58 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "KAPSTON",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "KAPSTON RSI(14) 71 >= 70 (overbought zone)",
+      "data_date": "2026-12-02 16:59 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "KEI",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "KEI balanced score moved +13.5 pts (26.5 -> 40.0)",
+      "data_date": "2026-12-02 17:01 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "KHANDSE",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "KHANDSE balanced score moved +12.0 pts (10.0 -> 22.0)",
+      "data_date": "2026-12-02 17:02 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "KILITCH",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "KILITCH balanced score moved -10.0 pts (53.0 -> 43.0)",
+      "data_date": "2026-12-02 17:02 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "KITEX",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "KITEX RSI(14) 71 >= 70 (overbought zone)",
+      "data_date": "2026-12-02 17:03 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "KMCSHIL",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "KMCSHIL balanced score moved -14.5 pts (64.5 -> 50.0)",
+      "data_date": "2026-12-02 17:04 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "KMCSHIL",
+      "type": "classification_change",
+      "severity": "info",
+      "message": "KMCSHIL classification changed strong_technical_trend -> neutral",
+      "data_date": "2026-12-02 17:04 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "KMSUGAR",
+      "type": "classification_change",
+      "severity": "info",
+      "message": "KMSUGAR classification changed attractive_valuation -> attractive_valuation,strong_technical_trend",
+      "data_date": "2026-12-02 17:04 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "KNAGRI",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "KNAGRI RSI(14) 71 >= 70 (overbought zone)",
+      "data_date": "2026-12-02 17:04 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "PGIL",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "PGIL RSI(14) 71 >= 70 (overbought zone)",
+      "data_date": "2026-12-02 17:01 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
+    {
+      "symbol": "TIMETECHNO",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "TIMETECHNO RSI(14) 76 >= 70 (overbought zone)",
+      "data_date": "2026-12-02 17:04 IST",
+      "detected_at": "2026-12-02 17:05 IST"
+    },
     {
       "symbol": "3IINFOLTD",
       "type": "rsi_oversold",
@@ -1488,83 +1600,11 @@
       "message": "BANKINDIA RSI(14) 75 >= 70 (overbought zone)",
       "data_date": "2026-11-19 14:11 IST",
       "detected_at": "2026-11-19 14:17 IST"
-    },
-    {
-      "symbol": "BANSALWIRE",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "BANSALWIRE RSI(14) 17 <= 30 (oversold zone)",
-      "data_date": "2026-11-19 14:11 IST",
-      "detected_at": "2026-11-19 14:17 IST"
-    },
-    {
-      "symbol": "BASF",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "BASF RSI(14) 29 <= 30 (oversold zone)",
-      "data_date": "2026-11-19 14:11 IST",
-      "detected_at": "2026-11-19 14:17 IST"
-    },
-    {
-      "symbol": "BCONCEPTS",
-      "type": "risk_high",
-      "severity": "critical",
-      "message": "BCONCEPTS stored risk score 85 >= 70 (high stored risk)",
-      "data_date": "2026-11-19 14:12 IST",
-      "detected_at": "2026-11-19 14:17 IST"
-    },
-    {
-      "symbol": "BELLACASA",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "BELLACASA RSI(14) 26 <= 30 (oversold zone)",
-      "data_date": "2026-11-19 14:12 IST",
-      "detected_at": "2026-11-19 14:17 IST"
-    },
-    {
-      "symbol": "BFINVEST",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "BFINVEST RSI(14) 74 >= 70 (overbought zone)",
-      "data_date": "2026-11-19 14:13 IST",
-      "detected_at": "2026-11-19 14:17 IST"
-    },
-    {
-      "symbol": "BHARTIARTL",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "BHARTIARTL RSI(14) 71 >= 70 (overbought zone)",
-      "data_date": "2026-11-19 14:13 IST",
-      "detected_at": "2026-11-19 14:17 IST"
-    },
-    {
-      "symbol": "BLUESTARCO",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "BLUESTARCO RSI(14) 70 >= 70 (overbought zone)",
-      "data_date": "2026-11-19 14:15 IST",
-      "detected_at": "2026-11-19 14:17 IST"
-    },
-    {
-      "symbol": "BLUESTONE",
-      "type": "risk_high",
-      "severity": "critical",
-      "message": "BLUESTONE stored risk score 70 >= 70 (high stored risk)",
-      "data_date": "2026-11-19 14:15 IST",
-      "detected_at": "2026-11-19 14:17 IST"
-    },
-    {
-      "symbol": "BPLPHARMA",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "BPLPHARMA RSI(14) 74 >= 70 (overbought zone)",
-      "data_date": "2026-11-19 14:16 IST",
-      "detected_at": "2026-11-19 14:17 IST"
     }
   ],
   "stats": {
-    "snapshots_scanned": 1480,
-    "new_alerts": 24,
-    "active_alerts": 195
+    "snapshots_scanned": 1571,
+    "new_alerts": 14,
+    "active_alerts": 200
   }
 }

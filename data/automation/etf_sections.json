@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01 09:01 IST",
+ "generated_at": "2026-12-02 17:05 IST",
  "sources": {
-  "nav": "AMFI NAVAll file, NAVs dated 30-Nov-2026 (https://portal.amfiindia.com/spages/NAVAll.txt)",
-  "prices": "BSE official equity bhavcopy, session 2026-11-30"
+  "nav": "AMFI NAVAll file, NAVs dated 01-Dec-2026 (https://portal.amfiindia.com/spages/NAVAll.txt)",
+  "prices": "BSE official equity bhavcopy, session 2026-12-02"
  },
  "count": 17,
  "etfs": [
@@ -12,13 +12,13 @@
    "name": "Nippon India ETF Nifty 50 BeES",
    "category": "Broad equity",
    "tracks": "Nifty 50 index",
-   "nav": 298.4646,
-   "nav_date": "30-Nov-2026",
-   "close": 296.01,
-   "close_session": "2026-11-30",
-   "day_volume": 265787,
-   "day_traded_value": 78371286.0,
-   "close_vs_nav_pct": -0.82
+   "nav": 295.528,
+   "nav_date": "01-Dec-2026",
+   "close": 292.72,
+   "close_session": "2026-12-02",
+   "day_volume": 413535,
+   "day_traded_value": 121033665.0,
+   "close_vs_nav_pct": -0.95
   },
   {
    "symbol": "JUNIORBEES",
@@ -26,13 +26,13 @@
    "name": "Nippon India ETF Nifty Next 50 Junior BeES",
    "category": "Broad equity",
    "tracks": "Nifty Next 50 index",
-   "nav": 801.2697,
-   "nav_date": "30-Nov-2026",
-   "close": 792.66,
-   "close_session": "2026-11-30",
-   "day_volume": 42296,
-   "day_traded_value": 33537064.0,
-   "close_vs_nav_pct": -1.07
+   "nav": 799.3449,
+   "nav_date": "01-Dec-2026",
+   "close": 793.87,
+   "close_session": "2026-12-02",
+   "day_volume": 13653,
+   "day_traded_value": 10832135.0,
+   "close_vs_nav_pct": -0.68
   },
   {
    "symbol": "BANKBEES",
@@ -40,13 +40,13 @@
    "name": "Nippon India ETF Nifty Bank BeES",
    "category": "Sector equity",
    "tracks": "Nifty Bank index",
-   "nav": 671.4064,
-   "nav_date": "30-Nov-2026",
-   "close": 663.9,
-   "close_session": "2026-11-30",
-   "day_volume": 49619,
-   "day_traded_value": 32847322.0,
-   "close_vs_nav_pct": -1.12
+   "nav": 664.988,
+   "nav_date": "01-Dec-2026",
+   "close": 658.69,
+   "close_session": "2026-12-02",
+   "day_volume": 71112,
+   "day_traded_value": 46843422.0,
+   "close_vs_nav_pct": -0.95
   },
   {
    "symbol": "PSUBNKBEES",
@@ -54,13 +54,13 @@
    "name": "Nippon India ETF Nifty PSU Bank BeES",
    "category": "Sector equity",
    "tracks": "Nifty PSU Bank index",
-   "nav": 108.7793,
-   "nav_date": "30-Nov-2026",
-   "close": 107.34,
-   "close_session": "2026-11-30",
-   "day_volume": 172406,
-   "day_traded_value": 18484881.0,
-   "close_vs_nav_pct": -1.32
+   "nav": 107.4025,
+   "nav_date": "01-Dec-2026",
+   "close": 106.61,
+   "close_session": "2026-12-02",
+   "day_volume": 105546,
+   "day_traded_value": 11240111.0,
+   "close_vs_nav_pct": -0.74
   },
   {
    "symbol": "INFRABEES",
@@ -68,13 +68,13 @@
    "name": "Nippon India ETF Nifty Infrastructure BeES",
    "category": "Sector equity",
    "tracks": "Nifty Infrastructure index",
-   "nav": 1001.6704,
-   "nav_date": "30-Nov-2026",
-   "close": 987.63,
-   "close_session": "2026-11-30",
-   "day_volume": 1297,
-   "day_traded_value": 1281192.0,
-   "close_vs_nav_pct": -1.4
+   "nav": 989.3086,
+   "nav_date": "01-Dec-2026",
+   "close": 976.14,
+   "close_session": "2026-12-02",
+   "day_volume": 642,
+   "day_traded_value": 628152.0,
+   "close_vs_nav_pct": -1.33
   },
   {
    "symbol": "SHARIABEES",
@@ -82,13 +82,13 @@
    "name": "Nippon India ETF Nifty 50 Shariah BeES",
    "category": "Broad equity",
    "tracks": "Nifty50 Shariah index",
-   "nav": 484.1934,
-   "nav_date": "30-Nov-2026",
-   "close": 482.34,
-   "close_session": "2026-11-30",
-   "day_volume": 1419,
-   "day_traded_value": 681409.0,
-   "close_vs_nav_pct": -0.38
+   "nav": 481.7954,
+   "nav_date": "01-Dec-2026",
+   "close": 475.15,
+   "close_session": "2026-12-02",
+   "day_volume": 1433,
+   "day_traded_value": 680238.0,
+   "close_vs_nav_pct": -1.38
   },
   {
    "symbol": "GOLDBEES",
@@ -96,13 +96,13 @@
    "name": "Nippon India ETF Gold BeES",
    "category": "Commodity",
    "tracks": "Domestic gold price",
-   "nav": 102.6711,
-   "nav_date": "30-Nov-2026",
-   "close": 102.41,
-   "close_session": "2026-11-30",
-   "day_volume": 1888384,
-   "day_traded_value": 194664827.0,
-   "close_vs_nav_pct": -0.25
+   "nav": 102.6042,
+   "nav_date": "01-Dec-2026",
+   "close": 102.21,
+   "close_session": "2026-12-02",
+   "day_volume": 1570714,
+   "day_traded_value": 159882980.0,
+   "close_vs_nav_pct": -0.38
   },
   {
    "symbol": "HNGSNGBEES",
@@ -110,13 +110,13 @@
    "name": "Nippon India ETF Hang Seng BeES",
    "category": "International equity",
    "tracks": "Hang Seng index",
-   "nav": 402.7458,
-   "nav_date": "30-Nov-2026",
-   "close": 448.84,
-   "close_session": "2026-11-30",
-   "day_volume": 13385,
-   "day_traded_value": 6068399.0,
-   "close_vs_nav_pct": 11.44
+   "nav": 401.4612,
+   "nav_date": "01-Dec-2026",
+   "close": 445.86,
+   "close_session": "2026-12-02",
+   "day_volume": 6841,
+   "day_traded_value": 3053597.0,
+   "close_vs_nav_pct": 11.06
   },
   {
    "symbol": "LIQUIDBEES",
@@ -125,11 +125,11 @@
    "category": "Debt",
    "tracks": "Nifty 1D Rate index (overnight money market)",
    "nav": 1000.0,
-   "nav_date": "30-Nov-2026",
+   "nav_date": "01-Dec-2026",
    "close": 1000.0,
-   "close_session": "2026-11-30",
-   "day_volume": 153910,
-   "day_traded_value": 153909534.0,
+   "close_session": "2026-12-02",
+   "day_volume": 145034,
+   "day_traded_value": 145033489.0,
    "close_vs_nav_pct": 0.0
   },
   {
@@ -138,13 +138,13 @@
    "name": "CPSE ETF",
    "category": "Sector equity",
    "tracks": "Nifty CPSE index (central public sector enterprises)",
-   "nav": 93.8607,
-   "nav_date": "30-Nov-2026",
-   "close": 92.76,
-   "close_session": "2026-11-30",
-   "day_volume": 133241,
-   "day_traded_value": 12294462.0,
-   "close_vs_nav_pct": -1.17
+   "nav": 93.3797,
+   "nav_date": "01-Dec-2026",
+   "close": 92.23,
+   "close_session": "2026-12-02",
+   "day_volume": 36458,
+   "day_traded_value": 3369668.0,
+   "close_vs_nav_pct": -1.23
   },
   {
    "symbol": "MON100",
@@ -152,13 +152,13 @@
    "name": "Motilal Oswal Nasdaq 100 ETF",
    "category": "International equity",
    "tracks": "Nasdaq 100 index",
-   "nav": 244.0459,
-   "nav_date": "30-Nov-2026",
-   "close": 306.49,
-   "close_session": "2026-11-30",
-   "day_volume": 58158,
-   "day_traded_value": 17907817.0,
-   "close_vs_nav_pct": 25.59
+   "nav": 248.708,
+   "nav_date": "01-Dec-2026",
+   "close": 300.49,
+   "close_session": "2026-12-02",
+   "day_volume": 38740,
+   "day_traded_value": 11716730.0,
+   "close_vs_nav_pct": 20.82
   },
   {
    "symbol": "MAFANG",
@@ -166,13 +166,13 @@
    "name": "Mirae Asset NYSE FANG+ ETF",
    "category": "International equity",
    "tracks": "NYSE FANG+ index",
-   "nav": 151.9276,
-   "nav_date": "30-Nov-2026",
-   "close": 240.04,
-   "close_session": "2026-11-30",
-   "day_volume": 54760,
-   "day_traded_value": 13141587.0,
-   "close_vs_nav_pct": 58.0
+   "nav": 154.3216,
+   "nav_date": "01-Dec-2026",
+   "close": 245.19,
+   "close_session": "2026-12-02",
+   "day_volume": 61235,
+   "day_traded_value": 15114630.0,
+   "close_vs_nav_pct": 58.88
   },
   {
    "symbol": "MIDCAPETF",
@@ -180,13 +180,13 @@
    "name": "Mirae Asset Nifty Midcap 150 ETF",
    "category": "Broad equity",
    "tracks": "Nifty Midcap 150 index",
-   "nav": 23.588,
-   "nav_date": "30-Nov-2026",
-   "close": 23.51,
-   "close_session": "2026-11-30",
-   "day_volume": 158393,
-   "day_traded_value": 3714804.0,
-   "close_vs_nav_pct": -0.33
+   "nav": 23.4932,
+   "nav_date": "01-Dec-2026",
+   "close": 23.25,
+   "close_session": "2026-12-02",
+   "day_volume": 67239,
+   "day_traded_value": 1565215.0,
+   "close_vs_nav_pct": -1.04
   },
   {
    "symbol": "ABSLNN50ET",
@@ -194,13 +194,13 @@
    "name": "Aditya Birla Sun Life Nifty Next 50 ETF",
    "category": "Broad equity",
    "tracks": "Nifty Next 50 index",
-   "nav": 78.0903,
-   "nav_date": "30-Nov-2026",
-   "close": 77.55,
-   "close_session": "2026-11-30",
-   "day_volume": 3707,
-   "day_traded_value": 287128.0,
-   "close_vs_nav_pct": -0.69
+   "nav": 77.9027,
+   "nav_date": "01-Dec-2026",
+   "close": 77.26,
+   "close_session": "2026-12-02",
+   "day_volume": 1186,
+   "day_traded_value": 91431.0,
+   "close_vs_nav_pct": -0.83
   },
   {
    "symbol": "PHARMABEES",
@@ -208,13 +208,13 @@
    "name": "Nippon India Nifty Pharma ETF",
    "category": "Sector equity",
    "tracks": "Nifty Pharma index",
-   "nav": 30.5484,
-   "nav_date": "30-Nov-2026",
-   "close": 30.08,
-   "close_session": "2026-11-30",
-   "day_volume": 159507,
-   "day_traded_value": 4776534.0,
-   "close_vs_nav_pct": -1.53
+   "nav": 30.4349,
+   "nav_date": "01-Dec-2026",
+   "close": 30.36,
+   "close_session": "2026-12-02",
+   "day_volume": 265681,
+   "day_traded_value": 8070568.0,
+   "close_vs_nav_pct": -0.25
   },
   {
    "symbol": "SILVER",
@@ -222,13 +222,13 @@
    "name": "Aditya Birla Sun Life Silver ETF",
    "category": "Commodity",
    "tracks": "Domestic silver price",
-   "nav": 151.5313,
-   "nav_date": "30-Nov-2026",
-   "close": 151.17,
-   "close_session": "2026-11-30",
-   "day_volume": 103943,
-   "day_traded_value": 15886116.0,
-   "close_vs_nav_pct": -0.24
+   "nav": 152.2464,
+   "nav_date": "01-Dec-2026",
+   "close": 151.05,
+   "close_session": "2026-12-02",
+   "day_volume": 75299,
+   "day_traded_value": 11264817.0,
+   "close_vs_nav_pct": -0.79
   },
   {
    "symbol": "MAHKTECH",
@@ -236,13 +236,13 @@
    "name": "Mirae Asset Hang Seng TECH ETF",
    "category": "International equity",
    "tracks": "Hang Seng TECH index",
-   "nav": 14.5592,
-   "nav_date": "30-Nov-2026",
-   "close": 20.45,
-   "close_session": "2026-11-30",
-   "day_volume": 30887,
-   "day_traded_value": 630833.0,
-   "close_vs_nav_pct": 40.46
+   "nav": 14.2399,
+   "nav_date": "01-Dec-2026",
+   "close": 20.61,
+   "close_session": "2026-12-02",
+   "day_volume": 56044,
+   "day_traded_value": 1150553.0,
+   "close_vs_nav_pct": 44.73
   }
  ]
 }

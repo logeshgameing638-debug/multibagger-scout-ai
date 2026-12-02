@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 09:00 IST",
+  "generated_at": "2026-12-02 17:05 IST",
   "reports": [
     {
       "symbol": "HEROMOTOCO",
@@ -82,7 +82,7 @@
       }
     },
     {
-      "symbol": "KMCSHIL",
+      "symbol": "PGIL",
       "exchange": "BSE",
       "status": "success",
       "agent_statuses": {
@@ -94,11 +94,11 @@
         "news": "success",
         "scoring": "success"
       },
-      "file": "data/automation/reports/BSE_KMCSHIL.json",
+      "file": "data/automation/reports/BSE_PGIL.json",
       "exports": {
-        "json": "data/automation/reports/BSE_KMCSHIL.json",
-        "html": "data/automation/reports/BSE_KMCSHIL.html",
-        "csv": "data/automation/reports/BSE_KMCSHIL.csv"
+        "json": "data/automation/reports/BSE_PGIL.json",
+        "html": "data/automation/reports/BSE_PGIL.html",
+        "csv": "data/automation/reports/BSE_PGIL.csv"
       }
     },
     {
@@ -184,14 +184,14 @@
     {
       "symbol": "PRIVISCL",
       "exchange": "BSE",
-      "status": "partial",
+      "status": "success",
       "agent_statuses": {
         "fundamental": "success",
         "technical": "success",
         "business": "success",
         "valuation": "success",
         "risk": "success",
-        "news": "failed",
+        "news": "success",
         "scoring": "success"
       },
       "file": "data/automation/reports/BSE_PRIVISCL.json",
