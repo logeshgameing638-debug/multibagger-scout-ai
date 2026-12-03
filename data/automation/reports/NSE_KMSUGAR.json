@@ -1,0 +1,481 @@
+{
+  "1_company_profile": {
+    "symbol": "KMSUGAR",
+    "exchange": "NSE",
+    "name": "K.M. Sugar Mills Limited",
+    "sector": "Consumer Defensive",
+    "industry": "Confectioners",
+    "market_cap": 3160205568,
+    "website": "https://www.kmsugar.com"
+  },
+  "2_source_and_timestamp": {
+    "generated_at": "2026-12-03 15:33:32.559719+00:00",
+    "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
+    "agent_statuses": {
+      "fundamental": "success",
+      "technical": "success",
+      "business": "success",
+      "valuation": "success",
+      "risk": "success",
+      "news": "success",
+      "scoring": "success"
+    }
+  },
+  "3_financial_analysis": {
+    "is_financial_sector": false,
+    "growth": {
+      "sales_growth_1y": 0.002161871005519839,
+      "sales_cagr_3y": 0.05097057172512809,
+      "sales_cagr_5y": null,
+      "profit_growth_1y": 0.5026847770749009,
+      "profit_cagr_3y": 0.32025024629885723,
+      "profit_cagr_5y": null,
+      "eps_growth_1y": null
+    },
+    "profitability": {
+      "roe": 0.13632545262002885,
+      "roce": 0.13003777724129664,
+      "operating_margin": 0.10367242063841908,
+      "net_margin": 0.0812052089141063,
+      "gross_margin": 0.30759996084437524
+    },
+    "balance_sheet": {
+      "total_debt": 2497447000.0,
+      "debt_to_equity": 0.6372907868379755,
+      "interest_coverage": 7.674049206714187,
+      "current_ratio": 1.2113667374210781,
+      "working_capital": 718154000.0
+    },
+    "cash_flow": {
+      "operating_cash_flow": 886076000.0,
+      "free_cash_flow": 367465000.0,
+      "ocf_to_net_profit": 1.6585760305780746,
+      "fcf_conversion": 0.4147104763022585
+    },
+    "ownership": {
+      "promoter_or_insider_holding_pct": 0.75398004,
+      "institutional_holding_pct": 0.0,
+      "promoter_pledge_pct": null
+    },
+    "red_flags": [],
+    "annual_periods": [
+      "2023-03-31",
+      "2024-03-31",
+      "2025-03-31",
+      "2026-03-31"
+    ],
+    "quarterly_periods": [
+      "2025-09-30",
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "_run_id": 1114
+  },
+  "4_technical_analysis": {
+    "assessment": "bullish",
+    "daily": {
+      "timeframe": "1d",
+      "last_close": 34.349998474121094,
+      "emas": {
+        "ema_20": 32.53024891676044,
+        "ema_50": 31.38284468956889,
+        "ema_100": 30.346840884082425,
+        "ema_200": 29.35613139660895
+      },
+      "smas": {
+        "sma_20": 32.68099994659424,
+        "sma_50": 30.783199882507326,
+        "sma_100": 30.18489990234375,
+        "sma_200": 28.532299966812133
+      },
+      "rsi_14": 60.43103273078006,
+      "macd": {
+        "macd_line": 0.7501022177206877,
+        "signal_line": 0.683108577762488,
+        "histogram": 0.06699363995819974
+      },
+      "adx_14": 29.92059340554806,
+      "atr_14": 1.9269032015126015,
+      "bollinger": {
+        "middle": 32.68099994659424,
+        "upper": 34.54627127813875,
+        "lower": 30.81572861504974
+      },
+      "volume_sma_20": 279695.3,
+      "relative_volume": 1.8081783998515528,
+      "support": 30.6299991607666,
+      "resistance": 35.290000915527344,
+      "price_structure": {
+        "structure": "uptrend (higher highs, higher lows)",
+        "higher_highs": true,
+        "higher_lows": true,
+        "lower_highs": false,
+        "lower_lows": false
+      },
+      "trend": "bullish",
+      "trend_strength": "strong",
+      "breakout": false,
+      "breakdown": false,
+      "momentum_divergence": "possible bearish divergence (price new high, RSI lower high)",
+      "entry_zone": {
+        "low": 30.63,
+        "high": 31.59,
+        "basis": "near identified support plus half ATR buffer"
+      },
+      "invalidation_level": 26.78,
+      "atr_risk_distance": 1.9269032015126015,
+      "provisional_last_bar": true
+    },
+    "short_term_report": {
+      "timeframe": "daily",
+      "trend": "bullish",
+      "rsi_14": 60.43103273078006,
+      "macd_histogram": 0.06699363995819974,
+      "breakout": false,
+      "breakdown": false
+    },
+    "long_term_report": {
+      "timeframes": [
+        "weekly",
+        "monthly"
+      ],
+      "trend": "sideways",
+      "ema_200_daily": 29.35613139660895,
+      "price_vs_ema_200": "above"
+    }
+  },
+  "5_business_quality": {
+    "classification": "insufficient_evidence",
+    "positive_evidence_count": 0,
+    "negative_evidence_count": 0,
+    "evidence": [],
+    "sector": "Consumer Defensive",
+    "industry": "Confectioners",
+    "market_cap": 3160205568,
+    "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
+    "unassessed_areas": [
+      "business model detail (needs annual report reading)",
+      "industry growth rate",
+      "market share and competitor comparison",
+      "customer concentration",
+      "supplier dependency",
+      "expansion projects / order book",
+      "management quality and corporate governance depth"
+    ],
+    "_run_id": 1116
+  },
+  "6_valuation": {
+    "multiples": {
+      "pe_trailing": 5.1040115,
+      "pe_forward": null,
+      "pb": 0.8909119,
+      "ev_ebitda": 3.207,
+      "ev_sales": 0.409,
+      "peg": 0.52,
+      "dividend_yield": 0.0,
+      "industry_pe": null
+    },
+    "valuation_view_vs_industry": null,
+    "dcf": {
+      "scenarios": {
+        "bear": 48.88845886605391,
+        "base": 64.74541434089126,
+        "bull": 74.6064469598049
+      },
+      "assumptions": {
+        "base_fcf": 367465000.0,
+        "growth_rates": {
+          "bear": 0.04,
+          "base": 0.08,
+          "bull": 0.1
+        },
+        "cost_of_equity": 0.13,
+        "terminal_growth": 0.05,
+        "projection_years": 10,
+        "shares_outstanding": 92000170
+      }
+    },
+    "dcf_not_calculated_reason": null,
+    "margin_of_safety_vs_base_case": 0.46946051973248915,
+    "current_price": 34.349998474121094,
+    "_run_id": 1117
+  },
+  "7_news_intelligence": {
+    "items": [
+      {
+        "headline": "KM Sugar Mills NCLT hearing set for July 30 on demerger - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Mon, 06 Jul 2026 10:05:19 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSUYwSmVFa2JDakJPQzJkRDhGdHFrMlQ3aDdCdUE4eHdvQ08wUm9iY1gwbVJOTUs4ZXd4R3pnZDR4S0U5cDNPdGFRRUpoUFhqdF8yblc0ZGctN0E5aTNmQVB0NEsxNUk2QXlBNTVhZmRjVVA2WDN4V2Jwa1N0aTVwU0RXc1N2d2VOSE5FeXA4cjR4blFJdlB2Rk4wNGY4a0NwU2wzY09sS3l4dWtMeFlKMFBhQV95aXYzajFPMVRZc2o0ODJvMnBXU3VkeVNqd2xTeFQzQ3dIZjVremI0ZXNNdXJjRUxPNnBPMHZlQTJZTTVMQnczZWtlNg?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "We Think You Should Be Aware Of Some Concerning Factors In K.M. Sugar Mills' (NSE:KMSUGAR) Earnings - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Thu, 16 Jul 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN204ZnZ0TThmRmpqc21lSUpLTTlnc1lGVGdBNGpyRzh1Slpod0M5UzlZUi1sU2FPU1pwY3Rvdk1WMWhBb1RGLWw4bENrY0FDaElWeVl4WWx1TXNnVmRPekVHNW95SDR4LVNnSHlxeEZYLWhIUmlEODYycV9vV1diUk5JRzNkR3dIeS1SV0hwVzJLMng5SVhVUWIxRWhpalhtSjhhZm9sQlF0OVUtQ00zS1VRdHVWYTRIV2xiUHpLNFpmRjU2Q181cDZ6SFMxbGdRdEUyMkRoY1lDRFhIX25iY2pLMkRpRmZNQ211RdIB8gFBVV95cUxQeWY3dnNDNFlGaE5mWVFCbWFTYmlCeU1CSkdkdjV5b0JaMHBSaXAxWVE0WmptTEZJcnBSYmV0TE9ocFFaS0dDTDF4Y3IyQXJ5dG82MnJVU3BfYXNobHpDVDNTYTFGOUdsQ1VkWEpNWE5OcjJFU1VKcU5yazY2NS1aWkN5dmdFcGN4S0g2QWlhbmxQMXZXckVRWkNUS1d5ZUgxcXJTLXRaNVpvXzdUOGp3TTllT2RZdC0wSnZNU1ZFNmxSd0VqOWpRQi1wTlpXTENFVHR2YmY0ZGZLS1l6dFF6WnB0UVlmbHJDX0N4TWZzdkZYUQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "KM Sugar Mills Q2FY27 results: Net profit up 111% YoY to \u20b92,336 lakh - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Thu, 05 Nov 2026 11:34:42 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnR1NlRnemRPVWdnVTJZS0llcTdMa0Y4WFZtR2g2cTQzaXVObnVJRHlSdlBaRlNzTWNvS3FGa2RzZWZjWXJZTjlDN18wLVlZRy1VZ0hSWmNENXdVY3F2V0JQQ1I0WWNQZkVRNWp2TVpGWll2Ml85eWlGWVlxd3ljRGtmclVSTl9UcXFYWVkzR2M5VlN2NDVTYjBXeHRONnp4WEtvVE9pNlRUMDRsOEsyVDl3dXlNazZCUV90aldTUQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "K.M. Sugar Mills KMSUGAR Distillery Demerger Shares Allotted - Kalkine India",
+        "source": "Kalkine India",
+        "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3JDWVZvUU9XSjZjRzlPZlZnMkZVeGRmSFg3Nk1zcXJpeUF6eG8yQXpoYWpnYXdDLThzRER6c3hvdkh2VGF1XzVENkY5c3ZFZ0RfUnZBTkhkbUxVNUlxclVtbjJwdkxpT1Y4UzFxaS1rMTNaUlRkbEdPd0wybDJpREkzMlVuOGFoZEh3dFhOUmdLQnE2RzZ6UVVVVm56X28xT2hCd0pBcTlkaHVrcTZuNU5DYjU?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "NCLT sanctions KM Sugar Mills distillery demerger with April 1, 2026 appointed date - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Thu, 20 Aug 2026 09:16:33 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEk5MmxOc2E1TVAxQzRnblRDbVlOdVpZWjd6Z0Nkb01kaTJrMmphZ0dMcWFlTGtfODFWck5RSWxLOEp5RzBjMURsc3JCYjdRc3NWa2V0TERrRnlkV3VmbGxXQXNHSUJ1Qlp6Z0x5WFcwVlB4YU9MQ1dGSUlUVE9pQjhXWjlOQnUtcGZZSjZ4TXdlWDRIVWs2ZlQycU5MWUFzWS16N3VITUZxOGRvNmNORTI5R1l0LURFdW96S2dEYnk?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "KMSUGAR Demerger Effective Date and Record Date October 2026 - Kalkine India",
+        "source": "Kalkine India",
+        "published": "Sat, 19 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeE1DV0c4aEZ0YmdrLU9GREg3NXBPeDJNbThLa3Fub0tqT0drZHlGbVJNbWpzeFdJUlcwZEFhV3FScV80R3dkZGRUQVdhMkYzRlBqdTJ2aTJSaHNaNDRLY1gzOFVkNTR3Vm5wTVVKSnpETWU2M3hqUlVXYl9JMXNkbG5EVjdIRFByN0RzT0dtbFl2NjduZ0ZkdFk5LWlFb0U0UHVYWFR1WE03cnN6b3RISTJzd2xvR3VLczU3b3RVdkdhN3prRXU5NDh5aHF4bVU?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "K.M. Sugar Mills Limited (KMSUGAR.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "source": "Yahoo! Finance Canada",
+        "published": "Thu, 08 Jun 2017 14:28:09 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMndFRFFZZFBqZm1fUXVNR3k1bnZvNWxNV1dUcXFDZFZUZzJnUXJjMGExMlhaUzdVdnhvQ1ZSOFM5RDZJeW81TGtxNDVOek1tcFVZZzRSb1hVdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "K M Sugar Mills Share Price - Live NSE: KMSUGAR Stock Price & Chart - Upstox",
+        "source": "Upstox",
+        "published": "Tue, 26 Oct 2021 13:47:56 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5paHNRbzE2WjFlRllwNDB4UEdEVWFuNUNuY1F3MHlmdWpibE5xYlJyMk8yby1wS3A3aVRkbHdfamJONzhqOVE5czZScjBtYU9VXzFNdS12RDNNX091dlRFcXVYeUhTNm5JTVE?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "KM Sugar Mills promoter group stake unchanged at 56.51% post transmission - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Wed, 09 Sep 2026 06:53:07 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMFF1NzJaSEIwdWowdDJDOXZJcG5FOTI3SlZnUktkOHFLSUE3YjA3Y1FuSmIwUFZGU2JxWm5YUGk1MkFLaHFJaVdjZzBpeHFxUzFYdDU3VjVIWVUyRWxYQk1FTU4zdGwtN25VNUc0aUhscjZSLXJ5RlRYMlhFTWZiVGM0QTY4alYwa1A2QzFoQUZRYWhudkNhY2xXQjdTZlp4TWpxVWJEdGoyVU51a3FqektSZG45UFhRUHZrZldTeEVCajBs?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "K.M. Sugar Mills schedules shareholder meetings on May 30 to vote on distillery demerger - ChiniMandi",
+        "source": "ChiniMandi",
+        "published": "Sat, 25 Apr 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMFhubnAzZ0VYNVA5WklNb1Jad1QydW9vRlNvVm5LdkFBa0JlWEVXTkkzT01qbHNVYTh2NXgwSHA2endNV0pmdi1QMVMtOUdyZExOLVV4ZDdmYzdBUmtkdEVUUFhLZ0pYZXRuY1djNjU4VFR6S1Z2dmloaEd6SjZ2ajNlVTc4eEgtaDM1cjRVY3JBdjlpOFl2U3lCUERHWjM2VkpRYXRWcHB6ZVZuQkJoWTQ0THdkZw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "K.M. Sugar Mills shareholders approve demerger with KM Spirits - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Sat, 30 May 2026 19:39:23 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSm82MEpjSkdiTGFmdTJUeGZzUnQzcXJNUGpxQXBka3dWUTJQZjFhQ2R0YWloYmdnNW5zMElEcWtnNjBSNTV1TzUzYk1QUFI4RHFyUnFzNlJwQW5JVVZ5ZFo5b3BlcThvWk1uWFRWdXJ2YWM1T0VINmF2b2hTdExqeWs2bVlaaFVLOVNnbEtZOGc0a3pDampMNDllUXppNUc1YjlyT0JsanAzelBpblE?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "K.M. Sugar Mills Limited (532673) Company Information - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Tue, 15 Nov 2022 01:14:52 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYTBJX2M0TzBLUW90ZnFZWGJwblFaM1RIeTQyM0dtMTBuN0lpa2N0QU56Z3BUcDJKX3BJWk13SmtvRkM5am90Qnd6SWhvdWQwMzJtZXZUc19Dd0hoMHJrRUNCYy1KeE1EVHdHRDExdFFCRS1oQlo1SFViXzJqSktoM1I1VnlOajhJSko4cXk0UVdYaXpnZDRreFh3YS1tejA?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "K M Sugar Mills gets NCLT approval for demerger - ChiniMandi",
+        "source": "ChiniMandi",
+        "published": "Sat, 28 Mar 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGxxRFJiQkRlS2pCdjRWeThrbGZ3c09mSmY2VlBnLWJhQ2pjdGhyVnR3eVdNNFhNQzJOMXRRMWJTZFRfSmc0SlNyWDRGREN2RVBmSmlWeG9ZdmlycHVMUUp4dDhCOXRkMUY2QXE0RjNRTFVsUzNvQjAzMXE0Z0JodQ?oc=5",
+        "sentiment": "positive",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "K.M. Sugar Mills (NSEI:KMSUGAR) - Stock Analysis - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Fri, 01 Dec 2017 08:22:25 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYW1ZZDcxSVFHMU40bC13ZXNwa1h1RXhhVHlKUHlOdGYxNGRDbFpPc3Q0dWFPRnBhbXprVXYtWXR4aUZSZGYzUVBabDNLNU83dWFaYXdfZ1ZGcGJmUnlxUE5Ocm5RR3IwMW52aTlORW0wUmRBWm5Fck9jLU9URTVqeENraXBzNTVMNGVtWFkwa2M?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "KM Sugar Mills Receives NCLT Approval for Demerger Scheme of Arrangement - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Sat, 28 Mar 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY1JUUkJZTXRhbjQ4M0JPb3RWSzNIVkpuRVNvczQ2WDA1THFXbllwVkVmUXVuYUsxOEhYY0xCQ2ItczZ0VnFKNWFzSlZObFE1b3dSdmYzUWZsQWJUMXBlSWM3bzg2UkVFOGRsT2lyUXZfLVloYnEtLUdURy1GV3FmZjYxcjhCVjIyNHJ1SmM5ZXJDSVEwLTFMeF9iRFdsU3ByRThOZGlHbXMyaXN2NzdmRDJlYjhDNURTS3hiWVJucjIzczhkYTNFUQ?oc=5",
+        "sentiment": "positive",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Dividend, bonus, rights issue: Last chance to buy today before record date - IGL, KM Sugar Mills, R Systems | List - Livemint",
+        "source": "Livemint",
+        "published": "Wed, 30 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSGlyZnl5c2wxbnNmWUlGenRqNzliUnVJTHhHVllmbG5CQk1ZVW8tamh2WWRjUjE4UzViR29ZUXFvNnFxRl9ZaDlSUlM4dVFtWFEwUmNmeVhqVWl2Mm5MOUpYVkh4Z2VTSlBLNm90ZU11YUhMeVE0ajBFNzE5QmFpU3Y5UmZBMFZGYUNWY1VhNzI5ME94MTJfRWM1M3dMdDgtSGhiY3dDWmVFVncyalpkaFlsblk5NUU4RTItdmNISW1wekR5S0JURnpqeF9uVkc5NGNRalVYNEdWMHQ2YnlURVNXSFVZYjZxaTRsNG9PdEdjODJmSmp1dnRYVmgyZHZKcWlCZFlHZ2RtblJJTUNWbWRR0gGXAkFVX3lxTE1TdzVPNmh4UjN2TC1GNGllY1lmYkRJS0lNT1pzNVg2UmQzYmFiOU4tNTdOWW5BemppekNKUDcyYW5FcXAwSEkxQ3FHMTRBUjVCTnFQZXd4TngzdHgtWWU0NVlTeHVIS000U2ptZEpneldrZlRzUmJWSXctMGxWXy1VU182WllfNlVnQVhQZzQ0Wms4c2UxNXZYWEd0cUZ0LVJGZW5IZFB6RkxmM3R6SkNGVldWbFdxY0FuWEs2UC10MXREZjBldTIyNUJUbDlhUU12eFBPal80TkRuQ0RQMGV1UEVfSm1oMG43UW04TFdpZ3dCWC11TldiZVJac2Q5YmdfbTBhMkdiN0YwY1JvaFpXUFJMMVRDQQ?oc=5",
+        "sentiment": "positive",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Kross, DCM Shriram Industries and 6 Other Stocks Hit 20% Upper Circuit Today; Do You Hold Any? - Trade Brains",
+        "source": "Trade Brains",
+        "published": "Mon, 19 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM3M2T0JYMXZFcEttc0U1cFQtTXlfREtNN0NzTXI2bngtTXBuYTBWajllY0pwdXJsbmdaeE1zLXNMWVR5V1ZpNkFjTFZhdUNCamNNRGh2M0ZMb0RwWnlwMmhGTUVUSnNIUWpPbi0zcWowRldYVGlhZFI2dlg1MTh0U2ZsSW9Tb2pVVUE5R3h0UXRRMGl4bWtRdFp1bExpQ3NOQVhuNlJoZXBNMHR2MXE4WmUzT2Q5YmtSVFB0cEhJeXJod3ZFdFhlTUZoZDlIM1dRYTZr?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "K M Sugar Mills announces modernization of its plant at Ayodhya, UP - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Mon, 21 Mar 2022 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcTM0UHpVajVwaU9KaUVDSEpOek4yVmxzR3NLQW1wMDU0TVhscW9PazJtQm9KUDZpc3ZQQWRZLTdmNUJxQkhKWXZCcWZ5VFl0WVZjcnpvV1FKX2NBYkR3Uk01ckU5VkJuUExPcFE4UUpKR2NKa0FhWF9RUWNTTjhtVEdRV19La213eHlEdlRHcWZ3YTZpZzlCU1B4X1I3QlZpb21Ra1FKUzFkdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      }
+    ],
+    "stored_new": 18,
+    "duplicates_skipped": 0,
+    "note": "headlines are unverified signals, not confirmed financial evidence",
+    "_run_id": 1119
+  },
+  "8_risk_analysis": {
+    "classification": "MODERATE",
+    "findings": [
+      {
+        "category": "high_volatility",
+        "severity": "moderate",
+        "evidence": "ATR 5.6% of price (>4%)",
+        "source": "computed",
+        "date": "2026-12-03",
+        "detected_at": "2026-12-03 15:33:32.237537+00:00"
+      }
+    ],
+    "unassessed_governance_items": [
+      "auditor resignation history",
+      "qualified audit opinions",
+      "related-party transactions",
+      "regulatory actions",
+      "promoter pledging (source unavailable)",
+      "promoter selling (source unavailable)"
+    ],
+    "shares_outstanding_growth_yoy": 0.0,
+    "atr_pct_of_price": 0.0560961655635679,
+    "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
+    "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
+    "_run_id": 1118
+  },
+  "9_fundamental_score": 53.5,
+  "10_technical_score": 75.0,
+  "11_data_confidence": 72.0,
+  "12_short_term_assessment": {
+    "score": 68.5,
+    "technical_view": {
+      "timeframe": "daily",
+      "trend": "bullish",
+      "rsi_14": 60.43103273078006,
+      "macd_histogram": 0.06699363995819974,
+      "breakout": false,
+      "breakdown": false
+    },
+    "entry_zone": {
+      "low": 30.63,
+      "high": 31.59,
+      "basis": "near identified support plus half ATR buffer"
+    },
+    "invalidation_level": 26.78
+  },
+  "13_long_term_assessment": {
+    "score": 59.9,
+    "trend": {
+      "timeframes": [
+        "weekly",
+        "monthly"
+      ],
+      "trend": "sideways",
+      "ema_200_daily": 29.35613139660895,
+      "price_vs_ema_200": "above"
+    },
+    "business_classification": "insufficient_evidence"
+  },
+  "14_investment_thesis": "K.M. Sugar Mills Limited (KMSUGAR) is classified as a 'insufficient_evidence' business with a bullish technical trend. Balanced research score 64.2/100 (fundamental 53.5, technical 75.0, data confidence 72.0, risk 10/100 higher=worse).",
+  "15_thesis_invalidation": [
+    "Daily close below invalidation level 26.78 (2x ATR under support)",
+    "Operating cash flow turning negative in the next annual report",
+    "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
+  ],
+  "16_missing_evidence": {
+    "fundamental_gaps": [],
+    "unassessed_governance": [
+      "auditor resignation history",
+      "qualified audit opinions",
+      "related-party transactions",
+      "regulatory actions",
+      "promoter pledging (source unavailable)",
+      "promoter selling (source unavailable)"
+    ],
+    "valuation_gaps": null,
+    "business_unassessed": [
+      "business model detail (needs annual report reading)",
+      "industry growth rate",
+      "market share and competitor comparison",
+      "customer concentration",
+      "supplier dependency",
+      "expansion projects / order book",
+      "management quality and corporate governance depth"
+    ]
+  },
+  "17_sources": [
+    "yahoo_finance (prices, statements, profile)",
+    "rss_news (headlines, unverified)"
+  ],
+  "labels": [
+    "attractive_valuation",
+    "strong_technical_trend"
+  ],
+  "combined_scores": {
+    "long_term": 59.9,
+    "short_term": 68.5,
+    "balanced": 64.2,
+    "risk_score_higher_is_worse": 10
+  },
+  "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
+  "automation": {
+    "generated_at": "2026-12-03 21:03 IST",
+    "source": "scheduled GitHub Actions run",
+    "rotation_data_date": "2026-12-02 17:04 IST"
+  }
+}

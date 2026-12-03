@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02 17:05 IST",
-  "rotation_last_run_at": "2026-12-02 17:05 IST",
+  "generated_at": "2026-12-03 21:02 IST",
+  "rotation_last_run_at": "2026-12-03 21:02 IST",
   "cycle_started_at": "2026-11-19 09:36 IST",
-  "universe_size": 4984,
-  "ranked_count": 1571,
+  "universe_size": 4980,
+  "ranked_count": 1664,
   "excluded_count": 0,
   "top": [
     {
@@ -135,22 +135,6 @@
       "rank": 8
     },
     {
-      "symbol": "KOVAI",
-      "exchange": "BSE",
-      "verdict": "neutral - balanced 62.0, stored risk 0.0",
-      "name": "Kovai Medical Center and Hospital Limited",
-      "balanced": 62.0,
-      "long_term": 62.4,
-      "short_term": 61.6,
-      "risk": 0.0,
-      "data_confidence": 72.0,
-      "classification": "neutral",
-      "status": "complete",
-      "data_date": "2026-11-24 05:59 IST",
-      "missing_agents": [],
-      "rank": 9
-    },
-    {
       "symbol": "PRIVISCL",
       "exchange": "BSE",
       "verdict": "neutral - balanced 62.0, stored risk 0.0",
@@ -164,7 +148,7 @@
       "status": "complete",
       "data_date": "2026-11-26 03:33 IST",
       "missing_agents": [],
-      "rank": 10
+      "rank": 9
     },
     {
       "symbol": "KMSUGAR",
@@ -180,7 +164,7 @@
       "status": "complete",
       "data_date": "2026-12-02 17:04 IST",
       "missing_agents": [],
-      "rank": 11
+      "rank": 10
     },
     {
       "symbol": "HMVL",
@@ -196,7 +180,7 @@
       "status": "complete",
       "data_date": "2026-11-27 03:35 IST",
       "missing_agents": [],
-      "rank": 12
+      "rank": 11
     },
     {
       "symbol": "BANCOINDIA",
@@ -212,7 +196,7 @@
       "status": "complete",
       "data_date": "2026-11-19 14:11 IST",
       "missing_agents": [],
-      "rank": 13
+      "rank": 12
     },
     {
       "symbol": "CEMPRO",
@@ -228,7 +212,7 @@
       "status": "complete",
       "data_date": "2026-11-19 20:44 IST",
       "missing_agents": [],
-      "rank": 14
+      "rank": 13
     },
     {
       "symbol": "GABRIEL",
@@ -244,7 +228,7 @@
       "status": "complete",
       "data_date": "2026-11-24 06:05 IST",
       "missing_agents": [],
-      "rank": 15
+      "rank": 14
     },
     {
       "symbol": "TANLA",
@@ -260,7 +244,7 @@
       "status": "complete",
       "data_date": "2026-12-02 17:00 IST",
       "missing_agents": [],
-      "rank": 16
+      "rank": 15
     },
     {
       "symbol": "TITANBIO",
@@ -276,7 +260,7 @@
       "status": "complete",
       "data_date": "2026-11-25 04:21 IST",
       "missing_agents": [],
-      "rank": 17
+      "rank": 16
     },
     {
       "symbol": "AJAXENGG",
@@ -292,7 +276,7 @@
       "status": "complete",
       "data_date": "2026-11-19 09:57 IST",
       "missing_agents": [],
-      "rank": 18
+      "rank": 17
     },
     {
       "symbol": "JINDRILL",
@@ -307,6 +291,22 @@
       "classification": "neutral",
       "status": "complete",
       "data_date": "2026-12-01 08:56 IST",
+      "missing_agents": [],
+      "rank": 18
+    },
+    {
+      "symbol": "LALPATHLAB",
+      "exchange": "NSE",
+      "verdict": "neutral - balanced 61.0, stored risk 0.0",
+      "name": "Dr. Lal PathLabs Limited",
+      "balanced": 61.0,
+      "long_term": 61.8,
+      "short_term": 60.2,
+      "risk": 0.0,
+      "data_confidence": 72.0,
+      "classification": "neutral",
+      "status": "complete",
+      "data_date": "2026-12-03 20:59 IST",
       "missing_agents": [],
       "rank": 19
     },

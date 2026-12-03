@@ -5,11 +5,11 @@
     "name": "Filatex India Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 52025880576,
+    "market_cap": 50049818624,
     "website": "https://www.filatex.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-02 11:35:27.177637+00:00",
+    "generated_at": "2026-12-03 15:33:10.039685+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "success",
@@ -78,34 +78,34 @@
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 117.16000366210938,
+      "last_close": 112.70999908447266,
       "emas": {
-        "ema_20": 107.79256852378685,
-        "ema_50": 100.82695108703794,
-        "ema_100": 90.53175797221687,
-        "ema_200": 77.3246289513063
+        "ema_20": 108.26089524385216,
+        "ema_50": 101.2929529692903,
+        "ema_100": 90.97093106358217,
+        "ema_200": 77.67673000881884
       },
       "smas": {
-        "sma_20": 104.92400093078614,
-        "sma_50": 103.75400024414063,
-        "sma_100": 90.34890007019042,
-        "sma_200": 68.15509998321534
+        "sma_20": 106.10850105285644,
+        "sma_50": 104.13160018920898,
+        "sma_100": 90.86540004730224,
+        "sma_200": 68.45784997940063
       },
-      "rsi_14": 66.19290018460859,
+      "rsi_14": 58.68236253324271,
       "macd": {
-        "macd_line": 4.804371008898343,
-        "signal_line": 3.516957971445877,
-        "histogram": 1.287413037452466
+        "macd_line": 4.588985441904825,
+        "signal_line": 3.731363465537667,
+        "histogram": 0.8576219763671578
       },
-      "adx_14": 33.229689216806634,
-      "atr_14": 6.7504232748557,
+      "adx_14": 33.09138593749789,
+      "atr_14": 6.857535898080293,
       "bollinger": {
-        "middle": 104.92400093078614,
-        "upper": 123.18992019722587,
-        "lower": 86.6580816643464
+        "middle": 106.10850105285644,
+        "upper": 123.05691619789152,
+        "lower": 89.16008590782135
       },
-      "volume_sma_20": 3540134.2,
-      "relative_volume": 0.6795801695879212,
+      "volume_sma_20": 3647135.15,
+      "relative_volume": 0.7492480776315624,
       "support": 84.19999694824219,
       "resistance": 123.02999877929688,
       "price_structure": {
@@ -122,18 +122,18 @@
       "momentum_divergence": null,
       "entry_zone": {
         "low": 84.2,
-        "high": 87.58,
+        "high": 87.63,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 70.7,
-      "atr_risk_distance": 6.7504232748557,
+      "invalidation_level": 70.48,
+      "atr_risk_distance": 6.857535898080293,
       "provisional_last_bar": true
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 66.19290018460859,
-      "macd_histogram": 1.287413037452466,
+      "rsi_14": 58.68236253324271,
+      "macd_histogram": 0.8576219763671578,
       "breakout": false,
       "breakdown": false
     },
@@ -143,7 +143,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 77.3246289513063,
+      "ema_200_daily": 77.67673000881884,
       "price_vs_ema_200": "above"
     }
   },
@@ -154,7 +154,7 @@
     "evidence": [],
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 52025880576,
+    "market_cap": 50049818624,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -169,13 +169,13 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 26.566895,
-      "pe_forward": 8.815651,
-      "pb": 3.2552583,
-      "ev_ebitda": 15.411,
-      "ev_sales": 1.186,
+      "pe_trailing": 24.186695,
+      "pe_forward": 8.480813,
+      "pb": 3.131616,
+      "ev_ebitda": 15.171,
+      "ev_sales": 1.167,
       "peg": 12.59,
-      "dividend_yield": 0.25,
+      "dividend_yield": 0.26,
       "industry_pe": null
     },
     "valuation_view_vs_industry": null,
@@ -199,8 +199,8 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -5.039689234235466,
-    "current_price": 117.16000366210938,
+    "margin_of_safety_vs_base_case": -4.810288040143978,
+    "current_price": 112.70999908447266,
     "_run_id": 1068
   },
   "7_news_intelligence": {
@@ -474,9 +474,18 @@
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
+      },
+      {
+        "headline": "Filatex India Stock Forms An Ascending Triangle Pattern Signalling At A Short-Term Bullish Breakout - Trade Brains",
+        "source": "Trade Brains",
+        "published": "Tue, 22 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ2ppY0x3Q2ZBdmlObjQ3WVk2Z24yS0hEOEM3dHh1SE9GWHB0WlZDTGlVTFFGclZrOEJpUWVFcWtSa2l1cGNJOEJ4M1loYW5VanZYWlVwdnFXeWptelpWWE5CY2g4Ni1aSzM1aXdqaWFKYlZUekYtSUl1ZGtweEtuV2k4VFFBMGFVODJtMG9zaGNkdnlZY25OUUVnNVQ2WGhYNVA3c1g2am9ZZVlTSzBiOXZmUTY3WWtaVXdTbVQ3d1ZpZVBBdFBFdU5tczZSaVRnSFRrTjBkd3luNnAwTUlr?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
       }
     ],
-    "stored_new": 30,
+    "stored_new": 31,
     "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
     "_run_id": 1070
@@ -487,10 +496,10 @@
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 5.8% of price (>4%)",
+        "evidence": "ATR 6.1% of price (>4%)",
         "source": "computed",
-        "date": "2026-12-02",
-        "detected_at": "2026-12-02 11:35:26.832875+00:00"
+        "date": "2026-12-03",
+        "detected_at": "2026-12-03 15:33:09.679922+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -502,47 +511,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0004570744307550543,
-    "atr_pct_of_price": 0.05761713096496641,
+    "atr_pct_of_price": 0.060842302846092496,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1069
   },
-  "9_fundamental_score": 55.0,
-  "10_technical_score": 56.0,
+  "9_fundamental_score": 58.0,
+  "10_technical_score": 65.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 55.7,
+    "score": 62.9,
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 66.19290018460859,
-      "macd_histogram": 1.287413037452466,
+      "rsi_14": 58.68236253324271,
+      "macd_histogram": 0.8576219763671578,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 84.2,
-      "high": 87.58,
+      "high": 87.63,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 70.7
+    "invalidation_level": 70.48
   },
   "13_long_term_assessment": {
-    "score": 55.3,
+    "score": 60.1,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 77.3246289513063,
+      "ema_200_daily": 77.67673000881884,
       "price_vs_ema_200": "above"
     },
     "business_classification": "insufficient_evidence"
   },
-  "14_investment_thesis": "Filatex India Limited (FILATEX) is classified as a 'insufficient_evidence' business with a bullish technical trend. Balanced research score 55.5/100 (fundamental 55.0, technical 56.0, data confidence 72.0, risk 10/100 higher=worse).",
+  "14_investment_thesis": "Filatex India Limited (FILATEX) is classified as a 'insufficient_evidence' business with a bullish technical trend. Balanced research score 61.5/100 (fundamental 58.0, technical 65.0, data confidence 72.0, risk 10/100 higher=worse).",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 70.7 (2x ATR under support)",
+    "Daily close below invalidation level 70.48 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -572,17 +581,17 @@
     "rss_news (headlines, unverified)"
   ],
   "labels": [
-    "neutral"
+    "strong_technical_trend"
   ],
   "combined_scores": {
-    "long_term": 55.3,
-    "short_term": 55.7,
-    "balanced": 55.5,
+    "long_term": 60.1,
+    "short_term": 62.9,
+    "balanced": 61.5,
     "risk_score_higher_is_worse": 10
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-02 17:05 IST",
+    "generated_at": "2026-12-03 21:03 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-24 06:02 IST"
   }

@@ -5,11 +5,11 @@
     "name": "Tata Consultancy Services Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 9135671214080,
+    "market_cap": 9045218951168,
     "website": "https://www.tcs.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-02 11:35:39.152393+00:00",
+    "generated_at": "2026-12-03 15:33:23.518305+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "success",
@@ -54,7 +54,7 @@
     },
     "ownership": {
       "promoter_or_insider_holding_pct": 0.71795,
-      "institutional_holding_pct": 0.17886,
+      "institutional_holding_pct": 0.17886999,
       "promoter_pledge_pct": null
     },
     "red_flags": [],
@@ -77,34 +77,34 @@
     "assessment": "sideways",
     "daily": {
       "timeframe": "1d",
-      "last_close": 2525.0,
+      "last_close": 2500.0,
       "emas": {
-        "ema_20": 2489.175906123821,
-        "ema_50": 2407.9864596856646,
-        "ema_100": 2372.1615147509165,
-        "ema_200": 2468.6950077797046
+        "ema_20": 2490.2067722072666,
+        "ema_50": 2411.5948338156386,
+        "ema_100": 2374.692969904335,
+        "ema_200": 2469.006493614459
       },
       "smas": {
-        "sma_20": 2479.1525146484373,
-        "sma_50": 2348.6550048828126,
-        "sma_100": 2322.0069995117187,
-        "sma_200": 2360.954000244141
+        "sma_20": 2479.022509765625,
+        "sma_50": 2356.6350048828126,
+        "sma_100": 2326.5294995117188,
+        "sma_200": 2358.7184997558593
       },
-      "rsi_14": 55.11460811311458,
+      "rsi_14": 52.843827336635115,
       "macd": {
-        "macd_line": 51.44953121789786,
-        "signal_line": 43.073333904387496,
-        "histogram": 8.37619731351036
+        "macd_line": 46.029898474847414,
+        "signal_line": 43.66464681847948,
+        "histogram": 2.3652516563679313
       },
-      "adx_14": 25.80137944173689,
-      "atr_14": 78.33542966514158,
+      "adx_14": 24.803090566366887,
+      "atr_14": 77.63647389106897,
       "bollinger": {
-        "middle": 2479.1525146484373,
-        "upper": 2644.2241535060834,
-        "lower": 2314.080875790791
+        "middle": 2479.022509765625,
+        "upper": 2644.0204738730918,
+        "lower": 2314.024545658158
       },
-      "volume_sma_20": 268376.65,
-      "relative_volume": 0.8578279816817148,
+      "volume_sma_20": 274181.35,
+      "relative_volume": 1.3437566048894283,
       "support": 2318.0,
       "resistance": 2640.0,
       "price_structure": {
@@ -115,24 +115,24 @@
         "lower_lows": false
       },
       "trend": "sideways",
-      "trend_strength": "strong",
+      "trend_strength": "weak",
       "breakout": false,
       "breakdown": false,
       "momentum_divergence": null,
       "entry_zone": {
         "low": 2318.0,
-        "high": 2357.17,
+        "high": 2356.82,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 2161.33,
-      "atr_risk_distance": 78.33542966514158,
+      "invalidation_level": 2162.73,
+      "atr_risk_distance": 77.63647389106897,
       "provisional_last_bar": true
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 55.11460811311458,
-      "macd_histogram": 8.37619731351036,
+      "rsi_14": 52.843827336635115,
+      "macd_histogram": 2.3652516563679313,
       "breakout": false,
       "breakdown": false
     },
@@ -142,7 +142,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 2468.6950077797046,
+      "ema_200_daily": 2469.006493614459,
       "price_vs_ema_200": "above"
     }
   },
@@ -156,7 +156,7 @@
     ],
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 9135671214080,
+    "market_cap": 9045218951168,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -171,13 +171,13 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 17.621607,
-      "pe_forward": 15.716841,
-      "pb": 7.6779456,
-      "ev_ebitda": 12.467,
-      "ev_sales": 3.206,
+      "pe_trailing": 17.524183,
+      "pe_forward": 15.561228,
+      "pb": 7.6019263,
+      "ev_ebitda": 12.017,
+      "ev_sales": 3.091,
       "peg": 2.37,
-      "dividend_yield": 1.84,
+      "dividend_yield": 1.9,
       "industry_pe": null
     },
     "valuation_view_vs_industry": null,
@@ -201,8 +201,8 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -0.17540704481554173,
-    "current_price": 2525.0,
+    "margin_of_safety_vs_base_case": -0.16376935130251657,
+    "current_price": 2500.0,
     "_run_id": 1096
   },
   "7_news_intelligence": {
@@ -217,10 +217,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Tata Consultancy Services Limited (TCS.NS) latest stock news and headlines - Yahoo Finance UK",
-        "source": "Yahoo Finance UK",
-        "published": "Wed, 25 Nov 2026 09:01:48 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40aHFlMTJhTE9QS3d2dlN6enhEdFBwWHpCX0NOTXpnY0FrbU5Jb0oxb0RfMEQxTW5tZkJFMkd1bmRQVFA2UWs3S29ickg3RWZJaVJhS19hUVFGTmM?oc=5",
+        "headline": "Tata Consultancy Services (NSEI:TCS) - Stock Analysis - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdURVTVFFYVdOREE4V3lFMlFNRUQ2SF95TDNpekozUFo1NnZ2SE1WYkZEV1B2cHhNQW9LM2lPeXhydDRzYjdpbVFlQ0dCOEpXVjJkOVBmWkRfcUY4Y1NURVRlYnVUT0hSZ0dfemxKRUpBdGRpUVlmVGJ0SjRKc2ZDZ1JjUldQTVBL?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnV6ajlIQV9tZmRhblEwR0NvUkZ5emFFbnk4SlZDdzAwRVdtX1hmcDV6ZV9YaHZGMGhPSUxNaWpsR0RXYUZSaWhZLUlaMWVTb1dyWUdFS2ZrVFFnbkJaaUNOWVM1bmhvVkQ1YXRxSnpPdnpDaHJWWkZLUGlEdlI4ekZRaU93TTVIQU5pVlV4Uzh3dw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -231,15 +240,6 @@
         "published": "Sun, 30 Aug 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3pqblMxRWRERm9oZGVjY2hvSnlUVm8zaUxUNHNzYWtUZWN5dVJYVU1EQjZqN3RzMGR5RVlDcW1uT0Z6ZmdoYTdBY05WaTQ4VFNTbHVrN0JtM0c3NXlzc2xuM19ma2swMkhVSVI4YzNQdGJBcDRCZW9mbVBURVFIdG5zR05ucVZfTUJWU0hDcGhkOFVZMHN3RERnekNJMkdXNk0ySnRNZm84ek9oeldscHVCcTNtQW9QWjduTDB4a1N6ck0?oc=5",
         "sentiment": "positive",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Analysts Have Made A Financial Statement On Tata Consultancy Services Limited's (NSE:TCS) Second-Quarter Report - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Sun, 11 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa1U2UVhlSXM2WG5QeE45Y19zM2NuNDF4RFZGTnJheHV1dnVzTW9WVWc4YzM3dWhoY3dVdFZoalppQ2VoSDN0YVRCRnF4NzJIdXFsbE1VbHRnTjB1SThBU3RQeExNWEp1WjZRZi1uVnNEclMtdVVFOE1MM1A1eHJCaGRGVjBzbjFUb3VYVTBsQ3BZRnJiTlJkSnVuWG9KM0FPblpBcUxQNHFLVWRFTTdaZUdXWnhmUXp0cVZCajM1Y290bmx6TXFFWEhjRG5nbXdMSmQyUjVvWDloY082MnJOUm1vTdIB6AFBVV95cUxOLUp4NFdyLXIweF83Z1dEMGdwZzM0T21rNWtmVU40SWNZaU1XZF9KVFZHcjZDRXdiMTFodGEta20xc3c5a1pvRkc1NnBkSklDb053elJfa2E2cVBzalBmdlNWZUFoOHBGYkZ4SnF4aFVGdFdub244cEFyeVZIS1pZOXBVT0o0TGhOLWtOeFhmVFJfbXJRWHZfVlRNb3J0Sk9ZQnJyMDAyUUNNS2VPd1ZIa2hsOVlUNlVGU1hGS0UtUGtXVWNLb2l1Rl8wa3Q5MmlEbm1YazhiWUhJSGowRFVfdnlrNWdXbWV5?oc=5",
-        "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
@@ -262,20 +262,20 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Tata Consultancy Services Limited (TCS) Receives a Hold from Bernstein - The Globe and Mail",
+        "source": "The Globe and Mail",
+        "published": "Thu, 26 Nov 2026 12:00:59 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYVY1V1l5LTJ2MGtUdHFTcnpJZk1MczlwWHlLNjBvdF9oUEZfQ2NlLVh1dURfMEwwUmRuUElwbGdFeF85c01uMTFoQWJCbWcyYUdyaDhiX0M1LTdrX0FLY0VZSzZzWDFGeG1VSC1kblQzbzlhc1VneWNYaGV2SV9CeUExRkhsYTRqMm1UU3J5eTBIaVZQLXhTQkk4cDFTWVRkZDE3RHN4ZHNUYzdXQ21lSTV1S2g2dkI4OG9OVGpfMGJQbnVlRWgxdXp5U2d2aWNMbTZOeFlBYkRwLUU4blQzd3NrOA?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "TCS shareholders approve financial statements and dividends at 31st AGM - scanx.trade",
         "source": "scanx.trade",
         "published": "Tue, 09 Jun 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTIyR2xQRkFrdTlHbTFhLV9kS1VOMnNLZHB4WmhuTmEwYkdjeEV6bU11aE9yek0tWkpDZVdETjNRaVdOQ2YydlNsRVg5QlhuM0RpUTRhTWRyZC03aWNtMHptclVuM1h0NldpdkxfNE1mV0RwMXBTX0lGc0NWR1NRZXFDanlnQWplTEhxMkY2ZDI5VERKbW1rWmxWa1pvTXVXdXBGd1VsYkpFU2FDdzczdmtyVHRWMUh2R2lFSjdVWUlRSmM0OTNn?oc=5",
         "sentiment": "positive",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Nirmal Bang Sec. Keeps Their Sell Rating on Tata Consultancy Services Limited (TCS) - The Globe and Mail",
-        "source": "The Globe and Mail",
-        "published": "Mon, 12 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbkg4dURGTjJIN1hLR1hVeVU2TXNxQlNURmw3eHRWRVJqdERKdFJOSGdnWmN5MUhaLWs1bGJZeV9TNHIteVczR09pQUU5XzcybVJIZlFoeUhEQ1F3YTcyREpuTl83YlRYNWFITFJzcUJHVW1TMGc5U0xXMlRpcENrYnpHTjNzeFFDR2RtMnRTOVNRRXBTYTlsLUJLYkdQOWhZdHc1WWRwMXdublZKWkhBYTJEMlpEN2w4eTFTaEVEbk5HVV81R2M3dVlNSXJlSlJTb3lnSUFoMk4wM2VtLVQ4cnBVZWcxQnZ5d1BySUNYVHl4U2c?oc=5",
-        "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
@@ -316,19 +316,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Be Sure To Check Out Tata Consultancy Services Limited (NSE:TCS) Before It Goes Ex-Dividend - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Wed, 20 May 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOamtKV3pOdFBOS1dxZGJYVjMyLTlQWUlKWWVTb0VVZUd4N1dQXzRFNm5kTVFuOW5ZYURDQ3p0MWZyTXRrVnExRDBrZmVhWVBUSTFXQ1VqRDB3cUtCM0s4N24tMGprVHZkZGZTdlZETkNJSkJyYm9XZ2ZqSkFuclNGQjVBdEloR0hqUVVJV29fd25qME0yWmR1M2dBVTYxbm9aZmR6TUFxN05Fd2RqdmtrdXJFbDV3MFhmRk9NeFloeWhZWUhoZVUxZEZYaUVDRHlXaTFqTU5rRUtmZEROMGd5TTFZUdIB6AFBVV95cUxOc3BrN0NDWVZEV1NNRmJWT2czQWRvZWlZdkF1Nk9wUjNwVHIwdDJ6LThraEFkZVM2N1RtWVJ0SUdiUGQ3ZmdjemJlM0NSdkZ0X0tjVURnTFJWN0J5UkhoMEhsVzNWVkNJWUdfdGdlVm0wbUtwbThfUW9sQ0JDSm5acXdXXzFPZnNObmtlb1JfWkNDQVgzc2dIcklpbzlMdHY4cGNwZWFMbGVSZWNaTWdTajBuU1VYQmI1QjM5aWYzQTdXX2tYbGlqdjNEajUtWWdhb190NmJ5TFZNdDhzQzRyd1RkNERlZThP?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
+        "headline": "Nirmal Bang Sec. Keeps Their Sell Rating on Tata Consultancy Services Limited (TCS) - The Globe and Mail",
+        "source": "The Globe and Mail",
+        "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbkg4dURGTjJIN1hLR1hVeVU2TXNxQlNURmw3eHRWRVJqdERKdFJOSGdnWmN5MUhaLWs1bGJZeV9TNHIteVczR09pQUU5XzcybVJIZlFoeUhEQ1F3YTcyREpuTl83YlRYNWFITFJzcUJHVW1TMGc5U0xXMlRpcENrYnpHTjNzeFFDR2RtMnRTOVNRRXBTYTlsLUJLYkdQOWhZdHc1WWRwMXdublZKWkhBYTJEMlpEN2w4eTFTaEVEbk5HVV81R2M3dVlNSXJlSlJTb3lnSUFoMk4wM2VtLVQ4cnBVZWcxQnZ5d1BySUNYVHl4U2c?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Tata Consultancy Services Limited (TCS.BO) latest stock news and headlines \u2013 Yahoo Finance - Yahoo Finance Singapore",
-        "source": "Yahoo Finance Singapore",
-        "published": "Wed, 25 Nov 2026 12:26:08 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpQjVQTjZEeDQ1VFJOQlNIaFhnLThmaGJITkNBYmluYnZDQ0N1V3d5d25Ubl91QkxydUs2SjVVYTlOS3dmQnJJeGZqRml5VFBzWXdhbmVJR2h0S2c?oc=5",
+        "headline": "Analysts Have Made A Financial Statement On Tata Consultancy Services Limited's (NSE:TCS) Second-Quarter Report - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Sun, 11 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa1U2UVhlSXM2WG5QeE45Y19zM2NuNDF4RFZGTnJheHV1dnVzTW9WVWc4YzM3dWhoY3dVdFZoalppQ2VoSDN0YVRCRnF4NzJIdXFsbE1VbHRnTjB1SThBU3RQeExNWEp1WjZRZi1uVnNEclMtdVVFOE1MM1A1eHJCaGRGVjBzbjFUb3VYVTBsQ3BZRnJiTlJkSnVuWG9KM0FPblpBcUxQNHFLVWRFTTdaZUdXWnhmUXp0cVZCajM1Y290bmx6TXFFWEhjRG5nbXdMSmQyUjVvWDloY082MnJOUm1vTdIB6AFBVV95cUxOLUp4NFdyLXIweF83Z1dEMGdwZzM0T21rNWtmVU40SWNZaU1XZF9KVFZHcjZDRXdiMTFodGEta20xc3c5a1pvRkc1NnBkSklDb053elJfa2E2cVBzalBmdlNWZUFoOHBGYkZ4SnF4aFVGdFdub244cEFyeVZIS1pZOXBVT0o0TGhOLWtOeFhmVFJfbXJRWHZfVlRNb3J0Sk9ZQnJyMDAyUUNNS2VPd1ZIa2hsOVlUNlVGU1hGS0UtUGtXVWNLb2l1Rl8wa3Q5MmlEbm1YazhiWUhJSGowRFVfdnlrNWdXbWV5?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -358,6 +358,15 @@
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNY2FMYWt4RUdHeUk3UzBCUnZFak5sTi1uck54Q3NUMWRTTThfVlZwUFlRX080Y3NSZHlqWWtBQTVqeFg5dkJtV19VS3ZOVFpVUnhMaFNST3BSRVlZUzJIc0hRSExGS0VkS3h0YkZXcnRzRWVZQkdKU2d2a3JpWVlwWEk0ekt6bVNIaFR5TEtROGVMdDNIdm1aQWF0Z2FjM0NvN1ZiQ0puXzR4ODFyNEhwQkZBMzdHYzA0S3RLdEgzUkpPeTMxVHRyRTRPdWJDajRXMXhIazdmWXlrNnV1all2OTQtQ1FuWG5RYllBd3hOam1CMU5YckRr?oc=5",
         "sentiment": "positive",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Be Sure To Check Out Tata Consultancy Services Limited (NSE:TCS) Before It Goes Ex-Dividend - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Wed, 20 May 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOamtKV3pOdFBOS1dxZGJYVjMyLTlQWUlKWWVTb0VVZUd4N1dQXzRFNm5kTVFuOW5ZYURDQ3p0MWZyTXRrVnExRDBrZmVhWVBUSTFXQ1VqRDB3cUtCM0s4N24tMGprVHZkZGZTdlZETkNJSkJyYm9XZ2ZqSkFuclNGQjVBdEloR0hqUVVJV29fd25qME0yWmR1M2dBVTYxbm9aZmR6TUFxN05Fd2RqdmtrdXJFbDV3MFhmRk9NeFloeWhZWUhoZVUxZEZYaUVDRHlXaTFqTU5rRUtmZEROMGd5TTFZUdIB6AFBVV95cUxOc3BrN0NDWVZEV1NNRmJWT2czQWRvZWlZdkF1Nk9wUjNwVHIwdDJ6LThraEFkZVM2N1RtWVJ0SUdiUGQ3ZmdjemJlM0NSdkZ0X0tjVURnTFJWN0J5UkhoMEhsVzNWVkNJWUdfdGdlVm0wbUtwbThfUW9sQ0JDSm5acXdXXzFPZnNObmtlb1JfWkNDQVgzc2dIcklpbzlMdHY4cGNwZWFMbGVSZWNaTWdTajBuU1VYQmI1QjM5aWYzQTdXX2tYbGlqdjNEajUtWWdhb190NmJ5TFZNdDhzQzRyd1RkNERlZThP?oc=5",
+        "sentiment": "positive",
+        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -397,10 +406,28 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "TCS Publishes Q2 FY27 Audited Results in Leading Dailies - The Globe and Mail",
+        "source": "The Globe and Mail",
+        "published": "Sun, 11 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS2duTGt3Tml3MFk1VFNiTTFMUDljOUw3ckZPQWlfcnpCNGJHTERFckRyNU9nSjNEVW9reHZ5VjJJcGx2d1ZrYTU3MTBTUDREbUI0UDhEYWNTV2ZaWnc2SUh0bXgxUjBXVUp0eVRpeHRtSGpsSmNyYmZEdW4tclV2VmJLSXFHaUhBV0E4WW9jVXY1UFFvZGsyRUFKOGNLeUVrVEYwX2hPYjd5VllpeGZyM3hZdnFJXzhMLWtPVTh1NnZyVmw5WEFwTy1KX1FoOWRFTG9V?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Investors in Tata Consultancy Services (NSE:TCS) have unfortunately lost 21% over the last year - Simply Wall St",
         "source": "Simply Wall St",
         "published": "Mon, 26 Jan 2026 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQnZ3ektuRWU4WnpZQkI3VFZ6VXVjckZQYm9ZQzZ0cXFpYk8zQ0VTNlo0eXNiV1pZUjhaLUNYSjAzUWtqbUtsbHJZSXkzYW4yRDNWLURiSGdpa0N3NzA1b0M5WFV4MWM0T180c1BIRm5LcWtuV0dVeVdGWndHcm9DQkswcWxTVTQ3TkdfRGdIOWdzLS1RaVBIbkxjNnJwQTFvTFpyZ1BmRm1rd1VsczJKYnl4LVJxT3lqbV9BQzBybzJseFp6X2g5MUVYVkNFdk1sWnlWX2ctSzUxQVFreFNXanFCd9IB6AFBVV95cUxNUGZLX3Bwdjc3VW5fUEFHR3pCQXdRVzNLdEFJS1otaEFFcG8wMEI2UV9tUlZlSTRWdjREMjItWUU0d1pfZl90RFctUjJQbFV5bXFJcURjcmUwTVM4RUdZNHd3UGFUekJmc2dmNXFZVXdBcVRQZk9OZFM1Sl9zZ0NxVjVfZzZzRTE0VVBpelp0bGgyVVdPRndmdTQzb3lPbnhsYVE0XzN0MUlCVjg0RkJ1TDRLaUNtTTd3NHN3Wk9SaHFsYUJwU09LeWVObUJLN0diX21LYVY5eGxNcTQ5VVp3bmhYN0gtOEJX?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Tata Consultancy Services Limited's (NSE:TCS) Share Price Could Signal Some Risk - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Wed, 31 Dec 2025 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVRTSHhyRTlJdFJYNndTclYtejlVWmFTYW9mam13b0t1VG9rZWRiYXB5aVc0T2pDUkZ4UjBOUjBhc2tzUnVDYnJ5SmlmVllLYlFaek1yd3BHVVA2YlhiQkViMURNcjZLQVY1Zkw3bGJZVXFnSFNHYnM4dEdrd2oyX0Q0Szh1TXdoVkhyZks2Q1dMeHA5dU5TQmphdEVYSjZmb1k5VGt1ckFZeldsVk0xTmhhUWY5cGgyTzUtUExVbmRhS3R0YVRZSVBXYkRQSjBqOHRxUDBMMS1KRUN1TUlWLW5n0gHnAUFVX3lxTE1acFN4VjNqN0ctWGp4b08tYkhyQnJOOEdqaE1GY3RPZkJmQzdCUmFJWkZBNEYxenJVazF6V1pXWlQ2VGlCQk82YXc5T0JxRDlQWUloc1VMM1ZlRzRaSTVQY3Z6N3NNOXZqQzk2N01zWXRLT0ZRZWdJS1dsNFJoZnJlQ1YyZkN2MWt1VzBKSlBpYjZReTd4dmREM1FOdzVWdkJQakR3YlRDbEUwdlBtbmZ0UkdFejZhZERQTVJvYy1DYm9XQ3lPSlhXMVZlXzYzdHVZc3pxaC0xM09GV2h6RWxIN1MtYlRuOA?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -412,6 +439,15 @@
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSWh3Q0ZKaFRuUHFNU1NlcEhTZGdUT3piV1g2Mk83REVzV0ZYaFZ2RExvcVd6a3J2VENmMF9yUWFueFJuWS1SOFhiOXU0ZlR4S29HdjZKSEl3VGpJMXdjYXdLY3lBYmMwbjloVW5qUllsQkhJNWt5SGMyUHlUWXc5TDhiUzk2Ykx1MzkyUUxzaUpFbmQ4QWtOclEtVDFEU1ZHdGRfbTc4YXpEcTI2bmVOc2k2NnUwaGZRWVpRX3IxTlNVMll0NUxwbE1zSWRwRGVmSkQ1eUxNNmZ2Zw?oc=5",
         "sentiment": "positive",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Best AI Stocks in India - Investing.com",
+        "source": "Investing.com",
+        "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LNEtHcE9qRHdqUUxpSHRzQkctQ3dEX1hfMWsyVFM3VS0zczl6TEs3elpSUENLUTRqblJiV2g0ekhGSDdqR0IzVXYtQ01DNlZ1eXlLaHdGYkNUM2tiaDU2X2szZ1dEMHNmUVA1Z052RDZoMjZMVEltQg?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
         "verification_status": "unverified"
       },
       {
@@ -505,6 +541,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Tata Consultancy Services Limited (TCS.NS) latest stock news and headlines - Yahoo Finance UK",
+        "source": "Yahoo Finance UK",
+        "published": "Fri, 30 Jun 2017 22:41:46 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40aHFlMTJhTE9QS3d2dlN6enhEdFBwWHpCX0NOTXpnY0FrbU5Jb0oxb0RfMEQxTW5tZkJFMkd1bmRQVFA2UWs3S29ickg3RWZJaVJhS19hUVFGTmM?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Tata Consultancy Services Limited (TCS.NS) stock historical prices and data - Yahoo Finance Singapore",
         "source": "Yahoo Finance Singapore",
         "published": "Thu, 08 Jun 2017 21:43:43 GMT",
@@ -521,46 +566,10 @@
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
-      },
-      {
-        "headline": "Tata Companies' Stock Data - The Tata group. Leadership with Trust.",
-        "source": "The Tata group. Leadership with Trust.",
-        "published": "Fri, 25 Jan 2019 13:35:17 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LS0J6Q0xTazB4ZGdENmcyVnFMa2w4LUYxclhPcjNDd0Fta3VFUlJyQ2ktQjZpalMwV0VDVFJnTnhqWHJoeUFJM09FOXRCYTd0czFB?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Tata Consultancy Services Limited (TCS.NS) stock historical prices and data - Yahoo Finance UK",
-        "source": "Yahoo Finance UK",
-        "published": "Sun, 11 Jun 2017 21:33:50 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oNHFPVDIweHoyaTNBTmZJMlh0OGl3ZlBzVDBSZmxjN0w2eExoLVBnRTYyNUpDcEdUckpIaXUxX2o0TVZQZWJBLXVUVzM2VkpMVlI3YkxtVjFXdmFOMGJJ?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Tata Consultancy Services Limited (TCS.NS) stock historical prices and data - Yahoo Finance Australia",
-        "source": "Yahoo Finance Australia",
-        "published": "Sat, 01 Jul 2017 23:07:31 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nMGFpVW1RSWQ0NVlkUjFsT3Q4SmhJaGlGX3FXMnpURkNaT19UWXhDX1Y0TU5Tamp4Y0ZKdEtPQnhUZGJ4eE8wWGJ5SmNkbTJGN2FhN1VFSUdid3J4S0Yw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Mon, 03 Oct 2022 06:37:26 GMT",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnV6ajlIQV9tZmRhblEwR0NvUkZ5emFFbnk4SlZDdzAwRVdtX1hmcDV6ZV9YaHZGMGhPSUxNaWpsR0RXYUZSaWhZLUlaMWVTb1dyWUdFS2ZrVFFnbkJaaUNOWVM1bmhvVkQ1YXRxSnpPdnpDaHJWWkZLUGlEdlI4ekZRaU93TTVIQU5pVlV4Uzh3dw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
       }
     ],
-    "stored_new": 39,
-    "duplicates_skipped": 1,
+    "stored_new": 40,
+    "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
     "_run_id": 1098
   },
@@ -576,47 +585,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.03102393254065013,
+    "atr_pct_of_price": 0.03105458955642759,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1097
   },
   "9_fundamental_score": 64.0,
-  "10_technical_score": 58.0,
+  "10_technical_score": 60.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 59.8,
+    "score": 61.2,
     "technical_view": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 55.11460811311458,
-      "macd_histogram": 8.37619731351036,
+      "rsi_14": 52.843827336635115,
+      "macd_histogram": 2.3652516563679313,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 2318.0,
-      "high": 2357.17,
+      "high": 2356.82,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 2161.33
+    "invalidation_level": 2162.73
   },
   "13_long_term_assessment": {
-    "score": 62.2,
+    "score": 62.8,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 2468.6950077797046,
+      "ema_200_daily": 2469.006493614459,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "Tata Consultancy Services Limited (TCS) is classified as a 'average' business with a sideways technical trend. Balanced research score 61.0/100 (fundamental 64.0, technical 58.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 45.9% (>15%): capital allocated effectively; operating margin 25.1%: pricing power evidence.",
+  "14_investment_thesis": "Tata Consultancy Services Limited (TCS) is classified as a 'average' business with a sideways technical trend. Balanced research score 62.0/100 (fundamental 64.0, technical 60.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 45.9% (>15%): capital allocated effectively; operating margin 25.1%: pricing power evidence.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 2161.33 (2x ATR under support)",
+    "Daily close below invalidation level 2162.73 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -649,14 +658,14 @@
     "neutral"
   ],
   "combined_scores": {
-    "long_term": 62.2,
-    "short_term": 59.8,
-    "balanced": 61.0,
+    "long_term": 62.8,
+    "short_term": 61.2,
+    "balanced": 62.0,
     "risk_score_higher_is_worse": 0
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-02 17:05 IST",
+    "generated_at": "2026-12-03 21:03 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-12-01 08:54 IST"
   }
