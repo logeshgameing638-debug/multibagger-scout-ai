@@ -5,11 +5,11 @@
     "name": "TPL Plastech Limited",
     "sector": "Consumer Cyclical",
     "industry": "Packaging & Containers",
-    "market_cap": 6817462272,
+    "market_cap": 6387665408,
     "website": "https://www.tplplastech.in"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-03 15:33:26.541001+00:00",
+    "generated_at": "2026-12-04 21:25:08.595098+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "success",
@@ -81,8 +81,8 @@
       "emas": {
         "ema_20": 74.80940760021167,
         "ema_50": 71.79953964333494,
-        "ema_100": 71.18216289683674,
-        "ema_200": 71.11114091293798
+        "ema_100": 71.18216289682822,
+        "ema_200": 71.11113902042975
       },
       "smas": {
         "sma_20": 73.97949981689453,
@@ -126,7 +126,7 @@
       },
       "invalidation_level": 56.06,
       "atr_risk_distance": 4.586143597900071,
-      "provisional_last_bar": true
+      "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
@@ -142,7 +142,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 71.11114091293798,
+      "ema_200_daily": 71.11113902042975,
       "price_vs_ema_200": "above"
     }
   },
@@ -155,7 +155,7 @@
     ],
     "sector": "Consumer Cyclical",
     "industry": "Packaging & Containers",
-    "market_cap": 6817462272,
+    "market_cap": 6387665408,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -170,12 +170,12 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 21.580246,
-      "pe_forward": 4.7785673,
-      "pb": 3.9406645,
-      "ev_ebitda": 13.408,
-      "ev_sales": 1.366,
-      "peg": 0.96,
+      "pe_trailing": 20.219751,
+      "pe_forward": 4.4773097,
+      "pb": 3.6922312,
+      "ev_ebitda": 13.2,
+      "ev_sales": 1.345,
+      "peg": 1.01,
       "dividend_yield": 1.56,
       "industry_pe": null
     },
@@ -225,10 +225,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TPL Plastech Ltd (NSE: TPLPLASTEH) Rises 12.00% as Stock Draws Market Attention - Kalkine India",
-        "source": "Kalkine India",
-        "published": "Wed, 30 Sep 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVRjRTJXZ0pDVVduOGFnSjJ5UUZiSkVzckhycmZZTXJxcGxtcVAxSlRoQ0xjdWt5eXZ5bWtvV3g0Vk11MnpiNU1ib1RsZV9CUzM0al9ENGZHRDQyelhjM1JjNEJSVnV2MjNPTUc0THdQR0dZcEdiOXI5Y2pRclRCbzc3aVIzaWwxZVB5d1o1dXFPTnAwc1FCRkxfUktUSnFHOThsaThDSFNSSUFnYzVGTTNvcGt6Sk04b3Rj?oc=5",
+        "headline": "TPL Plastech Ltd arm commences operations for manufacturing of IBCs at Bhuj, Gujarat - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd2cxNlJJeTFEcTV4RWRYekpMTlk4dWI0d2o4ZF84LVhhM1FNWmNZbEN3eTY0M0ZJeVRtTmVPRGM0OC1YY2N3U1Nyc2ZkVUw2dDY0XzBONzBzcDBtaEtiRHBJRUVFek1EZkNuc0xITlh3MFk1X040c2R5bFdtWXVwMjVHWkdIT0dfdDBxbFgyV1QyY0hyMGdBZE51REhoUUdxYmFndnhJRUw0aHBKRFhSQklzT2VWSTdmQTJxRQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -261,10 +261,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TPL Plastech Limited (TPLPLASTEH.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "source": "Yahoo! Finance Canada",
-        "published": "Wed, 21 Feb 2018 18:31:51 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGSG12UUp5Vk0zdjVGbnZtWE1wSFlVRS1IbDIzSE44X0FUQm1hU2trYkxqR1h0SkZ2d2xFUzJ5YWlReENiOEEzNjBMNlRHODFzenczOFBXaEQ5bURjbXc?oc=5",
+        "headline": "Time Technoplast To Merge With TPL Plastech And Invest \u20b950 Crore For Future Growth - Sahi",
+        "source": "Sahi",
+        "published": "Thu, 27 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa3ZHUjY5OTh2UWRQa0NZZXFpMV9Tdl8tc0JmejFFQWJIVlV0SGNZUF84TnFIYU9HNGdkbTNKcEo0OXdJVENfSkE3MWllYjhtb21lRTJDUlRnQUlfNF9jbzRRanBQZ3k5N1lHSjZvYmo2c0pibERTYkRKVkZKRXc3YjZiRWNoalNQalJ0S21wSHhyRFZEdGkteGExWnlOMzBBWElOYWNJT2RiQV9kYVh5d2Q2NFVYN2hfc05tdA?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -279,19 +279,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Time Technoplast To Merge With TPL Plastech And Invest \u20b950 Crore For Future Growth - Sahi",
-        "source": "Sahi",
-        "published": "Thu, 27 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa3ZHUjY5OTh2UWRQa0NZZXFpMV9Tdl8tc0JmejFFQWJIVlV0SGNZUF84TnFIYU9HNGdkbTNKcEo0OXdJVENfSkE3MWllYjhtb21lRTJDUlRnQUlfNF9jbzRRanBQZ3k5N1lHSjZvYmo2c0pibERTYkRKVkZKRXc3YjZiRWNoalNQalJ0S21wSHhyRFZEdGkteGExWnlOMzBBWElOYWNJT2RiQV9kYVh5d2Q2NFVYN2hfc05tdA?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "TPLPLASTEH Stock Price and Chart \u2014 NSE:TPLPLASTEH - TradingView",
-        "source": "TradingView",
-        "published": "Fri, 21 Jul 2017 02:27:01 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtZkgzcFpta240NzFCTFZBVmMtRDJCUG5iR0pmSEUzLVJxemd3RkhleWhuT3ZoZWdwY0prajNOZ3ZUb0tQcC01Uzc0dWZiTm9VLTJkY3MtZ000NHRMTnRKdw?oc=5",
+        "headline": "TPL Plastech Limited (TPLPLASTEH.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "source": "Yahoo! Finance Canada",
+        "published": "Wed, 21 Feb 2018 18:31:51 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGSG12UUp5Vk0zdjVGbnZtWE1wSFlVRS1IbDIzSE44X0FUQm1hU2trYkxqR1h0SkZ2d2xFUzJ5YWlReENiOEEzNjBMNlRHODFzenczOFBXaEQ5bURjbXc?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -324,30 +315,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TPL Plastech Board Approves Merger with Parent Company Time Technoplast - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Tue, 29 Sep 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlJdVRwaVQwVXRqUzZ1VUhzSWd5NGZlNmRWUDBrZllhdXNfeHlLTG9xM3JDVkpEaWdTWU92eGtCZUJtWEpmRHFVZDk1bmxIRVphNWNSVU8yenBDdGs5ZkN1NEdoQjVidGZBdVhlMlFFel9xWklVaUhUOFdpRFFlOE00anlWdnBkLTlDZ1VLRW9ISW1DeHZoUktEVi1jVUQzakF3d3d6M2FHMERETlBzdw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Time Technoplast Approves Merger With TPL Plastech; Check How Many Shares Shareholders Will Receive - Trade Brains",
         "source": "Trade Brains",
         "published": "Wed, 30 Sep 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeWZJMkYxRndKZkJHaEc5QXNSaE14eDZPVDVfOHZJLXVPdWxMUXFLejQyLWVhblY1WmtRcDFRdVI3U3pkVGJZbzhYTWtMTGFuTXBZcktyMlBSMjhEQk1OZEVEVjBjNVR2NUYtZHUxQ0NrSk94ZHpCMWVJWU14NlpGekVNbE1ZNWNWT3JhRkV0LUp5aVVoVDJ3c1NQdVZmSHR6V2xubFZIcDdrdk9HWnplQjl5dXR2aUF4VFFteGVfUkFBSXVQR1Z4MF9hTmJvSGwtaC15Sk9yc0k3NzdyRXc?oc=5",
         "sentiment": "neutral",
         "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "TPL Plastech Ltd arm commences operations for manufacturing of IBCs at Bhuj, Gujarat - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Thu, 20 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd2cxNlJJeTFEcTV4RWRYekpMTlk4dWI0d2o4ZF84LVhhM1FNWmNZbEN3eTY0M0ZJeVRtTmVPRGM0OC1YY2N3U1Nyc2ZkVUw2dDY0XzBONzBzcDBtaEtiRHBJRUVFek1EZkNuc0xITlh3MFk1X040c2R5bFdtWXVwMjVHWkdIT0dfdDBxbFgyV1QyY0hyMGdBZE51REhoUUdxYmFndnhJRUw0aHBKRFhSQklzT2VWSTdmQTJxRQ?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -358,18 +331,9 @@
         "sentiment": "neutral",
         "relevance": "low",
         "verification_status": "unverified"
-      },
-      {
-        "headline": "TPL Plastech enters manufacturing of Intermediate Bulk Containers - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Tue, 02 May 2023 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcmRwZHpzV3hrM2J2QzIxWFNueG93MHg4Q0hsY1doRlAzWnVaTS1yQ1FBSkRSbjRtMmRBZEhkN3pUdWpOcFZMUEVUTENRVk9HRkgtUFhGbnFCODZDYjU2ckJ0R2RyaV9CNVJtZjdLVDh6OTZjN1ExSnVKRXcwX2FPLV9VZS1iQ2RId2Q5R2xmUXh2MjNOQjA2Xy1falAydHZDUUp4Uy1WZG4?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
       }
     ],
-    "stored_new": 18,
+    "stored_new": 14,
     "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
     "_run_id": 1105
@@ -382,8 +346,8 @@
         "severity": "moderate",
         "evidence": "ATR 5.2% of price (>4%)",
         "source": "computed",
-        "date": "2026-12-03",
-        "detected_at": "2026-12-03 15:33:26.129220+00:00"
+        "date": "2026-12-04",
+        "detected_at": "2026-12-04 21:25:08.307449+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -428,7 +392,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 71.11114091293798,
+      "ema_200_daily": 71.11113902042975,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
@@ -475,7 +439,7 @@
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-03 21:03 IST",
+    "generated_at": "2026-12-05 02:55 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-25 04:24 IST"
   }

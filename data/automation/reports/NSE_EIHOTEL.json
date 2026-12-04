@@ -5,11 +5,11 @@
     "name": "EIH Limited",
     "sector": "Consumer Cyclical",
     "industry": "Lodging",
-    "market_cap": 224505741312,
+    "market_cap": 219659157504,
     "website": "https://www.eihltd.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-03 15:33:19.825451+00:00",
+    "generated_at": "2026-12-04 21:25:02.492479+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "success",
@@ -84,8 +84,8 @@
       "emas": {
         "ema_20": 330.5113759642237,
         "ema_50": 315.6320347714409,
-        "ema_100": 312.34537445164386,
-        "ema_200": 319.114161737362
+        "ema_100": 312.34537445158105,
+        "ema_200": 319.1141472341551
       },
       "smas": {
         "sma_20": 326.19250030517577,
@@ -103,8 +103,8 @@
       "atr_14": 11.020472373124454,
       "bollinger": {
         "middle": 326.19250030517577,
-        "upper": 364.8996077006621,
-        "lower": 287.48539290968944
+        "upper": 364.89960770066216,
+        "lower": 287.4853929096894
       },
       "volume_sma_20": 826371.6,
       "relative_volume": 0.37165604432678956,
@@ -129,7 +129,7 @@
       },
       "invalidation_level": 272.61,
       "atr_risk_distance": 11.020472373124454,
-      "provisional_last_bar": true
+      "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
@@ -145,7 +145,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 319.114161737362,
+      "ema_200_daily": 319.1141472341551,
       "price_vs_ema_200": "above"
     }
   },
@@ -158,7 +158,7 @@
     ],
     "sector": "Consumer Cyclical",
     "industry": "Lodging",
-    "market_cap": 224505741312,
+    "market_cap": 219659157504,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -173,12 +173,12 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 30.579216,
-      "pe_forward": 22.66414,
-      "pb": 4.1349444,
-      "ev_ebitda": 19.627,
-      "ev_sales": 6.877,
-      "peg": 0.15,
+      "pe_trailing": 29.91908,
+      "pe_forward": 22.174873,
+      "pb": 4.04568,
+      "ev_ebitda": 19.143,
+      "ev_sales": 6.707,
+      "peg": 0.16,
       "dividend_yield": 0.42,
       "industry_pe": null
     },
@@ -219,6 +219,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "EIH posts 15% revenue growth in Q1 FY27, expands luxury hotel pipeline - ET TravelWorld",
+        "source": "ET TravelWorld",
+        "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZFdmVUtjSjlBZjZkRWFaRnpkQ1RwcXpORTdRQTJ2Y2JJbXlPTHo5VlR4WHEtYnI3QkpPNTluM3JpOF9MZU8wdEt5OTRIdm1iZmlFQXpwRnhLZ09BY21sTmhCeHpzS3NTdXFaSkpWMmxEcmM1OFNSRDFjZGxXWjhkdmNCTGVPdTVMQ3lkbTdwQm9zWHh0THVSTV8yUkRuTkF1cExFaS1IXzFoVEdYQkp4UURLNld1VGt6QmlmcVFJOHlmbnlaYmdIUU5jb0hGbk5wQTlMQmM1Q0F0cU5LX3dRY1QtRzdCMy15aWZvWWd0RHHSAfYBQVVfeXFMT1hZdlU2b0tfVktRWmNvT2FVWXZfUGdxQWdLaXBjR3hMakJJRE1Ud1V5dTJEd184OGU0Umo2ekpPd0Zkb1dfZ3hEalhoZG53a2RLN205Z3pSa2tMMDRUREhnZU9DNmFZMTVKc2lwVXRLdDJyWFVadmFQYk5GN0lRUnNGdVFla2gyd1BBbFdTMTBIdXl1cDI5VHFuQWh1dk1lUGZIdnQtUFpZSEw2bjJ1VmRPRjFieml4TVd2Z19tSVkwZWk5NkpxUUNidzlzZWNTUkFnYy02NTJMZUl4UlFxYUZ1SDZMblJkMk9RUS1lMkxBZi1QTTNB?oc=5",
+        "sentiment": "positive",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "EIH Limited (Oberoi Hotels) Share Price Target 2026 Forecast - Univest",
         "source": "Univest",
         "published": "Mon, 23 Nov 2026 08:00:00 GMT",
@@ -237,39 +246,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "EIH Limited EIHOTEL Trading Window Closure Q2 FY27 - Kalkine India",
-        "source": "Kalkine India",
-        "published": "Wed, 30 Sep 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcnRyazc3emZiYk9CU0s3TEVXZXpab1Z4UGZENjBGSVFlMmZtZWJ2UTE4ZDBoc0I3TkNmYzVlbXg0ajVQdFJGSWJjOFRsei10R2lHOVhmUExvbG1DYTl2bFZDQ1dpcFRlem5FcW9xOVpKQzgwZ0hZTW40b0RockM1ckZwNUtwN200OURraVNXVE1QNXZsb2V6THVDT0Q5RmZibF8xa3I4TTFuS3g0WU9zaFVTVnVsLXdNRFpaY0JZRHBrT0l3?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EIH Limited fixes July 31 record date for \u20b91.50 dividend - scanx.trade",
+        "headline": "EIH Limited announces FY26 dividend of \u20b91.50 per share - scanx.trade",
         "source": "scanx.trade",
-        "published": "Wed, 15 Jul 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV0FsZHJMUWFzQWwyOUs5Yi12Q0NWY05jNTNQRTFycHR4X1g2UlhGd0RJZUVDM2Y0QUJNYmtvZEZoQlcyQkxQUGVxNTJxY0VTTlB3cTJhc1JUUzNsT25ST2paR3ZrWC0wTjRNRmdtbk9EWHRERFk3b00tU203cm9xOU1sNnZQZUdMTFJ4ck5WdTZoVWVabldqZ2RKVFBZLS1wZnVTcDhMRWhQcEUzUDNuVXNn?oc=5",
+        "published": "Tue, 19 May 2026 17:49:27 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVzFKbkwtRzk1QlN5TmNSNndNMDNsQ2pKU0RJdW51cmw4N3hsaExTM0lZdHNoU1dZLVJsWldlRjZlLVFqQ2dMM2xoX2laYV8yUzZQcENfeGEtdldqNWIzaUNvOGM1VkNPSHJaQlo1NFFkWXZNQ3JzS2ppczVHS3lRZE96NWFabXFJaTNxYnpxM0dHbkRnOVZkcm04LTNfUEZfWjBQLXlCUFJNc2ViM0E?oc=5",
         "sentiment": "positive",
         "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EIH Limited Stock Prediction 2026: Expert Analysis, Forecast Scenarios and Full Stock Review - Univest",
-        "source": "Univest",
-        "published": "Wed, 10 Jun 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyTXZWakF1V3JYYmVmNEk1QUV4MFdzNHB6eW9fenRQVEt4cXJXdV9LOU5KYnplVmRxOWNlMlFXdEpTakNNTVlUZm1UR1dVcUhTUVpUenNCbTdfdHpNbzJWX0hXVFRfUmJTSmc?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EIH Limited Share Price - Live NSE: EIHOTEL Stock Price & Chart - Upstox",
-        "source": "Upstox",
-        "published": "Fri, 21 Jan 2022 08:30:50 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqaWhDWGNZVzlsbzNtcXJabHF5eExlSUxTdTJ2ZDhYbnBtMk5ZdklJWkZrMGN5SGZ5VjNWN2pMUlBHWjlSdnZjaWlGQm1YaWNQWjJMeFgtNWlid0o2NVYw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -282,10 +264,28 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "EIH Limited Stock Prediction 2026: Expert Analysis, Forecast Scenarios and Full Stock Review - Univest",
+        "source": "Univest",
+        "published": "Wed, 10 Jun 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyTXZWakF1V3JYYmVmNEk1QUV4MFdzNHB6eW9fenRQVEt4cXJXdV9LOU5KYnplVmRxOWNlMlFXdEpTakNNTVlUZm1UR1dVcUhTUVpUenNCbTdfdHpNbzJWX0hXVFRfUmJTSmc?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "EIH Limited (EIHOTEL.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "source": "Yahoo! Finance Canada",
         "published": "Sat, 04 Nov 2017 07:23:02 GMT",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yZ2pySXgtZmE5bHMyOXpKalhFWEo1QlRSal91RjNDcWhwbEdUSGswT0UxcjJ5TGpwd3NrX0FVeXoyeGZSVzRBeUVpZ3FSZHpXZHVEZXZ2NWxmdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "EIH Limited Share Price - Live NSE: EIHOTEL Stock Price & Chart - Upstox",
+        "source": "Upstox",
+        "published": "Fri, 21 Jan 2022 08:30:50 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqaWhDWGNZVzlsbzNtcXJabHF5eExlSUxTdTJ2ZDhYbnBtMk5ZdklJWkZrMGN5SGZ5VjNWN2pMUlBHWjlSdnZjaWlGQm1YaWNQWjJMeFgtNWlid0o2NVYw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -309,55 +309,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "EIH Limited announces FY26 dividend of \u20b91.50 per share - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Tue, 19 May 2026 17:49:27 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVzFKbkwtRzk1QlN5TmNSNndNMDNsQ2pKU0RJdW51cmw4N3hsaExTM0lZdHNoU1dZLVJsWldlRjZlLVFqQ2dMM2xoX2laYV8yUzZQcENfeGEtdldqNWIzaUNvOGM1VkNPSHJaQlo1NFFkWXZNQ3JzS2ppczVHS3lRZE96NWFabXFJaTNxYnpxM0dHbkRnOVZkcm04LTNfUEZfWjBQLXlCUFJNc2ViM0E?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "EIHOTEL Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
         "source": "TradingView",
         "published": "Thu, 25 Jun 2026 18:58:50 GMT",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sNEpKMjNrUzZLdW43OERFYzd4eUhvSkkxSnphclBVOWUtQ0R2UXBZMU1NNVl0dnVDcnQwUlhQMTdtSnR6QjdsbWtuSURNczNXakVDUkVVSW8tVmNmeS1rOTVVQnlPZFlZNUhZNXV1cDI0ZjF4VTAwQjdB?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EIH posts 15% revenue growth in Q1 FY27, expands luxury hotel pipeline - ET TravelWorld",
-        "source": "ET TravelWorld",
-        "published": "Sat, 08 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZFdmVUtjSjlBZjZkRWFaRnpkQ1RwcXpORTdRQTJ2Y2JJbXlPTHo5VlR4WHEtYnI3QkpPNTluM3JpOF9MZU8wdEt5OTRIdm1iZmlFQXpwRnhLZ09BY21sTmhCeHpzS3NTdXFaSkpWMmxEcmM1OFNSRDFjZGxXWjhkdmNCTGVPdTVMQ3lkbTdwQm9zWHh0THVSTV8yUkRuTkF1cExFaS1IXzFoVEdYQkp4UURLNld1VGt6QmlmcVFJOHlmbnlaYmdIUU5jb0hGbk5wQTlMQmM1Q0F0cU5LX3dRY1QtRzdCMy15aWZvWWd0RHHSAfYBQVVfeXFMT1hZdlU2b0tfVktRWmNvT2FVWXZfUGdxQWdLaXBjR3hMakJJRE1Ud1V5dTJEd184OGU0Umo2ekpPd0Zkb1dfZ3hEalhoZG53a2RLN205Z3pSa2tMMDRUREhnZU9DNmFZMTVKc2lwVXRLdDJyWFVadmFQYk5GN0lRUnNGdVFla2gyd1BBbFdTMTBIdXl1cDI5VHFuQWh1dk1lUGZIdnQtUFpZSEw2bjJ1VmRPRjFieml4TVd2Z19tSVkwZWk5NkpxUUNidzlzZWNTUkFnYy02NTJMZUl4UlFxYUZ1SDZMblJkMk9RUS1lMkxBZi1QTTNB?oc=5",
-        "sentiment": "positive",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Declining Stock and Solid Fundamentals: Is The Market Wrong About EIH Limited (NSE:EIHOTEL)? - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Wed, 17 Dec 2025 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS01IV3ozLWo4c2dIT1RDc3ZyVkN2Vjk5R3dfd2JiNFB0RFpGeUhoRW4xMS1yVmtPbTVYbVF2QmxSeFdaVUVfUmxpclpNYS1JeV85V0d1aGV2NERjZmVJd3l1emJRc0NTcEZaYUJJOEtLSkNRbTBwbDEwYnZaTl9MWGNZY2Y2M2VTbkxnUGpCTTlGM0h4ZzM0dHlIZi0xT05vTnd1ZmM3dkVDSmp3T0FhdkZwSGN6VFNBQVhXRzlMWmY2SnFJZGNNS0poN3JXczdHOEY5OV9WdkJZeGPSAeABQVVfeXFMTUJtNlpmeGI3enBnRmpKNHhMd1RmX2ZCdFdDcjUzMDJFSFlmN2pKcjRqTGVvdkRrRndhTkkyTXFJUDBQVjdLYVh5NnExUnhmSHVOaGJEREdJZTJmS1l3ZS01NWNOOEluM3pETTMwYlp6VWhQeFVMQTJndk1xdFJvVldsajNSTzBxZUcwYVU1LWFPMmNieE1Pcy1lRGhwbmZYTWtfSnhhaVVyNkxzTnh6MnFzQVhmUEtQckJpOUJlRkRzeW5vUU1TVU5SeDc1QUt4WEdvYTY4Tm1CYXJYN2RvdlA?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EIHOTEL Stock Price and Chart \u2014 NSE:EIHOTEL - TradingView",
-        "source": "TradingView",
-        "published": "Fri, 21 Jul 2017 02:26:51 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yQTMtOWQ4X0RCOU5XWEdzOU5zZk5LbDgwYkExdXJWcGc2QUJFb1V6VkRvRHpCODl3bUxVZHQ4RTFJZXdkYWFsQnJKMzdDdVlRNDBMU1gyTUM0OVB6?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EIH Limited (EIHOTEL.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-        "source": "Yahoo Finance Singapore",
-        "published": "Sat, 20 May 2017 01:29:04 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ybHl1Ukk2Sms0X2lOMjhIaXpjbk0xd0NqX0RITk9XSzNLaWFLZDNNZFRFdmZHM28ySE5IZ3ZBX3VvSlkxMmtIbm9seWVzbkZHbHZLS0l2cGNWQQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -372,28 +327,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "5 Hotel Stocks India 2026: Strong Future Roadmaps - Univest",
-        "source": "Univest",
-        "published": "Tue, 25 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ldjRfUHp6Q2xDMzdFV01OUXBjY1lUMlBnVkEwQWlCSTlCQlFTNGZMVUxjcjdPTkFtRUw3amZlaldKY29OSllOdXlMeEpkcXh5SWdYWXdfamZnTlN6LVVxSTdKaFU4R3NYajJLTlIwdnZuQQ?oc=5",
-        "sentiment": "neutral",
-        "relevance": "low",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EIH Associated Hotels Ltd. Shareholding Pattern \u2013 Promoters, FIIs & DIIs - Value Research",
-        "source": "Value Research",
-        "published": "Fri, 28 Aug 2026 04:18:40 GMT",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZV9mOXI1WVZTZzN2VWx4ZTFJSndoRkUzcVFHQVpPSGw4ZDBfWFVxeHIxbDZXaGFQZl9LZVczNUhEYXNiREhwczRLVU1WQ1J0bkpBdkcyUEVVemlXLWJOclM2cUNxUmEwdU5qZGVxOTVfOFlKUWVSQW1XbGJGRWk2a2JfbEItb3pwYkUzRkRmRklfdw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EIH Associated Hotels Ltd. Share Price Today | EIH Hotels Live NSE/BSE - Value Research",
-        "source": "Value Research",
-        "published": "Fri, 25 Mar 2022 08:44:56 GMT",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFNvLXE0Yk1lcGMzVFN6TU1FMFFVS3k1MXhZa3M3UkRLVGYxeEtST0hjUWFWMHVKQS1JeThoeThDVVRZblBIcjFNQ0hyVjhZSG5qZmlBMjA2dW5EQWFnYkZadmZ2MXB3SzE4Si1rVW5ITHYzTzBNRU9NRUNadjFTUg?oc=5",
+        "headline": "Declining Stock and Solid Fundamentals: Is The Market Wrong About EIH Limited (NSE:EIHOTEL)? - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Wed, 17 Dec 2025 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS01IV3ozLWo4c2dIT1RDc3ZyVkN2Vjk5R3dfd2JiNFB0RFpGeUhoRW4xMS1yVmtPbTVYbVF2QmxSeFdaVUVfUmxpclpNYS1JeV85V0d1aGV2NERjZmVJd3l1emJRc0NTcEZaYUJJOEtLSkNRbTBwbDEwYnZaTl9MWGNZY2Y2M2VTbkxnUGpCTTlGM0h4ZzM0dHlIZi0xT05vTnd1ZmM3dkVDSmp3T0FhdkZwSGN6VFNBQVhXRzlMWmY2SnFJZGNNS0poN3JXczdHOEY5OV9WdkJZeGPSAeABQVVfeXFMTUJtNlpmeGI3enBnRmpKNHhMd1RmX2ZCdFdDcjUzMDJFSFlmN2pKcjRqTGVvdkRrRndhTkkyTXFJUDBQVjdLYVh5NnExUnhmSHVOaGJEREdJZTJmS1l3ZS01NWNOOEluM3pETTMwYlp6VWhQeFVMQTJndk1xdFJvVldsajNSTzBxZUcwYVU1LWFPMmNieE1Pcy1lRGhwbmZYTWtfSnhhaVVyNkxzTnh6MnFzQVhmUEtQckJpOUJlRkRzeW5vUU1TVU5SeDc1QUt4WEdvYTY4Tm1CYXJYN2RvdlA?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -408,20 +345,56 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "EIHOTEL Stock Price and Chart \u2014 NSE:EIHOTEL - TradingView",
+        "source": "TradingView",
+        "published": "Fri, 21 Jul 2017 02:26:51 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yQTMtOWQ4X0RCOU5XWEdzOU5zZk5LbDgwYkExdXJWcGc2QUJFb1V6VkRvRHpCODl3bUxVZHQ4RTFJZXdkYWFsQnJKMzdDdVlRNDBMU1gyTUM0OVB6?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "EIH Associated Hotels Ltd. Shareholding Pattern \u2013 Promoters, FIIs & DIIs - Value Research",
+        "source": "Value Research",
+        "published": "Fri, 28 Aug 2026 04:18:40 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZV9mOXI1WVZTZzN2VWx4ZTFJSndoRkUzcVFHQVpPSGw4ZDBfWFVxeHIxbDZXaGFQZl9LZVczNUhEYXNiREhwczRLVU1WQ1J0bkpBdkcyUEVVemlXLWJOclM2cUNxUmEwdU5qZGVxOTVfOFlKUWVSQW1XbGJGRWk2a2JfbEItb3pwYkUzRkRmRklfdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "5 Hotel Stocks India 2026: Strong Future Roadmaps - Univest",
+        "source": "Univest",
+        "published": "Tue, 25 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ldjRfUHp6Q2xDMzdFV01OUXBjY1lUMlBnVkEwQWlCSTlCQlFTNGZMVUxjcjdPTkFtRUw3amZlaldKY29OSllOdXlMeEpkcXh5SWdYWXdfamZnTlN6LVVxSTdKaFU4R3NYajJLTlIwdnZuQQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "EIH Limited (EIHOTEL.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+        "source": "Yahoo Finance Singapore",
+        "published": "Sat, 20 May 2017 01:29:04 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ybHl1Ukk2Sms0X2lOMjhIaXpjbk0xd0NqX0RITk9XSzNLaWFLZDNNZFRFdmZHM28ySE5IZ3ZBX3VvSlkxMmtIbm9seWVzbkZHbHZLS0l2cGNWQQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "EIH Associated Hotels Ltd. Share Price Today | EIH Hotels Live NSE/BSE - Value Research",
+        "source": "Value Research",
+        "published": "Fri, 25 Mar 2022 08:44:56 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFNvLXE0Yk1lcGMzVFN6TU1FMFFVS3k1MXhZa3M3UkRLVGYxeEtST0hjUWFWMHVKQS1JeThoeThDVVRZblBIcjFNQ0hyVjhZSG5qZmlBMjA2dW5EQWFnYkZadmZ2MXB3SzE4Si1rVW5ITHYzTzBNRU9NRUNadjFTUg?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "EIH Limited Reports Strong Q1 Performance with 9% Revenue Growth and Ambitious Expansion Plans - scanx.trade",
         "source": "scanx.trade",
         "published": "Thu, 07 Aug 2025 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUGJxN19rZ0dBdjBXd2hhWkgzTVcwZEtGcFVnY1JtVGRHdExVRnA4Njlja3NtZFB2OUJRVVlGSXQxcDhaM0pVQjUyVUx0dWVsQVhfYURMclpLbjlWaElmVk1ra3dBTHBPbFBlcTBhODR4S3lHcWk3WHdqVGNWZWZweml5MWVOdGJLb0FFYmJTcVI5am9KQTJKWDRsRXVKLWp3bzZFMng3ZXhIM1NpR0F5d1NmQ1VSb3hZYXl0eDd4NnFSdUE2Uk5yNGE0VHBPRlJWYXRwZFhCQWIxMWl6Sl83VHdXbw?oc=5",
         "sentiment": "positive",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Earnings call transcript: EIH Limited misses Q2 2026 EPS, revenue edges up - Investing.com India",
-        "source": "Investing.com India",
-        "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX3RNSW8yZ2x5bmVGbVVHUEhHV2huOUxUYV9yalMzdkdjaUJqRWQ1QWtRSC01U3FsSHZqREYyczcwSTRXRmxGbTlUclU4Rlp1VFpzb3VxQWU0ODUyem42WjdLSGczblJPRUVFWEFCVVZMRlRDOWxqakZHQjIyMWxFYThjSXlvMWp4Ry1YSUZHbUF4QlkwdXNYTWdza2R4dlFqV0VOY2hTM3ZlSVU0cXF5am1XMVBRdFhLUmZYWW5QWld5Q1dNQk9TQ2VTdi1jdw?oc=5",
-        "sentiment": "neutral",
         "relevance": "high",
         "verification_status": "unverified"
       },
@@ -435,20 +408,20 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Earnings call transcript: EIH Limited misses Q2 2026 EPS, revenue edges up - Investing.com India",
+        "source": "Investing.com India",
+        "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX3RNSW8yZ2x5bmVGbVVHUEhHV2huOUxUYV9yalMzdkdjaUJqRWQ1QWtRSC01U3FsSHZqREYyczcwSTRXRmxGbTlUclU4Rlp1VFpzb3VxQWU0ODUyem42WjdLSGczblJPRUVFWEFCVVZMRlRDOWxqakZHQjIyMWxFYThjSXlvMWp4Ry1YSUZHbUF4QlkwdXNYTWdza2R4dlFqV0VOY2hTM3ZlSVU0cXF5am1XMVBRdFhLUmZYWW5QWld5Q1dNQk9TQ2VTdi1jdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "EIH Limited Reports Rs 36.36 Crore Quarterly Profit Despite Rs 110.32 Crore Exceptional Loss - scanx.trade",
         "source": "scanx.trade",
         "published": "Tue, 05 Aug 2025 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUnAzUV9hYm5jLXJ0WVpmbWlKNDdYN0taeXBBNE9xLTJ6ZG5jRVRka1VIUEZNMFlQLWV1RXRQWmZYNnFFV18zWW9LcUsyQVJvcV9DUlpvT2xKbTVPdDJfM0tEN1pzbHhEZUl1TmEzZElYMGxYOXJEc0N1ZnBKdldHbVNSb3FjakdiX3ZZb3lJdTlrNlJWb2o0YlJ1ZGRIM0FEQ3dESTljTUQ5WHRFcVVWbFEzczdYYU9IOTZiRlB3U1FKMVdpOVZRcXducVNsT1hId2Iw?oc=5",
         "sentiment": "negative",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EIH Limited and The Bhartiya Group announce partnership to launch 20 uber-luxury lifestyle resorts - ET HospitalityWorld",
-        "source": "ET HospitalityWorld",
-        "published": "Wed, 05 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNekhZVWlMYlBVZUVTQ2EyUTZkUU45SjBmYWNMS0I1eS0yMWdtU2U1cUFWajNwNnpnbFhaenhaU0ZoNVdod2QwMzV2NllUSlgwcDlfY2J2WTV0U3c1dGRPeXhnWkc1WDZyMFItZG1qaG8wMUplZWkxbzk2YXcza2NLYTVmcmVaR3lhRjVuNVZRRmtVeTdpc1dZQ1R0b3F3TG10X2x0SkFUMXBFRWYzbEFaV0MzRzdJVGNYNnMxREVYaUFlNWtFT2lTZE42dzFmTjVyUWVlclFBLVI1OHh0ZDltei1UZUFoeVAyZVRCQkpVUnNSX0hHLXlOWGJzSkVuZ9IBgwJBVV95cUxPVE5UMmpkSHpQWl9wbEtFQmI1V1k4RWpma1lCbUp4YkE4R3JEcmhVbzdMdlZXMTlFWC16ZUl0eHRZSTQ0UDhSQ0xHSk9mczBIUDdteUU1SE1hZnE2LTNQYndRdXlUOVhST3Rnc000cmVwRmw0Q0NYNkc3QWVKcFFoQjZYSDlPd3FCcENZMVYtSEZUd1hmQUdUVUV6bzZUM0h6bEs0NDQxNWd6N1RUNUk5UEtkUl9HZVdVck9JeEZrUC1nMWdVdXBpZ3NrOEVtRkxIYTFtdXBmM3J1YktzUjZDUXQxNGlLYzc1UGJhS25ULXkyRTZkcFlQSm8yMGNaNjhvNFFN?oc=5",
-        "sentiment": "positive",
         "relevance": "medium",
         "verification_status": "unverified"
       },
@@ -489,21 +462,21 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "EIH Associated Hotels shareholders approve \u20b93.50 dividend at 43rd AGM - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUFDU2R2eWlWaVN0Z3VucUwwa2JWOUo2T0prMThyTXdYc2pnS01IVmJGcF9qeXVlQ1MwSUliVERPSm16clQ4LTZvWjgwWUNPUEc4WThKa3BPVDY0S2NhTkNrR2d3WHlySUZueUtld1N2NGx2cFh5QUk5dmRjVE1Cejc4VERTazF5QmdhSEQ1SjlvTFdDTUIzSzNHRmd2TjdYbWZGamhzUTR5eUJXOFBpZzVDU0JBaG9BM1pwRjRZaw?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Stocks to Watch today, Dec 16: Biocon, EIH, Zee Media, HCLTech, MTNL, SBI - Business Standard",
         "source": "Business Standard",
         "published": "Tue, 16 Dec 2025 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWHhhVUJDc1c1R0lVSnNxdVVrUmhPTEJTSDFhRnNvWDNETkRoTlk5eEFrVVJlQ0ZwMm0tZ0dGOHJKbzFtWWI2QVBhcms4Vm51cVFtY2tPcWRwaWhWbXZfRTBBaTZ4SThWY1VIWUFOaHN1RzhrdUdvZ0VWeGg2QWV6RWozdlR0Qkt1TzNEOWQxZDRTcVd5RGYzZzkyMDdJOW9SdmljMndYNkpZZEtyOXVzTktEbVpCRnJxUF9NQUJvQll2LUpRN3RucnBETzFZRy1vZFN0M3NhcTB0aGdZaERBVWRlSXdSekMwZUhPeWNlZlZrSTRoUXBCRXFudGJ6ZFlH0gGGAkFVX3lxTE05WGNvcnIzSUQxOTNJVjVPc1pPdFpuSThfYjROTmd5TVlwZ2o3RGZPcnFQb3FVS3JuTXdIcjhPbDlnVWlaSXlpRXh5UXNHRVpoNWZLSm1fMjlOdUpFbFIzNzNWQ21VcEV0b0RPYWRYRHY5MUdKQjFHazA5dEhMZkhEY3RwLVBOd25FQjhjOGhyUVVtQ0ZrQXhQVUNELTdPaFZHOTJHNUZiTnlEdVNVMEhaMk8yT2liWHpEY1UwNEFSR2NLNGVTLWVpc0NOY20xaHJWRzhLb1BpNk1zZjNKMG9YRzhuMDhDYmF2SGxiMmJrbVQ0Wk16UnVyWWRjSEJvQmFZcWVnSnc?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "EIH Associated Hotels shareholders approve \u20b93.50 dividend at 43rd AGM - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Tue, 04 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUFDU2R2eWlWaVN0Z3VucUwwa2JWOUo2T0prMThyTXdYc2pnS01IVmJGcF9qeXVlQ1MwSUliVERPSm16clQ4LTZvWjgwWUNPUEc4WThKa3BPVDY0S2NhTkNrR2d3WHlySUZueUtld1N2NGx2cFh5QUk5dmRjVE1Cejc4VERTazF5QmdhSEQ1SjlvTFdDTUIzSzNHRmd2TjdYbWZGamhzUTR5eUJXOFBpZzVDU0JBaG9BM1pwRjRZaw?oc=5",
+        "sentiment": "positive",
+        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -516,7 +489,7 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "EIH Associated Hotels Share Price - Upstox",
+        "headline": "EIH ASSOCIATED HOTELS LTD Share Price - Live NSE: EIHAHOTELS Stock Price & Chart - Upstox",
         "source": "Upstox",
         "published": "Fri, 22 Oct 2021 14:15:54 GMT",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PUkZKOUVnZF9GMWtHSENXbWxhZTI2aG5SUDFUSUtwZWh2dlVFYlFOam1Eb0tPSnB5NzlRNEhOVTNkSGRVZ0FkR2N4ZFZvUXFjUEp1ZndWckFhd2thSl9CZDdoOV82RHY4RjlPVzBRTWRNZw?oc=5",
@@ -525,10 +498,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "EIH Ltd Share Price Today NSE/BSE Charts - Alice Blue",
-        "source": "Alice Blue",
-        "published": "Tue, 25 Aug 2026 21:36:24 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NaDJjR0VNVFo4RjFLMjJzb1M5Y1RMdVBXNEVtN2RqaFBKWm5meW5uMGpXSmdiMXBRU1FFa3U4UGMwSWx1MHNuWm5kRjRobkozaXhkbFdjZ0N6Rk11NDZLRW9CYw?oc=5",
+        "headline": "EIH Hotels subsidiary revises Tirupati hotel capex to \u20b9344 crore - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOU00Ny1LSDVmcFl5YzVYUUZCc09lOWhLMDdyQUUwVU4waGUtR2lSbDZOOTFrQzhBWmpnQmxNb2ZJTHVoazlHcXBFOVlhTk9ZRGRJNmlOdVB3dlhXTlRFYndITVNwUEtUZ3JoUFNtRFVra2ZSeWV1SVl3ZW1Tbl9uQ0JMR1ZldlduSUs2VXdQY1pRM1dtQ1ZOb0hWN1hpZ1g1azVnN0YxMWdCd05LOGZUZl9LUjk0b2R2?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -538,6 +511,15 @@
         "source": "Sahi",
         "published": "Thu, 06 Aug 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGdzcHFYLXJLTnpQWGJYbE5wOGoxOFF1Yld4QVhWUzVrcGJ0emZJYzRFbWx2eHRqT3J4RGZDeV9hYXlIMVVVa2g1LWdQUXJmb1pvMXR3dDNEMEVpWFQ0dEg0c2ptX0k5aVlpTFB4NFIySTVOVVplRXdGVk92X1pWT2tmV3hLMURtNFVRbUZlWi12aWl1NjBLMEpCd0IyakhKR0tLaC1ZeHBpc1lYSURuNi1pb0Y5UQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "EIH Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+        "source": "Alice Blue",
+        "published": "Tue, 25 Aug 2026 21:36:24 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NaDJjR0VNVFo4RjFLMjJzb1M5Y1RMdVBXNEVtN2RqaFBKWm5meW5uMGpXSmdiMXBRU1FFa3U4UGMwSWx1MHNuWm5kRjRobkozaXhkbFdjZ0N6Rk11NDZLRW9CYw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -561,12 +543,30 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "East India Hotels (The Oberoi Group) Report 2% Net Profit Growth - BW Hotelier",
+        "source": "BW Hotelier",
+        "published": "Sun, 31 May 2015 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0dqdlI3LTBxMXJyVnBCaG1XSlF5QU5EbXpSTWRJRlpUS3oyQlJCX2pzVFl3WUtVQUp2clc3OC1KWW50a1labk9GSnJOUkFIdDhid2tMNzVwak1lRy1WU0lCY1hCV2RpZDVSVjFPZ3dOR2hxT1RJazAybi1taHdzVXFfZGsyWnRLbEdZTXgxUlBDa29aSXJvYzYzVVI5RHlvRkJVSQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "EIH Ltd \u0928\u0947 TP Varun Limited SPV \u092e\u0947\u0902 26% \u0907\u0915\u094d\u0935\u093f\u091f\u0940 \u0932\u0940, \u0936\u0947\u092f\u0930 \u092e\u0947\u0902 3% \u0915\u0940 \u092c\u0922\u093c\u0924\u0964 - Alice Blue",
         "source": "Alice Blue",
         "published": "Thu, 02 Apr 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVmdGbUdnc2xrbms5Zk1xaVJaTTVmNlFmVjlVcGEzTjBfc2xJSm9rZHllRGc4WlhWc0hJcThqTnhlN1BpNE5MYV9LTDVsSl85c2FZaTZRZFQ5QkZNMTMtQ3RZUkRuU2pWdUcxM2FWaFYxSV9DRHBsVGVpb2NWZzA0RnBzeEk5NEVkeTJ6clRCbHNjX0RmcWVOMlZQUnlmc3hOcEJycmlrX2RYQ2JPbUx6V0FNWVBaRUxpblFr?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "4 Hotel Stocks with Strong Growth Plans in India (2026) - Univest",
+        "source": "Univest",
+        "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rcElTZDV1aWM1MjZPdnd4aTFXcnF4SV9QMHJvcTdXa3VEeVZvZnZ4SnVodUlJbnZVazdrVW9qTkRLV1JMZDJkWnBFOHRaTFdMMUsxdG5TZzVoOE5iYmo4REo0NG0td1FsOFNj?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
         "verification_status": "unverified"
       }
     ],
@@ -620,7 +620,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 319.114161737362,
+      "ema_200_daily": 319.1141472341551,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
@@ -667,7 +667,7 @@
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-03 21:03 IST",
+    "generated_at": "2026-12-05 02:55 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-21 02:25 IST"
   }

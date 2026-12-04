@@ -1,7 +1,7 @@
 {
   "symbol": "DLINKINDIA",
   "exchange": "BSE",
-  "updated_at": "2026-12-03 21:02 IST",
+  "updated_at": "2026-12-05 02:47 IST",
   "status": "complete",
   "agent_statuses": {
     "fundamental": "success",
@@ -73,7 +73,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 13.1 (no industry benchmark): value 13.1 vs threshold 15"
+          "P/E 12.9 (no industry benchmark): value 12.9 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -132,7 +132,7 @@
         "points": 0,
         "max": 15,
         "detail": [
-          "last bar provisional (intraday): breakout confirmation withheld"
+          "no confirmed breakout"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1236 validated daily bars (value 1.24e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1235 validated daily bars (value 1.24e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {

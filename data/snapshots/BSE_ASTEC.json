@@ -1,7 +1,7 @@
 {
   "symbol": "ASTEC",
   "exchange": "BSE",
-  "updated_at": "2026-12-03 21:02 IST",
+  "updated_at": "2026-12-05 02:47 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "success",
@@ -132,7 +132,7 @@
         "points": 0,
         "max": 15,
         "detail": [
-          "last bar provisional (intraday): breakout confirmation withheld"
+          "no confirmed breakout"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1233 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1232 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {

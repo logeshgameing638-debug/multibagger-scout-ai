@@ -1,20 +1,20 @@
 {
-  "cursor": 2475,
+  "cursor": 2625,
   "cycle_started_at": "2026-11-19 09:36 IST",
-  "run_count": 20,
-  "last_run_at": "2026-12-03 21:02 IST",
+  "run_count": 21,
+  "last_run_at": "2026-12-05 02:54 IST",
   "last_run": {
     "attempted": 150,
-    "complete": 75,
-    "partial": 75,
+    "complete": 83,
+    "partial": 67,
     "unavailable": 0,
     "system_error": 0,
     "skipped_time_budget": 0,
-    "minutes": 8.5
+    "minutes": 7.9
   },
-  "universe_size": 4980,
+  "universe_size": 4971,
   "universe_breakdown": {
     "NSE": 2404,
-    "BSE": 2576
+    "BSE": 2567
   }
 }

@@ -1,0 +1,312 @@
+{
+  "1_company_profile": {
+    "symbol": "LUPIN",
+    "exchange": "NSE",
+    "name": "Lupin Limited",
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "market_cap": 954370490368,
+    "website": "https://www.lupin.com"
+  },
+  "2_source_and_timestamp": {
+    "generated_at": "2026-12-04 21:25:10.498496+00:00",
+    "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
+    "agent_statuses": {
+      "fundamental": "success",
+      "technical": "success",
+      "business": "success",
+      "valuation": "success",
+      "risk": "success",
+      "news": "success",
+      "scoring": "success"
+    }
+  },
+  "3_financial_analysis": {
+    "is_financial_sector": false,
+    "growth": {
+      "sales_growth_1y": 0.23861768889934307,
+      "sales_cagr_3y": 0.19101240551796894,
+      "sales_cagr_5y": null,
+      "profit_growth_1y": 0.625063230965194,
+      "profit_cagr_3y": 1.3145670643135756,
+      "profit_cagr_5y": null,
+      "eps_growth_1y": null
+    },
+    "profitability": {
+      "roe": 0.23756129091462283,
+      "roce": 0.25065156918503534,
+      "operating_margin": 0.24805566449380337,
+      "net_margin": 0.19400935842203412,
+      "gross_margin": 0.7049299428031756
+    },
+    "balance_sheet": {
+      "total_debt": 66161800000.0,
+      "debt_to_equity": 0.29473006160385634,
+      "interest_coverage": 17.66072727272727,
+      "current_ratio": 1.8992114606947619,
+      "working_capital": 113761400000.0
+    },
+    "cash_flow": {
+      "operating_cash_flow": 73345000000.0,
+      "free_cash_flow": 52796500000.0,
+      "ocf_to_net_profit": 1.375345969502179,
+      "fcf_conversion": 0.7198377530847365
+    },
+    "ownership": {
+      "promoter_or_insider_holding_pct": 0.49648,
+      "institutional_holding_pct": 0.34511003,
+      "promoter_pledge_pct": null
+    },
+    "red_flags": [],
+    "annual_periods": [
+      "2023-03-31",
+      "2024-03-31",
+      "2025-03-31",
+      "2026-03-31"
+    ],
+    "quarterly_periods": [
+      "2025-06-30",
+      "2025-09-30",
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "_run_id": 1107
+  },
+  "4_technical_analysis": {
+    "assessment": "sideways",
+    "daily": {
+      "timeframe": "1d",
+      "last_close": 2115.800048828125,
+      "emas": {
+        "ema_20": 2039.3446019418025,
+        "ema_50": 2044.7903880497897,
+        "ema_100": 2103.3334887362776,
+        "ema_200": 2145.5254999838753
+      },
+      "smas": {
+        "sma_20": 2022.7950134277344,
+        "sma_50": 2011.386005859375,
+        "sma_100": 2145.1260034179686,
+        "sma_200": 2227.0525
+      },
+      "rsi_14": 63.14172352326759,
+      "macd": {
+        "macd_line": 28.41576702459929,
+        "signal_line": 10.450672112913209,
+        "histogram": 17.96509491168608
+      },
+      "adx_14": 21.016570913896345,
+      "atr_14": 46.07579711305676,
+      "bollinger": {
+        "middle": 2022.7950134277344,
+        "upper": 2139.106077160301,
+        "lower": 1906.4839496951677
+      },
+      "volume_sma_20": 926606.7,
+      "relative_volume": 1.3401295285259647,
+      "support": 1944.0999755859375,
+      "resistance": 2164.89990234375,
+      "price_structure": {
+        "structure": "consolidation / mixed",
+        "higher_highs": true,
+        "higher_lows": false,
+        "lower_highs": false,
+        "lower_lows": true
+      },
+      "trend": "sideways",
+      "trend_strength": "weak",
+      "breakout": false,
+      "breakdown": false,
+      "momentum_divergence": null,
+      "entry_zone": {
+        "low": 1944.1,
+        "high": 1967.14,
+        "basis": "near identified support plus half ATR buffer"
+      },
+      "invalidation_level": 1851.95,
+      "atr_risk_distance": 46.07579711305676,
+      "provisional_last_bar": false
+    },
+    "short_term_report": {
+      "timeframe": "daily",
+      "trend": "sideways",
+      "rsi_14": 63.14172352326759,
+      "macd_histogram": 17.96509491168608,
+      "breakout": false,
+      "breakdown": false
+    },
+    "long_term_report": {
+      "timeframes": [
+        "weekly",
+        "monthly"
+      ],
+      "trend": "sideways",
+      "ema_200_daily": 2145.5254999838753,
+      "price_vs_ema_200": "below"
+    }
+  },
+  "5_business_quality": {
+    "classification": "average",
+    "positive_evidence_count": 2,
+    "negative_evidence_count": 0,
+    "evidence": [
+      "ROE 23.8% (>15%): capital allocated effectively",
+      "operating margin 24.8%: pricing power evidence"
+    ],
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "market_cap": 954370490368,
+    "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
+    "unassessed_areas": [
+      "business model detail (needs annual report reading)",
+      "industry growth rate",
+      "market share and competitor comparison",
+      "customer concentration",
+      "supplier dependency",
+      "expansion projects / order book",
+      "management quality and corporate governance depth"
+    ],
+    "_run_id": 1109
+  },
+  "6_valuation": {
+    "multiples": {
+      "pe_trailing": 18.390905,
+      "pe_forward": 21.51715,
+      "pb": 3.9671075,
+      "ev_ebitda": 10.943,
+      "ev_sales": 3.059,
+      "peg": 0.69,
+      "dividend_yield": 0.85,
+      "industry_pe": null
+    },
+    "valuation_view_vs_industry": null,
+    "dcf": {
+      "scenarios": {
+        "bear": 1413.1542587883037,
+        "base": 1871.510375557661,
+        "bull": 2156.550251321554
+      },
+      "assumptions": {
+        "base_fcf": 52796500000.0,
+        "growth_rates": {
+          "bear": 0.04,
+          "base": 0.08,
+          "bull": 0.1
+        },
+        "cost_of_equity": 0.13,
+        "terminal_growth": 0.05,
+        "projection_years": 10,
+        "shares_outstanding": 457293005
+      }
+    },
+    "dcf_not_calculated_reason": null,
+    "margin_of_safety_vs_base_case": -0.13053076085547857,
+    "current_price": 2115.800048828125,
+    "_run_id": 1110
+  },
+  "7_news_intelligence": {
+    "items": [],
+    "stored_new": 0,
+    "duplicates_skipped": 40,
+    "note": "headlines are unverified signals, not confirmed financial evidence",
+    "_run_id": 1112
+  },
+  "8_risk_analysis": {
+    "classification": "LOW",
+    "findings": [],
+    "unassessed_governance_items": [
+      "auditor resignation history",
+      "qualified audit opinions",
+      "related-party transactions",
+      "regulatory actions",
+      "promoter pledging (source unavailable)",
+      "promoter selling (source unavailable)"
+    ],
+    "shares_outstanding_growth_yoy": 0.0013449693679462474,
+    "atr_pct_of_price": 0.02177700919261094,
+    "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
+    "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
+    "_run_id": 1111
+  },
+  "9_fundamental_score": 66.0,
+  "10_technical_score": 58.0,
+  "11_data_confidence": 72.0,
+  "12_short_term_assessment": {
+    "score": 60.4,
+    "technical_view": {
+      "timeframe": "daily",
+      "trend": "sideways",
+      "rsi_14": 63.14172352326759,
+      "macd_histogram": 17.96509491168608,
+      "breakout": false,
+      "breakdown": false
+    },
+    "entry_zone": {
+      "low": 1944.1,
+      "high": 1967.14,
+      "basis": "near identified support plus half ATR buffer"
+    },
+    "invalidation_level": 1851.95
+  },
+  "13_long_term_assessment": {
+    "score": 63.6,
+    "trend": {
+      "timeframes": [
+        "weekly",
+        "monthly"
+      ],
+      "trend": "sideways",
+      "ema_200_daily": 2145.5254999838753,
+      "price_vs_ema_200": "below"
+    },
+    "business_classification": "average"
+  },
+  "14_investment_thesis": "Lupin Limited (LUPIN) is classified as a 'average' business with a sideways technical trend. Balanced research score 62.0/100 (fundamental 66.0, technical 58.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 23.8% (>15%): capital allocated effectively; operating margin 24.8%: pricing power evidence.",
+  "15_thesis_invalidation": [
+    "Daily close below invalidation level 1851.95 (2x ATR under support)",
+    "Operating cash flow turning negative in the next annual report",
+    "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
+  ],
+  "16_missing_evidence": {
+    "fundamental_gaps": [],
+    "unassessed_governance": [
+      "auditor resignation history",
+      "qualified audit opinions",
+      "related-party transactions",
+      "regulatory actions",
+      "promoter pledging (source unavailable)",
+      "promoter selling (source unavailable)"
+    ],
+    "valuation_gaps": null,
+    "business_unassessed": [
+      "business model detail (needs annual report reading)",
+      "industry growth rate",
+      "market share and competitor comparison",
+      "customer concentration",
+      "supplier dependency",
+      "expansion projects / order book",
+      "management quality and corporate governance depth"
+    ]
+  },
+  "17_sources": [
+    "yahoo_finance (prices, statements, profile)",
+    "rss_news (headlines, unverified)"
+  ],
+  "labels": [
+    "neutral"
+  ],
+  "combined_scores": {
+    "long_term": 63.6,
+    "short_term": 60.4,
+    "balanced": 62.0,
+    "risk_score_higher_is_worse": 0
+  },
+  "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
+  "automation": {
+    "generated_at": "2026-12-05 02:55 IST",
+    "source": "scheduled GitHub Actions run",
+    "rotation_data_date": "2026-12-05 02:48 IST"
+  }
+}

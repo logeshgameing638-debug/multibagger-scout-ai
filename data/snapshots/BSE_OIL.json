@@ -1,7 +1,7 @@
 {
   "symbol": "OIL",
   "exchange": "BSE",
-  "updated_at": "2026-12-03 21:02 IST",
+  "updated_at": "2026-12-05 02:46 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "success",
@@ -73,7 +73,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 7.8 (no industry benchmark): value 7.75 vs threshold 15"
+          "P/E 7.4 (no industry benchmark): value 7.44 vs threshold 15"
         ]
       },
       "industry_growth": {

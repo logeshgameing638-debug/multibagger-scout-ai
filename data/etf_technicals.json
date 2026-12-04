@@ -1,31 +1,11 @@
 {
-  "as_of": "2026-12-03T15:33:36Z",
+  "as_of": "2026-12-04T21:25:17Z",
   "source": "api.mfapi.in (free mirror of AMFI NAV history)",
   "basis": "Computed on daily NAV history (source: api.mfapi.in, a free mirror of AMFI data), not exchange market price. Informational only - no trade entries, stop-losses or targets are derived from NAV. Market-price technical setups for ETFs remain unavailable on free data. Splits are adjusted only for corporate actions verified against exchange/issuer sources. NAV-change returns exclude dividend/distribution reinvestment and are not investor total returns.",
   "etfs": {
     "NIFTYBEES": {
-      "nav": 292.98,
-      "nav_date": "2026-12-02",
-      "ema_20": 287.3843,
-      "ema_50": 278.3328,
-      "ema_200": 274.6113,
-      "rsi_14": 61.8,
-      "trend_vs_ema50": "above",
-      "trend_vs_ema200": "above",
-      "nav_52w_high": 298.4646,
-      "nav_52w_low": 252.66,
-      "pct_from_52w_high": -1.84,
-      "pct_from_52w_low": 15.96,
-      "return_1m_pct": 9.54,
-      "return_6m_pct": 10.43,
-      "return_1y_pct": -0.41,
-      "status": "ok",
-      "scheme_code": 140084,
-      "adjustment": "adjusted x10 pre-2019-12-19",
-      "sessions": 2486,
-      "adjustment_sources": [
-        "NSE circular CML42873, Listing ref 1046/2019, 11 Dec 2019 (Reliance Nippon Life AM ETF face-value splits, effective 19 Dec 2019): https://nsearchives.nseindia.com/content/circulars/CML42873.pdf; face value 10 -> 1"
-      ]
+      "status": "unavailable",
+      "reason": "fetch/parse failed: TimeoutError"
     },
     "JUNIORBEES": {
       "nav": 795.3568,
@@ -49,28 +29,8 @@
       "sessions": 2486
     },
     "BANKBEES": {
-      "nav": 661.0213,
-      "nav_date": "2026-12-02",
-      "ema_20": 639.0314,
-      "ema_50": 613.1778,
-      "ema_200": 592.5561,
-      "rsi_14": 65.2,
-      "trend_vs_ema50": "above",
-      "trend_vs_ema200": "above",
-      "nav_52w_high": 671.4064,
-      "nav_52w_low": 518.4481,
-      "pct_from_52w_high": -1.55,
-      "pct_from_52w_low": 27.5,
-      "return_1m_pct": 15.95,
-      "return_6m_pct": 18.14,
-      "return_1y_pct": 8.03,
-      "status": "ok",
-      "scheme_code": 140087,
-      "adjustment": "adjusted x10 pre-2019-12-19",
-      "sessions": 2486,
-      "adjustment_sources": [
-        "NSE circular CML42873, Listing ref 1046/2019, 11 Dec 2019 (Reliance Nippon Life AM ETF face-value splits, effective 19 Dec 2019): https://nsearchives.nseindia.com/content/circulars/CML42873.pdf; face value 10 -> 1"
-      ]
+      "status": "unavailable",
+      "reason": "fetch/parse failed: TimeoutError"
     },
     "PSUBNKBEES": {
       "nav": 106.9299,
@@ -139,25 +99,25 @@
       "sessions": 2486
     },
     "GOLDBEES": {
-      "nav": 102.4059,
-      "nav_date": "2026-12-02",
-      "ema_20": 107.3224,
-      "ema_50": 113.3098,
-      "ema_200": 116.7202,
-      "rsi_14": 30.5,
+      "nav": 104.5725,
+      "nav_date": "2026-12-03",
+      "ema_20": 107.0605,
+      "ema_50": 112.9672,
+      "ema_200": 116.5993,
+      "rsi_14": 38.2,
       "trend_vs_ema50": "below",
       "trend_vs_ema200": "below",
       "nav_52w_high": 144.5709,
       "nav_52w_low": 99.8063,
-      "pct_from_52w_high": -29.17,
-      "pct_from_52w_low": 2.6,
-      "return_1m_pct": -9.1,
-      "return_6m_pct": -19.58,
-      "return_1y_pct": -2.87,
+      "pct_from_52w_high": -27.67,
+      "pct_from_52w_low": 4.78,
+      "return_1m_pct": -7.26,
+      "return_6m_pct": -18.32,
+      "return_1y_pct": -1.4,
       "status": "ok",
       "scheme_code": 140088,
       "adjustment": "adjusted x100 pre-2019-12-19",
-      "sessions": 2486,
+      "sessions": 2487,
       "adjustment_sources": [
         "NSE circular CML42873, Listing ref 1046/2019, 11 Dec 2019 (Reliance Nippon Life AM ETF face-value splits, effective 19 Dec 2019): https://nsearchives.nseindia.com/content/circulars/CML42873.pdf; face value 100 -> 1"
       ]
@@ -194,25 +154,8 @@
       "reason": "Issuer product page: open-ended liquid scheme with daily dividend and compulsory reinvestment; NAV held ~1000 by design, so NAV-change indicators exclude distributions and do not represent investor total return. https://etf.nipponindiaim.com/Funds/details/11"
     },
     "CPSEETF": {
-      "nav": 92.4158,
-      "nav_date": "2026-12-02",
-      "ema_20": 91.4649,
-      "ema_50": 91.2723,
-      "ema_200": 94.1821,
-      "rsi_14": 55.8,
-      "trend_vs_ema50": "above",
-      "trend_vs_ema200": "below",
-      "nav_52w_high": 108.8702,
-      "nav_52w_low": 85.9057,
-      "pct_from_52w_high": -15.11,
-      "pct_from_52w_low": 7.58,
-      "return_1m_pct": 1.69,
-      "return_6m_pct": -8.07,
-      "return_1y_pct": 0.78,
-      "status": "ok",
-      "scheme_code": 140107,
-      "adjustment": "no split adjustment needed",
-      "sessions": 2486
+      "status": "unavailable",
+      "reason": "fetch/parse failed: TimeoutError"
     },
     "MON100": {
       "nav": 248.599,
@@ -260,29 +203,46 @@
       "sessions": 1327
     },
     "MIDCAPETF": {
-      "status": "unavailable",
-      "reason": "fetch/parse failed: TimeoutError"
+      "nav": 23.268,
+      "nav_date": "2026-12-03",
+      "ema_20": 23.0411,
+      "ema_50": 22.8552,
+      "ema_200": 22.7183,
+      "rsi_14": 57.8,
+      "trend_vs_ema50": "above",
+      "trend_vs_ema200": "above",
+      "nav_52w_high": 24.0811,
+      "nav_52w_low": 19.8122,
+      "pct_from_52w_high": -3.38,
+      "pct_from_52w_low": 17.44,
+      "return_1m_pct": 5.64,
+      "return_6m_pct": 2.17,
+      "return_1y_pct": 3.27,
+      "status": "ok",
+      "scheme_code": 149918,
+      "adjustment": "no split adjustment needed",
+      "sessions": 1169
     },
     "ABSLNN50ET": {
-      "nav": 77.514,
-      "nav_date": "2026-12-02",
-      "ema_20": 76.2999,
-      "ema_50": 75.3685,
-      "ema_200": 74.2532,
-      "rsi_14": 60.2,
+      "nav": 77.4904,
+      "nav_date": "2026-12-03",
+      "ema_20": 76.4133,
+      "ema_50": 75.4517,
+      "ema_200": 74.2854,
+      "rsi_14": 60.1,
       "trend_vs_ema50": "above",
       "trend_vs_ema200": "above",
       "nav_52w_high": 78.7453,
       "nav_52w_low": 63.3228,
-      "pct_from_52w_high": -1.56,
-      "pct_from_52w_low": 22.41,
-      "return_1m_pct": 6.51,
-      "return_6m_pct": 5.68,
-      "return_1y_pct": 7.14,
+      "pct_from_52w_high": -1.59,
+      "pct_from_52w_low": 22.37,
+      "return_1m_pct": 5.46,
+      "return_6m_pct": 5.42,
+      "return_1y_pct": 8.28,
       "status": "ok",
       "scheme_code": 145881,
       "adjustment": "adjusted x10 pre-2021-11-25",
-      "sessions": 1960,
+      "sessions": 1961,
       "adjustment_sources": [
         "NSE circular CML50382, Listing ref 1335/2021, 23 Nov 2021: ABSL Nifty Next 50 ETF sub-division 10 -> 1, ex-date 25 Nov 2021: https://archives.nseindia.com/content/circulars/CML50382.pdf"
       ]
@@ -309,13 +269,30 @@
       "sessions": 1336
     },
     "SILVER": {
-      "status": "unavailable",
-      "reason": "fetch/parse failed: TimeoutError"
+      "nav": 158.245,
+      "nav_date": "2026-12-03",
+      "ema_20": 163.8721,
+      "ema_50": 184.5477,
+      "ema_200": 208.0963,
+      "rsi_14": 38.4,
+      "trend_vs_ema50": "below",
+      "trend_vs_ema200": "below",
+      "nav_52w_high": 374.6279,
+      "nav_52w_low": 142.9527,
+      "pct_from_52w_high": -57.76,
+      "pct_from_52w_low": 10.7,
+      "return_1m_pct": -9.55,
+      "return_6m_pct": -38.52,
+      "return_1y_pct": -10.71,
+      "status": "ok",
+      "scheme_code": 149779,
+      "adjustment": "no split adjustment needed",
+      "sessions": 1192
     },
     "MAHKTECH": {
       "status": "unavailable",
       "reason": "fetch/parse failed: TimeoutError"
     }
   },
-  "coverage": "13/17 ETFs with NAV indicators"
+  "coverage": "12/17 ETFs with NAV indicators"
 }
