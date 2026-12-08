@@ -1,10 +1,10 @@
 {
   "symbol": "KRIDHANINF",
   "exchange": "BSE",
-  "updated_at": "2026-12-05 02:54 IST",
-  "status": "complete",
+  "updated_at": "2026-12-08 08:12 IST",
+  "status": "partial",
   "agent_statuses": {
-    "fundamental": "success",
+    "fundamental": "partial",
     "technical": "success",
     "business": "success",
     "valuation": "success",
@@ -14,13 +14,13 @@
   },
   "name": "Kridhan Infra Limited",
   "scores": {
-    "fundamental": 35.0,
-    "technical": 29.0,
+    "fundamental": 38.0,
+    "technical": 25.0,
     "data_confidence": 72.0,
     "risk": 10.0,
-    "long_term": 33.2,
-    "short_term": 30.8,
-    "balanced": 32.0
+    "long_term": 34.1,
+    "short_term": 28.9,
+    "balanced": 31.5
   },
   "classification": "neutral",
   "explanation": {
@@ -29,7 +29,7 @@
         "points": 0.0,
         "max": 20,
         "detail": [
-          "sales_cagr_3y: 0.0/5 (value -0.151 below all bands)",
+          "sales_cagr_3y: 0.0/5 (missing input: 0 points)",
           "sales_cagr_5y: 0.0/5 (missing input: 0 points)",
           "profit_cagr_3y: 0.0/5 (missing input: 0 points)",
           "profit_cagr_5y: 0.0/5 (missing input: 0 points)"
@@ -70,10 +70,10 @@
         ]
       },
       "valuation": {
-        "points": 3,
+        "points": 6,
         "max": 10,
         "detail": [
-          "P/E 39.8 (no industry benchmark): value 39.8 vs threshold 40"
+          "P/E 21.7 (no industry benchmark): value 21.7 vs threshold 25"
         ]
       },
       "industry_growth": {
@@ -100,10 +100,10 @@
         ]
       },
       "momentum": {
-        "points": 4.0,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 47: 4/7 (value 46.6 vs threshold 45)",
+          "RSI 45: 0.0/7 (value 44.9 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.116 below all bands"
+          "relative volume: value 0.326 below all bands"
         ]
       },
       "price_structure": {
@@ -125,7 +125,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (40% of range)"
+          "price mid-range between S/R (52% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -204,11 +204,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 46.6152849395961,
+    "rsi_14": 44.85717604154368,
     "breakout": false,
     "breakdown": false,
     "support": 1.7300000190734863,
-    "resistance": 2.4600000381469727,
+    "resistance": 2.2300000190734863,
     "trend": "bearish"
   }
 }

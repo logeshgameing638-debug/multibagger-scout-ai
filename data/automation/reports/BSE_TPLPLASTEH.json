@@ -5,14 +5,14 @@
     "name": "TPL Plastech Limited",
     "sector": "Consumer Cyclical",
     "industry": "Packaging & Containers",
-    "market_cap": 6387665408,
+    "market_cap": 6148196352,
     "website": "https://www.tplplastech.in"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-04 21:25:08.595098+00:00",
+    "generated_at": "2026-12-08 02:50:54.096613+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
-      "fundamental": "success",
+      "fundamental": "partial",
       "technical": "success",
       "business": "success",
       "valuation": "success",
@@ -24,8 +24,8 @@
   "3_financial_analysis": {
     "is_financial_sector": false,
     "growth": {
-      "sales_growth_1y": 0.20959302400474503,
-      "sales_cagr_3y": 0.16045229694234187,
+      "sales_growth_1y": null,
+      "sales_cagr_3y": null,
       "sales_cagr_5y": null,
       "profit_growth_1y": 0.23218002026033255,
       "profit_cagr_3y": 0.219369032887625,
@@ -35,9 +35,9 @@
     "profitability": {
       "roe": 0.1721210822229906,
       "roce": 0.22530007031801016,
-      "operating_margin": 0.10020795009765632,
-      "net_margin": 0.06879771143664007,
-      "gross_margin": 0.15707225573673192
+      "operating_margin": null,
+      "net_margin": null,
+      "gross_margin": null
     },
     "balance_sheet": {
       "total_debt": 198173000.0,
@@ -77,34 +77,34 @@
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 87.4000015258789,
+      "last_close": 81.88999938964844,
       "emas": {
-        "ema_20": 74.80940760021167,
-        "ema_50": 71.79953964333494,
-        "ema_100": 71.18216289682822,
-        "ema_200": 71.11113902042975
+        "ema_20": 75.48374967539613,
+        "ema_50": 72.19524394711195,
+        "ema_100": 71.39419926302755,
+        "ema_200": 71.21839244384037
       },
       "smas": {
-        "sma_20": 73.97949981689453,
-        "sma_50": 69.40959983825684,
-        "sma_100": 72.70169979095459,
-        "sma_200": 69.74314975738525
+        "sma_20": 74.73499984741211,
+        "sma_50": 69.74439979553223,
+        "sma_100": 72.69909976959228,
+        "sma_200": 69.82674976348876
       },
-      "rsi_14": 77.2276660753954,
+      "rsi_14": 63.515376823573824,
       "macd": {
-        "macd_line": 3.6410152019986697,
-        "signal_line": 2.273265200198467,
-        "histogram": 1.3677500018002027
+        "macd_line": 3.737916251375623,
+        "signal_line": 2.5661954104338984,
+        "histogram": 1.1717208409417244
       },
-      "adx_14": 22.476838232179976,
-      "atr_14": 4.586143597900071,
+      "adx_14": 24.780984770792234,
+      "atr_14": 4.6849905709574315,
       "bollinger": {
-        "middle": 73.97949981689453,
-        "upper": 83.80006194553373,
-        "lower": 64.15893768825534
+        "middle": 74.73499984741211,
+        "upper": 84.54835192087899,
+        "lower": 64.92164777394524
       },
-      "volume_sma_20": 28824.1,
-      "relative_volume": 3.898682005682745,
+      "volume_sma_20": 29543.45,
+      "relative_volume": 0.5868305834288141,
       "support": 65.2300033569336,
       "resistance": 91.94000244140625,
       "price_structure": {
@@ -121,18 +121,18 @@
       "momentum_divergence": null,
       "entry_zone": {
         "low": 65.23,
-        "high": 67.52,
+        "high": 67.57,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 56.06,
-      "atr_risk_distance": 4.586143597900071,
+      "invalidation_level": 55.86,
+      "atr_risk_distance": 4.6849905709574315,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 77.2276660753954,
-      "macd_histogram": 1.3677500018002027,
+      "rsi_14": 63.515376823573824,
+      "macd_histogram": 1.1717208409417244,
       "breakout": false,
       "breakdown": false
     },
@@ -142,7 +142,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 71.11113902042975,
+      "ema_200_daily": 71.21839244384037,
       "price_vs_ema_200": "above"
     }
   },
@@ -155,7 +155,7 @@
     ],
     "sector": "Consumer Cyclical",
     "industry": "Packaging & Containers",
-    "market_cap": 6387665408,
+    "market_cap": 6148196352,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -170,13 +170,13 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 20.219751,
-      "pe_forward": 4.4773097,
-      "pb": 3.6922312,
-      "ev_ebitda": 13.2,
-      "ev_sales": 1.345,
-      "peg": 1.01,
-      "dividend_yield": 1.56,
+      "pe_trailing": 19.461727,
+      "pe_forward": 4.3094583,
+      "pb": 3.553812,
+      "ev_ebitda": 12.728,
+      "ev_sales": 1.297,
+      "peg": 1.0,
+      "dividend_yield": 1.59,
       "industry_pe": null
     },
     "valuation_view_vs_industry": null,
@@ -200,8 +200,8 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -0.15441732802242725,
-    "current_price": 87.4000015258789,
+    "margin_of_safety_vs_base_case": -0.0816388173536189,
+    "current_price": 81.88999938964844,
     "_run_id": 1103
   },
   "7_news_intelligence": {
@@ -225,10 +225,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TPL Plastech Ltd arm commences operations for manufacturing of IBCs at Bhuj, Gujarat - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Thu, 20 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd2cxNlJJeTFEcTV4RWRYekpMTlk4dWI0d2o4ZF84LVhhM1FNWmNZbEN3eTY0M0ZJeVRtTmVPRGM0OC1YY2N3U1Nyc2ZkVUw2dDY0XzBONzBzcDBtaEtiRHBJRUVFek1EZkNuc0xITlh3MFk1X040c2R5bFdtWXVwMjVHWkdIT0dfdDBxbFgyV1QyY0hyMGdBZE51REhoUUdxYmFndnhJRUw0aHBKRFhSQklzT2VWSTdmQTJxRQ?oc=5",
+        "headline": "TPL Plastech Ltd (NSE: TPLPLASTEH) Rises 12.00% as Stock Draws Market Attention - Kalkine India",
+        "source": "Kalkine India",
+        "published": "Wed, 30 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVRjRTJXZ0pDVVduOGFnSjJ5UUZiSkVzckhycmZZTXJxcGxtcVAxSlRoQ0xjdWt5eXZ5bWtvV3g0Vk11MnpiNU1ib1RsZV9CUzM0al9ENGZHRDQyelhjM1JjNEJSVnV2MjNPTUc0THdQR0dZcEdiOXI5Y2pRclRCbzc3aVIzaWwxZVB5d1o1dXFPTnAwc1FCRkxfUktUSnFHOThsaThDSFNSSUFnYzVGTTNvcGt6Sk04b3Rj?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -252,15 +252,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TPL Plastech board approves merger with Time Technoplast; exchange ratio 403:1000 - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Tue, 29 Sep 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU1dPQWFTLUFUMUJ0d0haZjU2MmdSLU1IMFhrdzhyRTE5UGJkYkJiVVQwNlhZRWtJYzJXc3N3UjJCSm9ma3hkWHlTa2hULUVtc1lMczJMSjFORjdDY0JMOFA5Q2twaGRkYmpSbmdiVW03V2tpaUNBdFJSM1E5b2Z5ZDZGbTFrSE1Ud0Z6c0hucUdRNGFNQVQ3a3p5QUdIS0VXNW9fWjhRTHhFU3gxdHdhX1h3?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Time Technoplast To Merge With TPL Plastech And Invest \u20b950 Crore For Future Growth - Sahi",
         "source": "Sahi",
         "published": "Thu, 27 Aug 2026 07:00:00 GMT",
@@ -270,29 +261,11 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TPL Plastech (NSEI:TPLPLASTEH) - Stock Analysis - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Tue, 08 Nov 2022 16:15:54 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVnRTb2NFY1BHQi1rNXpPcEJtRC02WUNzdXdfQ1B0NldRQTFJRVhEM2VjVmdMbEtMRXhON3JVcXM0U1c3Z1J3cUxKa1g3dnRkdmNfSExydVQ0M3hmOVMtS0hLQTg4R3ZZZlpYU1Z3RmpwS0QxNkRQWTNsVlZSVnFLcDdB?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "TPL Plastech Limited (TPLPLASTEH.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "source": "Yahoo! Finance Canada",
-        "published": "Wed, 21 Feb 2018 18:31:51 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGSG12UUp5Vk0zdjVGbnZtWE1wSFlVRS1IbDIzSE44X0FUQm1hU2trYkxqR1h0SkZ2d2xFUzJ5YWlReENiOEEzNjBMNlRHODFzenczOFBXaEQ5bURjbXc?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "TPL Plastech sets Sept 15 record date for \u20b91.30 dividend; AGM on Sept 22 - scanx.trade",
+        "headline": "TPL Plastech board approves merger with Time Technoplast; exchange ratio 403:1000 - scanx.trade",
         "source": "scanx.trade",
-        "published": "Fri, 28 Aug 2026 11:36:22 GMT",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSHl3NkJVdTF6MlAtQ3FwOGJVVV9iaWNON3ZsWFVnMENPaHpfUGowaVRVUG9ZVDlmUVFOOHV3ZFBmd3FlZUl5TjZCWFBBXzFuUDYtRG1OTkEtNlpLenRxdUhaZVZyTXJVMWZVeGlGRFBCNTRkYW5xVmNkR0lQaWFjcDFqX3RMN1h4WDRUOFhQa2pSM3kwdWZGX25pRklhT05HRW9MQU16Nkt3bGZWWGFpcHpZVm8wQQ?oc=5",
-        "sentiment": "positive",
+        "published": "Tue, 29 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU1dPQWFTLUFUMUJ0d0haZjU2MmdSLU1IMFhrdzhyRTE5UGJkYkJiVVQwNlhZRWtJYzJXc3N3UjJCSm9ma3hkWHlTa2hULUVtc1lMczJMSjFORjdDY0JMOFA5Q2twaGRkYmpSbmdiVW03V2tpaUNBdFJSM1E5b2Z5ZDZGbTFrSE1Ud0Z6c0hucUdRNGFNQVQ3a3p5QUdIS0VXNW9fWjhRTHhFU3gxdHdhX1h3?oc=5",
+        "sentiment": "neutral",
         "relevance": "high",
         "verification_status": "unverified"
       },
@@ -306,12 +279,30 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "TPL Plastech (NSEI:TPLPLASTEH) - Stock Analysis - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Tue, 08 Nov 2022 16:15:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVnRTb2NFY1BHQi1rNXpPcEJtRC02WUNzdXdfQ1B0NldRQTFJRVhEM2VjVmdMbEtMRXhON3JVcXM0U1c3Z1J3cUxKa1g3dnRkdmNfSExydVQ0M3hmOVMtS0hLQTg4R3ZZZlpYU1Z3RmpwS0QxNkRQWTNsVlZSVnFLcDdB?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "TPL Plastech Limited Files SEBI Compliance Certificate for Q4 FY26 - scanx.trade",
         "source": "scanx.trade",
         "published": "Wed, 08 Apr 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzdBeUdpMldRTmZYRDlRMzZJdGs2Y3F2OHJqRlo4T0V2UXNsdXJsazFRWHI2NmNhMjVOZDhtRFA5a0JlVVVud3plYWpmcUs0N0tvSHI3OWVDXzlWdzZZXzNRWlpXcHFPNDJjV3VMWV9jQk5mX29jeEYzTzJnbURnRzd3aFJLendpc1ZCYmltRlNSNjNkNjJvODBSRHVydE56TTN5QnFzem80RW5WSXBDblBkZ2xfYkY4UEwwU3puWFQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "TPL Plastech Board Approves Merger with Parent Company Time Technoplast - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Tue, 29 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlJdVRwaVQwVXRqUzZ1VUhzSWd5NGZlNmRWUDBrZllhdXNfeHlLTG9xM3JDVkpEaWdTWU92eGtCZUJtWEpmRHFVZDk1bmxIRVphNWNSVU8yenBDdGs5ZkN1NEdoQjVidGZBdVhlMlFFel9xWklVaUhUOFdpRFFlOE00anlWdnBkLTlDZ1VLRW9ISW1DeHZoUktEVi1jVUQzakF3d3d6M2FHMERETlBzdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -333,7 +324,7 @@
         "verification_status": "unverified"
       }
     ],
-    "stored_new": 14,
+    "stored_new": 13,
     "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
     "_run_id": 1105
@@ -344,10 +335,10 @@
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 5.2% of price (>4%)",
+        "evidence": "ATR 5.7% of price (>4%)",
         "source": "computed",
-        "date": "2026-12-04",
-        "detected_at": "2026-12-04 21:25:08.307449+00:00"
+        "date": "2026-12-08",
+        "detected_at": "2026-12-08 02:50:53.595872+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -359,47 +350,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.05247303796147104,
+    "atr_pct_of_price": 0.05721077794451238,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1104
   },
-  "9_fundamental_score": 69.0,
-  "10_technical_score": 66.0,
+  "9_fundamental_score": 64.0,
+  "10_technical_score": 55.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 66.9,
+    "score": 57.7,
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 77.2276660753954,
-      "macd_histogram": 1.3677500018002027,
+      "rsi_14": 63.515376823573824,
+      "macd_histogram": 1.1717208409417244,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 65.23,
-      "high": 67.52,
+      "high": 67.57,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 56.06
+    "invalidation_level": 55.86
   },
   "13_long_term_assessment": {
-    "score": 68.1,
+    "score": 61.3,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 71.11113902042975,
+      "ema_200_daily": 71.21839244384037,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "TPL Plastech Limited (TPLPLASTEH) is classified as a 'average' business with a bullish technical trend. Balanced research score 67.5/100 (fundamental 69.0, technical 66.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 17.2% (>15%): capital allocated effectively.",
+  "14_investment_thesis": "TPL Plastech Limited (TPLPLASTEH) is classified as a 'average' business with a bullish technical trend. Balanced research score 59.5/100 (fundamental 64.0, technical 55.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 17.2% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 56.06 (2x ATR under support)",
+    "Daily close below invalidation level 55.86 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -429,17 +420,17 @@
     "rss_news (headlines, unverified)"
   ],
   "labels": [
-    "strong_technical_trend"
+    "neutral"
   ],
   "combined_scores": {
-    "long_term": 68.1,
-    "short_term": 66.9,
-    "balanced": 67.5,
+    "long_term": 61.3,
+    "short_term": 57.7,
+    "balanced": 59.5,
     "risk_score_higher_is_worse": 10
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-05 02:55 IST",
+    "generated_at": "2026-12-08 08:20 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-25 04:24 IST"
   }

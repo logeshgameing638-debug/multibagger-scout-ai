@@ -5,14 +5,14 @@
     "name": "Privi Speciality Chemicals Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 146158960640,
+    "market_cap": 152088690688,
     "website": "https://privi.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-04 21:25:13.446812+00:00",
+    "generated_at": "2026-12-08 02:51:00.834306+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
-      "fundamental": "success",
+      "fundamental": "partial",
       "technical": "success",
       "business": "success",
       "valuation": "success",
@@ -24,8 +24,8 @@
   "3_financial_analysis": {
     "is_financial_sector": false,
     "growth": {
-      "sales_growth_1y": 0.2151279416286637,
-      "sales_cagr_3y": 0.1655148370009476,
+      "sales_growth_1y": null,
+      "sales_cagr_3y": null,
       "sales_cagr_5y": null,
       "profit_growth_1y": 0.7515738304562665,
       "profit_cagr_3y": 1.4521071989417376,
@@ -35,9 +35,9 @@
     "profitability": {
       "roe": 0.23189560038297002,
       "roce": 0.2143465328699295,
-      "operating_margin": 0.19975565786246544,
-      "net_margin": 0.12886220977732077,
-      "gross_margin": 0.458588717016113
+      "operating_margin": null,
+      "net_margin": null,
+      "gross_margin": null
     },
     "balance_sheet": {
       "total_debt": 10212673000.0,
@@ -79,36 +79,36 @@
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 3703.550048828125,
+      "last_close": 3741.64990234375,
       "emas": {
-        "ema_20": 3558.100934778072,
-        "ema_50": 3489.752240488795,
-        "ema_100": 3450.722220615942,
-        "ema_200": 3308.3371258868456
+        "ema_20": 3575.581788831946,
+        "ema_50": 3499.6305801693816,
+        "ema_100": 3456.4831648058266,
+        "ema_200": 3312.6480863664797
       },
       "smas": {
-        "sma_20": 3514.8975341796877,
-        "sma_50": 3460.1630224609376,
-        "sma_100": 3501.388010253906,
-        "sma_200": 3334.0322595214843
+        "sma_20": 3537.8150268554687,
+        "sma_50": 3464.52501953125,
+        "sma_100": 3502.1785083007812,
+        "sma_200": 3339.0115087890626
       },
-      "rsi_14": 65.7857956200703,
+      "rsi_14": 67.9820379476241,
       "macd": {
-        "macd_line": 84.13586823241621,
-        "signal_line": 60.15074302633977,
-        "histogram": 23.985125206076447
+        "macd_line": 87.9485347724426,
+        "signal_line": 65.71030137556033,
+        "histogram": 22.238233396882265
       },
-      "adx_14": 21.367883207430562,
-      "atr_14": 101.76510615934129,
+      "adx_14": 22.419782361681094,
+      "atr_14": 100.54616651737942,
       "bollinger": {
-        "middle": 3514.8975341796877,
-        "upper": 3812.0033410067263,
-        "lower": 3217.791727352649
+        "middle": 3537.8150268554687,
+        "upper": 3830.3776963362216,
+        "lower": 3245.2523573747158
       },
-      "volume_sma_20": 4428.65,
-      "relative_volume": 1.003691869982952,
+      "volume_sma_20": 4418.65,
+      "relative_volume": 0.6264356760549037,
       "support": 3220.85009765625,
-      "resistance": 3754.0,
+      "resistance": 3782.75,
       "price_structure": {
         "structure": "consolidation / mixed",
         "higher_highs": true,
@@ -123,18 +123,18 @@
       "momentum_divergence": null,
       "entry_zone": {
         "low": 3220.85,
-        "high": 3271.73,
+        "high": 3271.12,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 3017.32,
-      "atr_risk_distance": 101.76510615934129,
+      "invalidation_level": 3019.76,
+      "atr_risk_distance": 100.54616651737942,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 65.7857956200703,
-      "macd_histogram": 23.985125206076447,
+      "rsi_14": 67.9820379476241,
+      "macd_histogram": 22.238233396882265,
       "breakout": false,
       "breakdown": false
     },
@@ -144,21 +144,20 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 3308.3371258868456,
+      "ema_200_daily": 3312.6480863664797,
       "price_vs_ema_200": "above"
     }
   },
   "5_business_quality": {
     "classification": "average",
-    "positive_evidence_count": 2,
+    "positive_evidence_count": 1,
     "negative_evidence_count": 0,
     "evidence": [
-      "ROE 23.2% (>15%): capital allocated effectively",
-      "operating margin 20.0%: pricing power evidence"
+      "ROE 23.2% (>15%): capital allocated effectively"
     ],
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 146158960640,
+    "market_cap": 152088690688,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -173,12 +172,12 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 39.344376,
-      "pe_forward": 26.66259,
-      "pb": 9.278688,
-      "ev_ebitda": 22.941,
-      "ev_sales": 5.621,
-      "peg": 1.54,
+      "pe_trailing": 40.77765,
+      "pe_forward": 27.7443,
+      "pb": 9.6551285,
+      "ev_ebitda": 23.82,
+      "ev_sales": 5.836,
+      "peg": 1.55,
       "dividend_yield": 0.4,
       "industry_pe": null
     },
@@ -203,8 +202,8 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -2.8792617091898456,
-    "current_price": 3703.550048828125,
+    "margin_of_safety_vs_base_case": -2.9191691765982237,
+    "current_price": 3741.64990234375,
     "_run_id": 1117
   },
   "7_news_intelligence": {
@@ -219,10 +218,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Privi Speciality to host analyst meet at Kotak Midcap Conference on Nov 26 - scanx.trade",
+        "headline": "Privi Speciality Chemicals Receives BSE and NSE No-Objection Letters for Scheme of Amalgamation - scanx.trade",
         "source": "scanx.trade",
-        "published": "Mon, 23 Nov 2026 07:19:51 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXhGS01TTlpKdkZYbkFWeHpEc05jYllNUVpvSVNseWs5WE1FR285SlNhbXBtWVdHeFVhY24xWFgxRFQ1N3JfQm1lb2dCa3I4QmJmNnh4SDhBdEFCNkw4RUFDeG52c3hYazZ1ajhxRkRWSUFMRDk3V19nQjZPRzU3WF9uLTFpTGNBbzZlWXlmT1FyNllzUzkzUVdBajN1YVJIdWJyUDRZQ0NYUGJLVEVHZ2w1eEQ3enJmZlM2ajRvVQ?oc=5",
+        "published": "Wed, 06 May 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLWVlcWlzLUJIajZWMWU4YnBHZFVXRnU0N0tfTGE5Z1VPQ1RjTjFqdloxTkhhZkJ0V2dLWFZTdXcydUIyVUpNMUdhU2RWYnRpY1gxR2RIUWhSQWM1ZG1KZ0xlcTRhNlVVemVGd0k1dnhNYjBsRDJXMGNKS01JRGpzcGFVZGk0VjNFX2g5bFVtX0d6NXAzWnVDTnJQVzBhZUwxRjdKbnJYQzV5UG04b2k5ZkxNc296RmF6amZnTHg5cFhzZDRPMmpjclNRaUFycnNQdng3T2ZHcFh1aTA?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Specialty chemical stocks rally as earnings hopes lift trading volumes - ET Chemicals",
+        "source": "ET Chemicals",
+        "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWTdNRU1GYS00TEQwZ28zcmZSenN1SDlvWmVncDNqUk1NNThxSnlDWWpiR1diTlBIaE9tXzc0Qm9aei1tb0pnT29Fd0NVY2tOdXh6QVhjVGRWTUdvbG82Umw2RlYzSlJjZDA2cmlvdkxJbVFIa0tGejVMMENENWtxMWRvbDhldXpGalo0SWJXZTVNMmpZWlJzYlpManNPX2t2R2w2VjJGUmpFVWZLVmZtaUJDNTN3ZEtLNU5kc3dnNjFxZmFLWlRya1BfODJpUVhJWWVsdXVEUVQxMmdyaDRnaFJGNEJXUlHSAewBQVVfeXFMT0VtZXRVODljZi1KbnNqOWFseG9tWVVCSHhVODRNTmUzQUJLMHEwVG1wU0Y5dGs1ejhaT3BrZHRkV2JpX3J3LWlCVGZoWWJTZkFwMkpEcW93R0h4d3VocGpZaEZnUHdYYUF3NFVOM2FweTJpd0RJalBWaGFVQ3MwdjE2enAwdlVXeFAwOUVvQTg3eWRFUXJDM0V1X1d6TWZDcWFXQ0ktWWwzYmN1Zkd4OXBBT3RXRHJFc2V3YkZpdjlRa3c5SW5jN285eTJFaXB6alpVNGdMWTB0Q2h1SGd2QXNNTllEcjRETFljX0Y?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -246,24 +254,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Privi Speciality Chemicals (PRIVISCL.NS) Slips 1.55% to \u20b93475.9 as Stock Consolidates Below Resistance - Rectangle Pattern - siam website",
-        "source": "siam website",
-        "published": "Wed, 28 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLVlEaVo1RUFVcUdYM2RCelQySmFGaGJ5VUp5a0RTV0VFc2JjN3VtWGNZSXJRM0I0ckFOQXVUc2lHbzZEdm1wMlZsMmViSEtxV3ZvdEE5U0xXRGxxd0RuN3NqWjNCc1FoT0ZBTERuVzRubHRPY2ZUZmFHeVlFRFdtZkR4SFFqNlhray05WkNVS1VQOUFvUVFvWTNkNllmVXN2WnpLcE1UcFlfeEtfNm8zOUdCTy1qSlpXTnlUTG9vX3RTOFpLQy1xV2hsVGVlY2RYc2hJMg?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Privi Speciality Chemicals Ltd Share Price Today NSE/BSE Charts - Alice Blue",
-        "source": "Alice Blue",
-        "published": "Sat, 29 Aug 2026 21:34:17 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcEo0V3NhLXNyQWlHcUNOUEtTdE8yQjdvSHpVMU94YkVKVlhvS09UbWR5R1Z5eERqdlpqTC1FSkZnRlFkV2xEdk1iZWpaNUNCd3lGY1ZpeHdpN00tMmhjaTZmbnVIYXJtRWJWelYyZFB4MU4zaUd0cnFVM0RfS3U5eXhB?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Privi Speciality Chemicals Posts Q1 Consolidated Net Profit Of 842M Rupees vs 619M YoY - Sahi",
         "source": "Sahi",
         "published": "Thu, 30 Jul 2026 07:00:00 GMT",
@@ -273,10 +263,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Privi Speciality Chemicals Receives BSE and NSE No-Objection Letters for Scheme of Amalgamation - scanx.trade",
+        "headline": "Privi Speciality to host analyst meet at Kotak Midcap Conference on Nov 26 - scanx.trade",
         "source": "scanx.trade",
-        "published": "Wed, 06 May 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLWVlcWlzLUJIajZWMWU4YnBHZFVXRnU0N0tfTGE5Z1VPQ1RjTjFqdloxTkhhZkJ0V2dLWFZTdXcydUIyVUpNMUdhU2RWYnRpY1gxR2RIUWhSQWM1ZG1KZ0xlcTRhNlVVemVGd0k1dnhNYjBsRDJXMGNKS01JRGpzcGFVZGk0VjNFX2g5bFVtX0d6NXAzWnVDTnJQVzBhZUwxRjdKbnJYQzV5UG04b2k5ZkxNc296RmF6amZnTHg5cFhzZDRPMmpjclNRaUFycnNQdng3T2ZHcFh1aTA?oc=5",
+        "published": "Mon, 23 Nov 2026 07:19:51 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXhGS01TTlpKdkZYbkFWeHpEc05jYllNUVpvSVNseWs5WE1FR285SlNhbXBtWVdHeFVhY24xWFgxRFQ1N3JfQm1lb2dCa3I4QmJmNnh4SDhBdEFCNkw4RUFDeG52c3hYazZ1ajhxRkRWSUFMRDk3V19nQjZPRzU3WF9uLTFpTGNBbzZlWXlmT1FyNllzUzkzUVdBajN1YVJIdWJyUDRZQ0NYUGJLVEVHZ2w1eEQ3enJmZlM2ajRvVQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -309,15 +299,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Privi Speciality Chemicals Limited (PRIVISCL.NS) stock price, news, quote and history - Yahoo Finance UK",
-        "source": "Yahoo Finance UK",
-        "published": "Tue, 01 Jun 2021 12:48:37 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JVFNxeUJfNXRjdm95Q1RTdVdGZHR6SU5WQlQ2azFkSzhPa19NNUprY3VCZVVMYjN4V21zYTJadG9CUGE4WFc4eWFrWWJfdFRKWUxkcno2cDBrdVE?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "PRIVISCL: Q1 FY27 saw strong revenue and profit growth, with a \u20b910 dividend proposed - TradingView",
         "source": "TradingView",
         "published": "Thu, 30 Jul 2026 07:00:00 GMT",
@@ -336,28 +317,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "PRIVISCL Stock Price and Chart \u2014 NSE:PRIVISCL - TradingView",
-        "source": "TradingView",
-        "published": "Wed, 14 Oct 2020 15:53:16 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tZTlFZmd0dGY4a3pxNWdsX1dEOHczY2tRYmhFT3hYODNtTmM1Sk5zd1lWdktVbG15TE5FckE3NWY1SjJoTmVFZUF6Qnp2clpKb0ZXZG8tdFVwY053T0E?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Privi Speciality Chemicals Invests \u20b925.50 Crore in Joint Venture with Givaudan SA - scanx.trade",
         "source": "scanx.trade",
-        "published": "Thu, 26 Mar 2026 20:17:11 GMT",
+        "published": "Thu, 26 Mar 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU0Nra0xEbGxBand1YU5WN3JzNmtXcEM1SFVIWW40Q0JVSlI5Vkg5VTR3ZGxMdFUxU0c2aXpNTHJFek1TS1V1ckFQMG1Nc2hPc0EtZTVtWGNlUERWR2szN2hHWk5Wd0Q4OU5VTnR3Z1ZhYlFWLXNaOXJSMFhlYl9xYlkyWmFyZDhmNlBHb0FaMDkzLUVkUXJDRGpsbGlNLU9zWEZJbFM3N0trdF9PX0ZFUEJ2S0toNFhUUkdGSmdFX0ZrV3FhbEpGbF9nMTYzcEZfTmMw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Privi Speciality Chemicals (NSEI:PRIVISCL) - Stock Analysis - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Thu, 22 Oct 2020 00:19:34 GMT",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQclNMN3BOWlZQYzFyWkRsVnE1dlptVzZKdXppQ2hTcDZ0SlFwbVFhMTY1N3FGZENOVllsdUtGckxUbXFNQ1dxeGczSmVKdkUybW9wRWxhT3ZjOFRQX0EzMzE5bFVINHJMSERhcnRQQW5nMVl1VzZnZXJhdGJucWJ6d1oxQ3JDN2ZSb2N1U0tTVWtQdw?oc=5",
+        "headline": "PRIVISCL Stock Price and Chart \u2014 NSE:PRIVISCL - TradingView",
+        "source": "TradingView",
+        "published": "Wed, 14 Oct 2020 15:53:16 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tZTlFZmd0dGY4a3pxNWdsX1dEOHczY2tRYmhFT3hYODNtTmM1Sk5zd1lWdktVbG15TE5FckE3NWY1SjJoTmVFZUF6Qnp2clpKb0ZXZG8tdFVwY053T0E?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -372,15 +344,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Privi Speciality shareholders approve subsidiary amalgamation with 89.72% votes - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Tue, 27 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZUN5NnZ5S1hqMTY1MmJDM2Zjdm5Db3JJdzBDakZnUGF3RTlocEdvSnZMZ1VsTFY3V3FRVUV3bjZERTczMUdNUjFBeF9wWUZBY0NqLVNEVEl4TlFjX2xIY09YNFgycjJOdVZVcDBWQUFHaUhXR1cyMlpPeG5sSjJsdGlKUkh4VkxNRklHX05wNExrUWdUYWo4VDJlRkg1Z1BRSzNmRFBpSVRPQnRVZkdWay1IaUdqTFZqSHBfTzV5aDFmUQ?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Privi Speciality Chemicals (BSE:530117) - Stock Analysis - Simply Wall St",
         "source": "Simply Wall St",
         "published": "Sun, 11 Oct 2020 05:18:43 GMT",
@@ -390,12 +353,39 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "AETHER Stock Price and Chart \u2014 NSE:AETHER - TradingView",
-        "source": "TradingView",
-        "published": "Sun, 31 Jul 2022 07:23:28 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ieWJTWG5xam1XMDRObExyMUxxbW1VZ3dlY01HNkJ2QTdURjM4NXE4V25xNWlqT0Flb1BwSVZoTnJKbTBYenU0NUluRVhsTXdkbDZiZllFaWp4OG8?oc=5",
+        "headline": "SBI Mutual Fund reduces stake in Privi Speciality to 7.34% - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Fri, 25 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0dTRzl1cDdqemVXQjhsbVBobDBHNUVVQUNrS2NBb0ctQ0w0aFphcHEtekRMMVo3bjlOLWdUTWRReFlkWVRUVFJoenhGOHJ5UmJ2NnR5SGJDejY3WUZXSXgtMGtjTkFoUWs0QWMzWEU5T19VTk5PdjlLNl9qWnF3bHpIX3hyOWF6T3FIdFM4ME40V2ZYZENwQnZOcmliSjdfSm1pa1V4T2V0aGltMU1iUA?oc=5",
         "sentiment": "neutral",
-        "relevance": "low",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Privi Speciality Chemicals (NSEI:PRIVISCL) - Stock Analysis - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Thu, 22 Oct 2020 00:19:34 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQclNMN3BOWlZQYzFyWkRsVnE1dlptVzZKdXppQ2hTcDZ0SlFwbVFhMTY1N3FGZENOVllsdUtGckxUbXFNQ1dxeGczSmVKdkUybW9wRWxhT3ZjOFRQX0EzMzE5bFVINHJMSERhcnRQQW5nMVl1VzZnZXJhdGJucWJ6d1oxQ3JDN2ZSb2N1U0tTVWtQdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Privi Speciality shareholders approve subsidiary amalgamation with 89.72% votes - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZUN5NnZ5S1hqMTY1MmJDM2Zjdm5Db3JJdzBDakZnUGF3RTlocEdvSnZMZ1VsTFY3V3FRVUV3bjZERTczMUdNUjFBeF9wWUZBY0NqLVNEVEl4TlFjX2xIY09YNFgycjJOdVZVcDBWQUFHaUhXR1cyMlpPeG5sSjJsdGlKUkh4VkxNRklHX05wNExrUWdUYWo4VDJlRkg1Z1BRSzNmRFBpSVRPQnRVZkdWay1IaUdqTFZqSHBfTzV5aDFmUQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Privi Speciality Chemicals Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+        "source": "NDTV Profit",
+        "published": "Wed, 02 Dec 2026 13:11:55 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGktTlZnSkZRTzZMRmktWFZXNEdKR0lGcllKeVdJTjRSOENQWkFnbTlOd0Jxa0tLRjF5YXBIaWlueW5Mek9KSmxaYUJpYkJJMXUwa2xHOUVEaWZXVzVmejRCUzFvNW96a1RFRDdyNERZYmFEa281dkJnZUFJMmsxb3UzTHVhb0JoV1ZiX19R?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -408,7 +398,7 @@
         "verification_status": "unverified"
       }
     ],
-    "stored_new": 22,
+    "stored_new": 21,
     "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
     "_run_id": 1119
@@ -425,47 +415,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.02747771862609005,
+    "atr_pct_of_price": 0.026872147085273218,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1118
   },
-  "9_fundamental_score": 61.0,
-  "10_technical_score": 61.0,
+  "9_fundamental_score": 53.0,
+  "10_technical_score": 51.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 61.0,
+    "score": 51.6,
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 65.7857956200703,
-      "macd_histogram": 23.985125206076447,
+      "rsi_14": 67.9820379476241,
+      "macd_histogram": 22.238233396882265,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 3220.85,
-      "high": 3271.73,
+      "high": 3271.12,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 3017.32
+    "invalidation_level": 3019.76
   },
   "13_long_term_assessment": {
-    "score": 61.0,
+    "score": 52.4,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 3308.3371258868456,
+      "ema_200_daily": 3312.6480863664797,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "Privi Speciality Chemicals Limited (PRIVISCL) is classified as a 'average' business with a bullish technical trend. Balanced research score 61.0/100 (fundamental 61.0, technical 61.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 23.2% (>15%): capital allocated effectively; operating margin 20.0%: pricing power evidence.",
+  "14_investment_thesis": "Privi Speciality Chemicals Limited (PRIVISCL) is classified as a 'average' business with a bullish technical trend. Balanced research score 52.0/100 (fundamental 53.0, technical 51.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 23.2% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 3017.32 (2x ATR under support)",
+    "Daily close below invalidation level 3019.76 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -498,14 +488,14 @@
     "neutral"
   ],
   "combined_scores": {
-    "long_term": 61.0,
-    "short_term": 61.0,
-    "balanced": 61.0,
+    "long_term": 52.4,
+    "short_term": 51.6,
+    "balanced": 52.0,
     "risk_score_higher_is_worse": 0
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-05 02:55 IST",
+    "generated_at": "2026-12-08 08:21 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-26 03:33 IST"
   }

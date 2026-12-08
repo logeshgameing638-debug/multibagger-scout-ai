@@ -1,10 +1,10 @@
 {
   "symbol": "ENKEIWHEL",
   "exchange": "BSE",
-  "updated_at": "2026-12-05 02:54 IST",
-  "status": "complete",
+  "updated_at": "2026-12-08 08:12 IST",
+  "status": "partial",
   "agent_statuses": {
-    "fundamental": "success",
+    "fundamental": "partial",
     "technical": "success",
     "business": "success",
     "valuation": "success",
@@ -14,22 +14,22 @@
   },
   "name": "Enkei Wheels (India) Limited",
   "scores": {
-    "fundamental": 39.0,
+    "fundamental": 36.0,
     "technical": 29.0,
     "data_confidence": 72.0,
     "risk": 0.0,
-    "long_term": 36.0,
-    "short_term": 32.0,
-    "balanced": 34.0
+    "long_term": 33.9,
+    "short_term": 31.1,
+    "balanced": 32.5
   },
   "classification": "neutral",
   "explanation": {
     "fundamental": {
       "growth": {
-        "points": 6.0,
+        "points": 3.0,
         "max": 20,
         "detail": [
-          "sales_cagr_3y: 3.0/5 (value 0.136 vs threshold 0.08)",
+          "sales_cagr_3y: 0.0/5 (missing input: 0 points)",
           "sales_cagr_5y: 0.0/5 (missing input: 0 points)",
           "profit_cagr_3y: 3.0/5 (value 0.114 vs threshold 0.08)",
           "profit_cagr_5y: 0.0/5 (missing input: 0 points)"
@@ -73,7 +73,7 @@
         "points": 3,
         "max": 10,
         "detail": [
-          "P/E 33.1 (no industry benchmark): value 33.1 vs threshold 40"
+          "P/E 32.9 (no industry benchmark): value 32.9 vs threshold 40"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 4.0,
         "max": 15,
         "detail": [
-          "RSI 48: 4/7 (value 47.7 vs threshold 45)",
+          "RSI 47: 4/7 (value 46.7 vs threshold 45)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.15 below all bands"
+          "relative volume: value 0.54 below all bands"
         ]
       },
       "price_structure": {
@@ -125,7 +125,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (37% of range)"
+          "price mid-range between S/R (34% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -204,7 +204,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 47.720987748570565,
+    "rsi_14": 46.65735147167304,
     "breakout": false,
     "breakdown": false,
     "support": 366.0,

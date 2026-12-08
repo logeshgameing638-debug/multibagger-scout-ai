@@ -5,14 +5,14 @@
     "name": "Syncom Formulations (India) Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 28162398208,
+    "market_cap": 28716998656,
     "website": "https://www.syncomformulations.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-04 21:24:51.004192+00:00",
+    "generated_at": "2026-12-08 02:50:33.960852+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
-      "fundamental": "success",
+      "fundamental": "partial",
       "technical": "success",
       "business": "success",
       "valuation": "success",
@@ -24,8 +24,8 @@
   "3_financial_analysis": {
     "is_financial_sector": false,
     "growth": {
-      "sales_growth_1y": 0.05316534794022648,
-      "sales_cagr_3y": 0.29366381917942297,
+      "sales_growth_1y": null,
+      "sales_cagr_3y": null,
       "sales_cagr_5y": null,
       "profit_growth_1y": 0.5462449377561465,
       "profit_cagr_3y": 0.561644820937129,
@@ -35,9 +35,9 @@
     "profitability": {
       "roe": 0.18419314472239337,
       "roce": 0.24433007389266057,
-      "operating_margin": 0.16126218238097365,
-      "net_margin": 0.15868728714244343,
-      "gross_margin": 0.389192000240819
+      "operating_margin": null,
+      "net_margin": null,
+      "gross_margin": null
     },
     "balance_sheet": {
       "total_debt": 14942000.0,
@@ -79,36 +79,36 @@
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 26.829999923706055,
+      "last_close": 29.959999084472656,
       "emas": {
-        "ema_20": 23.527021998297393,
-        "ema_50": 21.785208555959017,
-        "ema_100": 19.87510015241973,
-        "ema_200": 17.99613096633555
+        "ema_20": 24.139686482695037,
+        "ema_50": 22.10578857668504,
+        "ema_100": 20.074801121371273,
+        "ema_200": 18.115174430197612
       },
       "smas": {
-        "sma_20": 22.6,
-        "sma_50": 22.10400001525879,
-        "sma_100": 19.06699993133545,
-        "sma_200": 16.28374994277954
+        "sma_20": 23.069999980926514,
+        "sma_50": 22.30720001220703,
+        "sma_100": 19.22479991912842,
+        "sma_200": 16.361749939918518
       },
-      "rsi_14": 68.73769990248515,
+      "rsi_14": 76.03849516617325,
       "macd": {
-        "macd_line": 1.5476823721643775,
-        "signal_line": 0.8715805405242358,
-        "histogram": 0.6761018316401417
+        "macd_line": 1.8610385110332253,
+        "signal_line": 1.0694721346260339,
+        "histogram": 0.7915663764071914
       },
-      "adx_14": 38.17441544146266,
-      "atr_14": 1.683217757698257,
+      "adx_14": 40.2055273889711,
+      "atr_14": 1.8308450607198101,
       "bollinger": {
-        "middle": 22.6,
-        "upper": 27.77496001863709,
-        "lower": 17.425039981362914
+        "middle": 23.069999980926514,
+        "upper": 29.1014262393605,
+        "lower": 17.03857372249253
       },
-      "volume_sma_20": 1527163.3,
-      "relative_volume": 1.4715918068486846,
-      "support": 18.93000030517578,
-      "resistance": 29.700000762939453,
+      "volume_sma_20": 1693537.45,
+      "relative_volume": 2.344311311214287,
+      "support": 19.81999969482422,
+      "resistance": 30.239999771118164,
       "price_structure": {
         "structure": "uptrend (higher highs, higher lows)",
         "higher_highs": true,
@@ -120,21 +120,21 @@
       "trend_strength": "strong",
       "breakout": false,
       "breakdown": false,
-      "momentum_divergence": null,
+      "momentum_divergence": "possible bearish divergence (price new high, RSI lower high)",
       "entry_zone": {
-        "low": 18.93,
-        "high": 19.77,
+        "low": 19.82,
+        "high": 20.74,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 15.56,
-      "atr_risk_distance": 1.683217757698257,
+      "invalidation_level": 16.16,
+      "atr_risk_distance": 1.8308450607198101,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 68.73769990248515,
-      "macd_histogram": 0.6761018316401417,
+      "rsi_14": 76.03849516617325,
+      "macd_histogram": 0.7915663764071914,
       "breakout": false,
       "breakdown": false
     },
@@ -144,21 +144,20 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 17.99613096633555,
+      "ema_200_daily": 18.115174430197612,
       "price_vs_ema_200": "above"
     }
   },
   "5_business_quality": {
     "classification": "average",
-    "positive_evidence_count": 2,
+    "positive_evidence_count": 1,
     "negative_evidence_count": 0,
     "evidence": [
-      "ROE 18.4% (>15%): capital allocated effectively",
-      "operating margin 16.1%: pricing power evidence"
+      "ROE 18.4% (>15%): capital allocated effectively"
     ],
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 28162398208,
+    "market_cap": 28716998656,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -173,13 +172,13 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 30.262625,
+      "pe_trailing": 29.09524,
       "pe_forward": null,
-      "pb": 6.069692,
-      "ev_ebitda": 27.12,
-      "ev_sales": 5.202,
-      "peg": 1.05,
-      "dividend_yield": 0.35,
+      "pb": 6.189222,
+      "ev_ebitda": 27.685,
+      "ev_sales": 5.31,
+      "peg": 1.1,
+      "dividend_yield": 0.33,
       "industry_pe": null
     },
     "valuation_view_vs_industry": null,
@@ -203,12 +202,21 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -2.352439175594849,
-    "current_price": 26.829999923706055,
+    "margin_of_safety_vs_base_case": -2.743536150472645,
+    "current_price": 29.959999084472656,
     "_run_id": 1061
   },
   "7_news_intelligence": {
     "items": [
+      {
+        "headline": "Syncom Formulations (India)'s (NSE:SYNCOMF) Solid Profits Have Weak Fundamentals - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Sat, 21 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVDdtS1I1cktoVEtxSGY3d25sdHdtMTliSkpNSG9GUnZWWlFLbThBZ2ZNRWZRQUN0V0hmOTd3dmgzWUM0RHN2bkZLNmJRRGhXMnAxUERBZ1ZFdUxHLTJweE1IajJiQTdHLUo4dDZQN1MyVGs2VDZURkt5bmxyak16c2UwYnVOREdDMnlMTDJRNnl3RVBHZXlWRy00U0ZhRDVTaVNaSkhxVWtmLV91enZhdnB6eDI2UmNtRTNwUUdxUExLQUdKaGJoSzVHelBSZDNwWFdZOUZsV1hlbHh0SlZ6SmdQSF9GX2VOQklYa202ZjFScFpyQW1MMTNn0gH_AUFVX3lxTFBXd21xOWE4V2dWclhER1d1WWVXWEtqR3VWOXRwYk1pdEQ2MHIwRW0tTVZiMmNfdkdLVlppeVdyXzk4bm4xVXlqMWtMTWtXckxUQXdfX0t5dGFKLVZBbGFsekpGQlBmT1E2dDNSWV92LVROSXVDREtiSGZFN3VpbmkybVE3OEtaWGxDNWp5UVZfRDJqNWY3dmVlNHpBaEozNGxfNVlmVzhtdGpaX1hIai1hb0VfeVUzcVN2anZSeTd0SmNuNmg0a0NOR2FmYzN5YXNpd0lZblhsT0JRLWZqOWZzclNIN2JJQV9GZjhVV0ZlNXhoSHd3LVFKVUk5eGgxWQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
       {
         "headline": "Syncom Formulations (India) Limited Acquires Commercial Property from HDFC Bank Ltd for \u20b957,26,00,000 - scanx.trade",
         "source": "scanx.trade",
@@ -219,10 +227,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Syncom Formulations (India)'s (NSE:SYNCOMF) Solid Profits Have Weak Fundamentals - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVDdtS1I1cktoVEtxSGY3d25sdHdtMTliSkpNSG9GUnZWWlFLbThBZ2ZNRWZRQUN0V0hmOTd3dmgzWUM0RHN2bkZLNmJRRGhXMnAxUERBZ1ZFdUxHLTJweE1IajJiQTdHLUo4dDZQN1MyVGs2VDZURkt5bmxyak16c2UwYnVOREdDMnlMTDJRNnl3RVBHZXlWRy00U0ZhRDVTaVNaSkhxVWtmLV91enZhdnB6eDI2UmNtRTNwUUdxUExLQUdKaGJoSzVHelBSZDNwWFdZOUZsV1hlbHh0SlZ6SmdQSF9GX2VOQklYa202ZjFScFpyQW1MMTNn0gH_AUFVX3lxTFBXd21xOWE4V2dWclhER1d1WWVXWEtqR3VWOXRwYk1pdEQ2MHIwRW0tTVZiMmNfdkdLVlppeVdyXzk4bm4xVXlqMWtMTWtXckxUQXdfX0t5dGFKLVZBbGFsekpGQlBmT1E2dDNSWV92LVROSXVDREtiSGZFN3VpbmkybVE3OEtaWGxDNWp5UVZfRDJqNWY3dmVlNHpBaEozNGxfNVlmVzhtdGpaX1hIai1hb0VfeVUzcVN2anZSeTd0SmNuNmg0a0NOR2FmYzN5YXNpd0lZblhsT0JRLWZqOWZzclNIN2JJQV9GZjhVV0ZlNXhoSHd3LVFKVUk5eGgxWQ?oc=5",
+        "headline": "Syncom Formulations (India) Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+        "source": "Alice Blue",
+        "published": "Fri, 28 Aug 2026 04:48:32 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeGZyTkdvVDVUV25wdkwzZk1LbnprV0tpTG1IQ3hOd1JKVWxKT3JxRVE3OW4yMXphUGhYRTZqZjNZbGlrcGNjaWUtdUZFVzdKc2J3VXMtdkNBVWdxUzV1eDJhNDQ1OUR1ajRQTUQ4dmxkVEs2ZTdZWC1JR3BqaWJhTQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -234,15 +242,6 @@
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmZTWGdMUnpOWmpfbGw5aWx0dFdNQ3JjTzQ5TnpqVGYtX0FkMVRxSG1CMzAyZzZOa0t5Nmxpb0hsLXBYVFE2T1k0R3dKa2Z1UWZZOWxaLXo5MHduZVRacDB6VU5oRC1weDh2RFktZDFUMUtJdmtGM1FtclBKU0h0SUlkZHMtODRIbmI0S19UTzBUeGppY29uczU4NmhtcTVjNkpuVGdYQlZ4ZkxSNTc4MUM3Y2dvZzRxYkg4U1YzWTRNOS1U?oc=5",
         "sentiment": "positive",
         "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Syncom Formulations (India) Ltd Share Price Today NSE/BSE Charts - Alice Blue",
-        "source": "Alice Blue",
-        "published": "Fri, 28 Aug 2026 04:48:32 GMT",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeGZyTkdvVDVUV25wdkwzZk1LbnprV0tpTG1IQ3hOd1JKVWxKT3JxRVE3OW4yMXphUGhYRTZqZjNZbGlrcGNjaWUtdUZFVzdKc2J3VXMtdkNBVWdxUzV1eDJhNDQ1OUR1ajRQTUQ4dmxkVEs2ZTdZWC1JR3BqaWJhTQ?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -273,6 +272,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Syncom Formulations Share Price - Upstox",
+        "source": "Upstox",
+        "published": "Wed, 20 Mar 2024 22:28:22 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LZk16dEhEdm5vemdOUTdvQlhoNzBTOXdEOVFldXAtaTg1Nm5wOWJQOEhpd2R4N1VtSkF5aFU5UjlwSVBwUEZ2UnBPYTgtM3pLN2k0bmEzSHRpcnU2N24zOUIyZklTV1Fr?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Syncom Formulations Submits Q4FY26 Compliance Certificate Under SEBI Depositories Regulation - scanx.trade",
         "source": "scanx.trade",
         "published": "Tue, 07 Apr 2026 07:00:00 GMT",
@@ -282,19 +290,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Syncom Formulations (India) (NSEI:SYNCOMF) - Stock Analysis - Simply Wall St",
+        "headline": "Syncom Formulations (India) (BSE:524470) Stock Price - Simply Wall St",
         "source": "Simply Wall St",
-        "published": "Mon, 21 Nov 2022 16:01:24 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTS1QOENpdlhzb2lXbmxKZ1VVd1h2Q1k0S0xrajJ1dm1BOFJGbkRjOGt0UjVySnFxY2Zja25ZaURKdWRSdmZKNzJaNkdqOUJKay0wbGJ1bldNaUVRcms0WDdVWDlZa3hNMDRubW1ZODU1NHVSM0VKNFNZZ0V1YWxybFo3SlNfSGdObURaRFZhVVNFekVpQS1KeVlDTE1ock1HRVE?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Syncom Formulations (India) Limited (SYNCOMF.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-        "source": "Yahoo Finance Singapore",
-        "published": "Wed, 14 Feb 2024 06:16:43 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VY2tJX2NDZUZKQTNNVS1hREliTThmNjhPRlprY2hLN0plQkJtMFJrSkdDNVRxcGl4VTdEcXZ6WjFPczFZbFZVcEZoMWoyN3lGcXAxT1pZSDlFUQ?oc=5",
+        "published": "Mon, 28 Jul 2025 16:39:39 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PZU5OY3l1VTB0VnpzdlFCeHhBOEwzMmRwT1dsVkRST24zaG0wWTNBT0wzSWhVNXptczZmMnFreUJfWFdtamU1andfZ3dILUU?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -305,24 +304,6 @@
         "published": "Sat, 26 Sep 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdlU3bmlLR1RkY1BuVFQ0MTVsYVdwem9KeW5DQ2RoWkhNa1E4M3NRZlVtLWwxMlo4ZlZvdF85Zzg4OUFpbzRfdlpMTUNTM3B4b3VydzBhdDYtcTJfc0h3dTdjYk41YjY3MDJzLWkxYlJNNTYxVnFDWjM0S0FBSkpnLWJlMjliVXg3WmdaeXJXd3JUUUI4RzBTU2s4WXdxaEU0MDRkWEc1SDB4ZXRFYVFCT2RMc2NHV2dw?oc=5",
         "sentiment": "positive",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Syncom Formulations (India) Ltd Share Price, (SYNCOMF) - MarketsMojo",
-        "source": "MarketsMojo",
-        "published": "Thu, 12 Jun 2025 10:14:53 GMT",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LSWNSTldjbnZXUk9fU1lHWF9Xd3ZiWndhZUhRb01jWjRkWlN4cU9IcmwwcVJBcjN6V0xISEJfV3JUeDNMSmJiSk9DX09QRDl1cGpIcHBkdEs5bWFuUnUzRDZzUkt0dFVpTHBDMFNvZ2dwNzVk?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Syncom Formulations (India) (NSEI:SYNCOMF) - Earnings & Revenue Performance - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Mon, 21 Nov 2022 16:11:57 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGxTZ0R5bGU0N1VsQXpRZGJQV1o5WjdLOHBQQ2hkY2VPR1E3bXZDT2xGREUxd0Zha05FTTN0MEF3SEF2WnJ5VllDelJlbEJNTG9WV3BIREIzRGlSOVA0MFNWZ1Nhc1luYmx4T2tpN0VRU3ZVQmRDeDd4em9mVmFXXzczX3ZYYURTVTFqZWRkMlNJR2FRZDE4ZTJlT2U2YUpWWW0zZUlSTmw?oc=5",
-        "sentiment": "neutral",
         "relevance": "high",
         "verification_status": "unverified"
       },
@@ -341,15 +322,6 @@
         "published": "Sat, 08 Aug 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRzgtWmVkdzJ4RmJwNk5iaENPOG41bHJ1eDQ3UHlWZ0gtTEQ4blBmQ2NxX2pnLWlaODluUjB0ZWk2OVZ5MjduVjM5MnJINklLZEZoNVVPSS1nLTJZeEpIWTQzZllWM3dUMUpMRVMtTUhQeHBpQ05qOGhfM0NyTFJlSlktdW81MFoxdG9ORFBUcWVpMTY4YlRHdDNvTjVoN2l1dUhZc0lkRjV0a2lJU082aUVxNnl3dERHVXpz?oc=5",
         "sentiment": "negative",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Syncom Formulations (India) (NSEI:SYNCOMF) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Wed, 23 Nov 2022 05:39:04 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOTltUWJaZmM5Y1U5aXFFekM0YUZzd2hWZUhMM0tnNXpHdjdVVld5YXRLajk5QmE2VHBNazh2ODBGNWM0a19YcHE2OTZSNzM1YmxEVlBhbmNQSHhBRHNJOEI3Y3Y0cjVfUFpIZ3I5b3lpMmd0NUUtMGhWNk9PbE5pZXFkRW1YOWx5RTk5c3U3d2phYWtoLURtQktPR2tpelJfbVlqLTZWaG9nTXc?oc=5",
-        "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
@@ -381,6 +353,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Syncom Formulations (India) Ltd Share Price, (SYNCOMF) - MarketsMojo",
+        "source": "MarketsMojo",
+        "published": "Thu, 12 Jun 2025 10:14:53 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LSWNSTldjbnZXUk9fU1lHWF9Xd3ZiWndhZUhRb01jWjRkWlN4cU9IcmwwcVJBcjN6V0xISEJfV3JUeDNMSmJiSk9DX09QRDl1cGpIcHBkdEs5bWFuUnUzRDZzUkt0dFVpTHBDMFNvZ2dwNzVk?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "8 Debt-Free Stocks Where FIIs Increased Stakes in Q3 FY26; Are They in Your Portfolio? - Trade Brains",
         "source": "Trade Brains",
         "published": "Sun, 15 Mar 2026 07:35:54 GMT",
@@ -390,7 +371,7 @@
         "verification_status": "unverified"
       }
     ],
-    "stored_new": 20,
+    "stored_new": 18,
     "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
     "_run_id": 1063
@@ -401,10 +382,10 @@
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 6.3% of price (>4%)",
+        "evidence": "ATR 6.1% of price (>4%)",
         "source": "computed",
-        "date": "2026-12-04",
-        "detected_at": "2026-12-04 21:24:50.701252+00:00"
+        "date": "2026-12-08",
+        "detected_at": "2026-12-08 02:50:33.638202+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -416,47 +397,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.0627364056088209,
+    "atr_pct_of_price": 0.0611096500890309,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1062
   },
-  "9_fundamental_score": 64.0,
-  "10_technical_score": 70.0,
+  "9_fundamental_score": 59.0,
+  "10_technical_score": 71.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 68.2,
+    "score": 67.4,
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 68.73769990248515,
-      "macd_histogram": 0.6761018316401417,
+      "rsi_14": 76.03849516617325,
+      "macd_histogram": 0.7915663764071914,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
-      "low": 18.93,
-      "high": 19.77,
+      "low": 19.82,
+      "high": 20.74,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 15.56
+    "invalidation_level": 16.16
   },
   "13_long_term_assessment": {
-    "score": 65.8,
+    "score": 62.6,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 17.99613096633555,
+      "ema_200_daily": 18.115174430197612,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "Syncom Formulations (India) Limited (SYNCOMF) is classified as a 'average' business with a bullish technical trend. Balanced research score 67.0/100 (fundamental 64.0, technical 70.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 18.4% (>15%): capital allocated effectively; operating margin 16.1%: pricing power evidence.",
+  "14_investment_thesis": "Syncom Formulations (India) Limited (SYNCOMF) is classified as a 'average' business with a bullish technical trend. Balanced research score 65.0/100 (fundamental 59.0, technical 71.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 18.4% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 15.56 (2x ATR under support)",
+    "Daily close below invalidation level 16.16 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -489,14 +470,14 @@
     "strong_technical_trend"
   ],
   "combined_scores": {
-    "long_term": 65.8,
-    "short_term": 68.2,
-    "balanced": 67.0,
+    "long_term": 62.6,
+    "short_term": 67.4,
+    "balanced": 65.0,
     "risk_score_higher_is_worse": 10
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-05 02:54 IST",
+    "generated_at": "2026-12-08 08:20 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-24 06:05 IST"
   }

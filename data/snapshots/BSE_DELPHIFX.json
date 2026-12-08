@@ -1,10 +1,10 @@
 {
   "symbol": "DELPHIFX",
   "exchange": "BSE",
-  "updated_at": "2026-12-05 02:54 IST",
+  "updated_at": "2026-12-08 08:12 IST",
   "status": "partial",
   "agent_statuses": {
-    "fundamental": "success",
+    "fundamental": "partial",
     "technical": "success",
     "business": "success",
     "valuation": "partial",
@@ -15,12 +15,12 @@
   "name": "Delphi World Money Limited",
   "scores": {
     "fundamental": 25.0,
-    "technical": 24.0,
+    "technical": 28.0,
     "data_confidence": 72.0,
     "risk": 20.0,
-    "long_term": 24.7,
-    "short_term": 24.3,
-    "balanced": 24.5
+    "long_term": 25.9,
+    "short_term": 27.1,
+    "balanced": 26.5
   },
   "classification": "neutral",
   "explanation": {
@@ -29,7 +29,7 @@
         "points": 0.0,
         "max": 20,
         "detail": [
-          "sales_cagr_3y: 0.0/5 (value -0.188 below all bands)",
+          "sales_cagr_3y: 0.0/5 (missing input: 0 points)",
           "sales_cagr_5y: 0.0/5 (missing input: 0 points)",
           "profit_cagr_3y: 0.0/5 (value -0.339 below all bands)",
           "profit_cagr_5y: 0.0/5 (missing input: 0 points)"
@@ -98,10 +98,10 @@
         ]
       },
       "momentum": {
-        "points": 0.0,
+        "points": 4.0,
         "max": 15,
         "detail": [
-          "RSI 45: 0.0/7 (value 44.6 below all bands)",
+          "RSI 49: 4/7 (value 49.3 vs threshold 45)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -109,7 +109,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.0682 below all bands"
+          "relative volume: value 0.0459 below all bands"
         ]
       },
       "price_structure": {
@@ -203,7 +203,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 44.569033422978976,
+    "rsi_14": 49.26393639614604,
     "breakout": false,
     "breakdown": false,
     "support": 5.099999904632568,

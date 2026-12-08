@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05 02:54 IST",
+  "generated_at": "2026-12-08 08:20 IST",
   "reports": [
     {
       "symbol": "HEROMOTOCO",
       "exchange": "NSE",
-      "status": "success",
+      "status": "partial",
       "agent_statuses": {
-        "fundamental": "success",
+        "fundamental": "partial",
         "technical": "success",
         "business": "success",
         "valuation": "success",
@@ -24,9 +24,9 @@
     {
       "symbol": "SYNCOMF",
       "exchange": "BSE",
-      "status": "success",
+      "status": "partial",
       "agent_statuses": {
-        "fundamental": "success",
+        "fundamental": "partial",
         "technical": "success",
         "business": "success",
         "valuation": "success",
@@ -44,9 +44,9 @@
     {
       "symbol": "FILATEX",
       "exchange": "NSE",
-      "status": "success",
+      "status": "partial",
       "agent_statuses": {
-        "fundamental": "success",
+        "fundamental": "partial",
         "technical": "success",
         "business": "success",
         "valuation": "success",
@@ -64,9 +64,9 @@
     {
       "symbol": "EICHERMOT",
       "exchange": "NSE",
-      "status": "success",
+      "status": "partial",
       "agent_statuses": {
-        "fundamental": "success",
+        "fundamental": "partial",
         "technical": "success",
         "business": "success",
         "valuation": "success",
@@ -84,9 +84,9 @@
     {
       "symbol": "PGIL",
       "exchange": "BSE",
-      "status": "success",
+      "status": "partial",
       "agent_statuses": {
-        "fundamental": "success",
+        "fundamental": "partial",
         "technical": "success",
         "business": "success",
         "valuation": "success",
@@ -104,9 +104,9 @@
     {
       "symbol": "EIHOTEL",
       "exchange": "NSE",
-      "status": "success",
+      "status": "partial",
       "agent_statuses": {
-        "fundamental": "success",
+        "fundamental": "partial",
         "technical": "success",
         "business": "success",
         "valuation": "success",
@@ -124,9 +124,9 @@
     {
       "symbol": "TCS",
       "exchange": "BSE",
-      "status": "success",
+      "status": "partial",
       "agent_statuses": {
-        "fundamental": "success",
+        "fundamental": "partial",
         "technical": "success",
         "business": "success",
         "valuation": "success",
@@ -144,9 +144,9 @@
     {
       "symbol": "TPLPLASTEH",
       "exchange": "BSE",
-      "status": "success",
+      "status": "partial",
       "agent_statuses": {
-        "fundamental": "success",
+        "fundamental": "partial",
         "technical": "success",
         "business": "success",
         "valuation": "success",
@@ -164,9 +164,9 @@
     {
       "symbol": "LUPIN",
       "exchange": "NSE",
-      "status": "success",
+      "status": "partial",
       "agent_statuses": {
-        "fundamental": "success",
+        "fundamental": "partial",
         "technical": "success",
         "business": "success",
         "valuation": "success",
@@ -184,9 +184,9 @@
     {
       "symbol": "PRIVISCL",
       "exchange": "BSE",
-      "status": "success",
+      "status": "partial",
       "agent_statuses": {
-        "fundamental": "success",
+        "fundamental": "partial",
         "technical": "success",
         "business": "success",
         "valuation": "success",

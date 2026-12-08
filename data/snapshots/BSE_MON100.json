@@ -1,7 +1,7 @@
 {
   "symbol": "MON100",
   "exchange": "BSE",
-  "updated_at": "2026-12-05 02:54 IST",
+  "updated_at": "2026-12-08 08:11 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "failed",

@@ -1,10 +1,10 @@
 {
   "symbol": "INVENTURE",
   "exchange": "BSE",
-  "updated_at": "2026-12-05 02:54 IST",
+  "updated_at": "2026-12-08 08:12 IST",
   "status": "partial",
   "agent_statuses": {
-    "fundamental": "success",
+    "fundamental": "partial",
     "technical": "success",
     "business": "success",
     "valuation": "partial",
@@ -14,22 +14,22 @@
   },
   "name": "Inventure Growth & Securities Limited",
   "scores": {
-    "fundamental": 23.5,
-    "technical": 50.0,
+    "fundamental": 22.0,
+    "technical": 40.0,
     "data_confidence": 72.0,
-    "risk": 20.0,
-    "long_term": 31.4,
-    "short_term": 42.0,
-    "balanced": 36.8
+    "risk": 10.0,
+    "long_term": 27.4,
+    "short_term": 34.6,
+    "balanced": 31.0
   },
   "classification": "neutral",
   "explanation": {
     "fundamental": {
       "growth": {
-        "points": 1.5,
+        "points": 0.0,
         "max": 20,
         "detail": [
-          "sales_cagr_3y: 1.5/5 (value 0.0376 vs threshold 0)",
+          "sales_cagr_3y: 0.0/5 (missing input: 0 points)",
           "sales_cagr_5y: 0.0/5 (missing input: 0 points)",
           "profit_cagr_3y: 0.0/5 (value -0.254 below all bands)",
           "profit_cagr_5y: 0.0/5 (missing input: 0 points)"
@@ -71,7 +71,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 9.3 (no industry benchmark): value 9.3 vs threshold 15"
+          "P/E 9.1 (no industry benchmark): value 9.1 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -101,15 +101,15 @@
         "points": 7.0,
         "max": 15,
         "detail": [
-          "RSI 58: 7/7 (value 58.4 vs threshold 55)",
+          "RSI 63: 7/7 (value 62.8 vs threshold 55)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 10,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 1.05 vs threshold 1"
+          "relative volume: value 0.309 below all bands"
         ]
       },
       "price_structure": {
@@ -123,7 +123,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (79% of range)"
+          "price mid-range between S/R (73% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -176,11 +176,10 @@
     },
     "risk": {
       "findings_contribution": {
-        "points": 20,
+        "points": 10,
         "max": 100,
         "detail": [
-          "profit_quality (moderate): +10",
-          "high_volatility (moderate): +10"
+          "profit_quality (moderate): +10"
         ]
       },
       "classification": "MODERATE",
@@ -203,10 +202,10 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 58.355494354389165,
+    "rsi_14": 62.78776416690697,
     "breakout": false,
     "breakdown": false,
-    "support": 0.7200000286102295,
+    "support": 0.8500000238418579,
     "resistance": 0.9599999785423279,
     "trend": "sideways"
   }

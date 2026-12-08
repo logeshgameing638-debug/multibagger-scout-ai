@@ -1,10 +1,10 @@
 {
   "symbol": "MUTHOOTFIN",
   "exchange": "BSE",
-  "updated_at": "2026-12-05 02:54 IST",
-  "status": "complete",
+  "updated_at": "2026-12-08 08:11 IST",
+  "status": "partial",
   "agent_statuses": {
-    "fundamental": "success",
+    "fundamental": "partial",
     "technical": "success",
     "business": "success",
     "valuation": "success",
@@ -14,22 +14,22 @@
   },
   "name": "Muthoot Finance Limited",
   "scores": {
-    "fundamental": 36.0,
-    "technical": 27.0,
+    "fundamental": 31.0,
+    "technical": 24.0,
     "data_confidence": 72.0,
     "risk": 30.0,
-    "long_term": 33.3,
-    "short_term": 29.7,
-    "balanced": 31.5
+    "long_term": 28.9,
+    "short_term": 26.1,
+    "balanced": 27.5
   },
   "classification": "high_risk",
   "explanation": {
     "fundamental": {
       "growth": {
-        "points": 10.0,
+        "points": 5.0,
         "max": 20,
         "detail": [
-          "sales_cagr_3y: 5.0/5 (value 0.38 vs threshold 0.15)",
+          "sales_cagr_3y: 0.0/5 (missing input: 0 points)",
           "sales_cagr_5y: 0.0/5 (missing input: 0 points)",
           "profit_cagr_3y: 5.0/5 (value 0.431 vs threshold 0.15)",
           "profit_cagr_5y: 0.0/5 (missing input: 0 points)"
@@ -71,7 +71,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 8.1 (no industry benchmark): value 8.09 vs threshold 15"
+          "P/E 8.4 (no industry benchmark): value 8.36 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -101,7 +101,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 42: 0.0/7 (value 41.8 below all bands)",
+          "RSI 40: 0.0/7 (value 39.8 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -109,21 +109,21 @@
         "points": 5,
         "max": 15,
         "detail": [
-          "relative volume: value 0.845 vs threshold 0.7"
+          "relative volume: value 0.899 vs threshold 0.7"
         ]
       },
       "price_structure": {
-        "points": 2,
+        "points": 5,
         "max": 10,
         "detail": [
-          "downtrend (lower highs, lower lows)"
+          "consolidation / mixed"
         ]
       },
       "support_resistance": {
-        "points": 10,
+        "points": 4,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (34% of range)"
+          "near support: watch for breakdown or bounce confirmation"
         ]
       },
       "breakout_confirmation": {
@@ -203,7 +203,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 41.77767608912633,
+    "rsi_14": 39.78806310565627,
     "breakout": false,
     "breakdown": false,
     "support": 2303.35009765625,

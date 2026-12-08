@@ -5,14 +5,14 @@
     "name": "Hero MotoCorp Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 1083475951616,
+    "market_cap": 1083876245504,
     "website": "https://www.heromotocorp.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-04 21:24:48.274201+00:00",
+    "generated_at": "2026-12-08 02:50:30.421378+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
-      "fundamental": "success",
+      "fundamental": "partial",
       "technical": "success",
       "business": "success",
       "valuation": "success",
@@ -24,8 +24,8 @@
   "3_financial_analysis": {
     "is_financial_sector": false,
     "growth": {
-      "sales_growth_1y": 0.15562574424353418,
-      "sales_cagr_3y": 0.11723108913184443,
+      "sales_growth_1y": null,
+      "sales_cagr_3y": null,
       "sales_cagr_5y": null,
       "profit_growth_1y": 0.31135234145182805,
       "profit_cagr_3y": 0.2689588614144012,
@@ -35,9 +35,9 @@
     "profitability": {
       "roe": 0.2656831946783125,
       "roce": 0.3355925466060438,
-      "operating_margin": 0.13186147283679633,
-      "net_margin": 0.12203882003188632,
-      "gross_margin": 0.32407974002936124
+      "operating_margin": null,
+      "net_margin": null,
+      "gross_margin": null
     },
     "balance_sheet": {
       "total_debt": 7786100000.0,
@@ -78,34 +78,34 @@
     "assessment": "sideways",
     "daily": {
       "timeframe": "1d",
-      "last_close": 5360.0,
+      "last_close": 5413.0,
       "emas": {
-        "ema_20": 5460.456713493175,
-        "ema_50": 5370.80266338449,
-        "ema_100": 5321.9219350948115,
-        "ema_200": 5278.583749192963
+        "ema_20": 5455.937026493824,
+        "ema_50": 5372.457460898824,
+        "ema_100": 5323.725461133322,
+        "ema_200": 5279.9214052906445
       },
       "smas": {
-        "sma_20": 5480.65,
-        "sma_50": 5296.7,
-        "sma_100": 5338.226000976562,
-        "sma_200": 5255.241000976563
+        "sma_20": 5481.325,
+        "sma_50": 5296.58,
+        "sma_100": 5342.865,
+        "sma_200": 5253.538500976562
       },
-      "rsi_14": 46.872412364236546,
+      "rsi_14": 49.293101764232475,
       "macd": {
-        "macd_line": 63.250323321018186,
-        "signal_line": 84.91592862399881,
-        "histogram": -21.665605302980623
+        "macd_line": 51.890383645545626,
+        "signal_line": 78.31081962830818,
+        "histogram": -26.420435982762555
       },
-      "adx_14": 17.856014368717737,
-      "atr_14": 153.98747816529257,
+      "adx_14": 17.258416267932887,
+      "atr_14": 152.13122972491453,
       "bollinger": {
-        "middle": 5480.65,
-        "upper": 5796.494915308963,
-        "lower": 5164.805084691036
+        "middle": 5481.325,
+        "upper": 5796.496678363261,
+        "lower": 5166.153321636739
       },
-      "volume_sma_20": 725345.9,
-      "relative_volume": 0.9136813208704978,
+      "volume_sma_20": 741713.25,
+      "relative_volume": 1.2114358210534866,
       "support": 4976.5,
       "resistance": 5848.0,
       "price_structure": {
@@ -122,18 +122,18 @@
       "momentum_divergence": null,
       "entry_zone": {
         "low": 4976.5,
-        "high": 5053.49,
+        "high": 5052.57,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 4668.53,
-      "atr_risk_distance": 153.98747816529257,
+      "invalidation_level": 4672.24,
+      "atr_risk_distance": 152.13122972491453,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 46.872412364236546,
-      "macd_histogram": -21.665605302980623,
+      "rsi_14": 49.293101764232475,
+      "macd_histogram": -26.420435982762555,
       "breakout": false,
       "breakdown": false
     },
@@ -143,7 +143,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 5278.583749192963,
+      "ema_200_daily": 5279.9214052906445,
       "price_vs_ema_200": "above"
     }
   },
@@ -156,7 +156,7 @@
     ],
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 1083475951616,
+    "market_cap": 1083876245504,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -171,13 +171,13 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 18.06441,
-      "pe_forward": 16.806969,
-      "pb": 4.6284976,
-      "ev_ebitda": 13.742,
-      "ev_sales": 1.869,
-      "peg": 1.15,
-      "dividend_yield": 3.45,
+      "pe_trailing": 18.071083,
+      "pe_forward": 16.78991,
+      "pb": 4.6302075,
+      "ev_ebitda": 13.748,
+      "ev_sales": 1.87,
+      "peg": 1.16,
+      "dividend_yield": 3.42,
       "industry_pe": null
     },
     "valuation_view_vs_industry": null,
@@ -201,8 +201,8 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": 0.08260381598737644,
-    "current_price": 5360.0,
+    "margin_of_safety_vs_base_case": 0.0735325477499382,
+    "current_price": 5413.0,
     "_run_id": 1054
   },
   "7_news_intelligence": {
@@ -217,12 +217,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero Motocorp Limited Stock Price Today | HEROMOTOCO/INR Live Chart & News - Traders Union",
-        "source": "Traders Union",
-        "published": "Thu, 18 Jun 2026 01:12:03 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tZm5PR2xjTXR1aE5tNkZGdnhjeVlvbDJJTGVudkFpWEZ2RmNkY3g3Qkh1eno0R3Y2dFBXYkF0X3ZOX2xONnU1Mlpidkg4eHMxZm9nMnVYQk5rNGtGZHY2ckNJNHpoM1VD?oc=5",
+        "headline": "Hero MotoCorp Q1 FY27 Earnings Call Scheduled for August 7 at 10:30 AM IST - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWG54ODd4NFl3QXo1VWQyNFMycjhMUU5LV212R2VCdzhzZDRpYWViN3laQzRCcVdvNEtoRmlBWEk0UFQ1cVQ0Mjl4bjlIMlZhOG5SQnc0cjV6ckdUdzFFUFVqdnZCMUtNQmdGaTBVM19WUEJwTkFIbi1KdHIxZXZsNU5WbzczaWt2VmxVR3RFNXBtOWRUbnRGT2Myd2VYTS1CTTRxRUtraVNvT1IzZXBURHpiZlZJdw?oc=5",
         "sentiment": "neutral",
-        "relevance": "medium",
+        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -232,15 +232,6 @@
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfdXdGajJLRkx4SGVQNlo4S0NEUE1LOVdwOGVRejhOaVZVek1IOTk0ZmZFR2FUU2xrTlhsdlNiRG5iVWp6bHFNWVF1SzM5SWRZMEFZZld1WnU3MGtZWmIyTE82MXQzaTBLNVB6UmtVZUVxZERCVWZTWEVJLUhmQQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Hero MotoCorp Q1 FY27 Earnings Call Scheduled for August 7 at 10:30 AM IST - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Tue, 28 Jul 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWG54ODd4NFl3QXo1VWQyNFMycjhMUU5LV212R2VCdzhzZDRpYWViN3laQzRCcVdvNEtoRmlBWEk0UFQ1cVQ0Mjl4bjlIMlZhOG5SQnc0cjV6ckdUdzFFUFVqdnZCMUtNQmdGaTBVM19WUEJwTkFIbi1KdHIxZXZsNU5WbzczaWt2VmxVR3RFNXBtOWRUbnRGT2Myd2VYTS1CTTRxRUtraVNvT1IzZXBURHpiZlZJdw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -266,6 +257,15 @@
         "source": "HDFC Sky",
         "published": "Wed, 27 May 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE9Wbml6VWFtZTBZVlJGT2wzbktKYm5pWF8yV2EyUlZrRjJ4R2JvSWtzZUpVTTgtRGVjSTltSWFTenpxR0ZSX0luOXh5M0pnTlZteUNkNFpTRXE0TjUyTXNndE9haUlTU3JYT0lPc1hxUHdQQVAzOXoxT2tMYWpmMjkwSHhfc2w2eTJibmMxOVg2WGdhMUczb1NR?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hero Motocorp Limited (HEROMOTOCO/INR) Stock Price Prediction for 2027, 2030-2040 - Traders Union",
+        "source": "Traders Union",
+        "published": "Mon, 19 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pdkRobWJSV1RITXhvczViYVYzRElJZy1YN1FTdG82azI2WWRxclpSV3ZGdktoUE92U2tqSkZ2VEpZOGNFcVZJaEthLXVuREtkV0pRWFlPbzVwMkZTYTlVeWIxN0lVbWZxTkI1cw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -298,15 +298,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero MotoCorp Ltd Share Price Today NSE/BSE Charts - Alice Blue",
-        "source": "Alice Blue",
-        "published": "Sun, 30 Aug 2026 16:24:37 GMT",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ReGt5RFFqUGFZWnZuMmRFMHpvUDNBSXdILXdGNFhRNGt2MHVuMHpYbGs5Q0ZXbmRLVnpNYmpMN1haSTd6LVdoRU52ZVRvNkljSjJjRmF5RnM0WC1hVHFtSm9xR1NlcXZEaFlfbFNHakM?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Unpleasant Surprises Could Be In Store For Hero MotoCorp Limited's (NSE:HEROMOTOCO) Shares - Simply Wall St",
         "source": "Simply Wall St",
         "published": "Tue, 03 Feb 2026 08:00:00 GMT",
@@ -316,10 +307,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero Motocorp Limited (HEROMOTOCO/INR) Stock Price Prediction for 2026, 2030-2040 - Traders Union",
+        "headline": "Hero Motocorp Limited Stock Price Today | HEROMOTOCO/INR Live Chart & News - Traders Union",
         "source": "Traders Union",
-        "published": "Mon, 19 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pdkRobWJSV1RITXhvczViYVYzRElJZy1YN1FTdG82azI2WWRxclpSV3ZGdktoUE92U2tqSkZ2VEpZOGNFcVZJaEthLXVuREtkV0pRWFlPbzVwMkZTYTlVeWIxN0lVbWZxTkI1cw?oc=5",
+        "published": "Thu, 18 Jun 2026 01:12:03 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tZm5PR2xjTXR1aE5tNkZGdnhjeVlvbDJJTGVudkFpWEZ2RmNkY3g3Qkh1eno0R3Y2dFBXYkF0X3ZOX2xONnU1Mlpidkg4eHMxZm9nMnVYQk5rNGtGZHY2ckNJNHpoM1VD?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -388,10 +379,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Investors in Hero MotoCorp (NSE:HEROMOTOCO) have seen stellar returns of 129% over the past three years - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Mon, 19 Jan 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORTNzendxZlpMTERjVEJlajBYYXpJRXNJRWpXMkZ1cGQzZnVGNFRHc2tNZ0lnUTg2X3AwQms3RmFrTGI0QTBPaVJ2SWFzMC14ZG1tbV9COTFIUTc0VFczLXFHMHU1Y3BCelZDTkhjclBFbWVVVEpkQ1VPdU5PRzZxT1hENWxTOHFzam5XUjZmd1FoZDgxcklfamd3YW9LTlpicEg1NWZaYWd0S0U3OHpRRW04YlpRN04zMU8yZThVRkxVZDBIWkdhRnhQUHZfU1RuZlUxREJhMEVMYXFkQkHSAeMBQVVfeXFMTlBCdjAxOWQ1Wi1sRTFCWGYwc25WSlhhTzVhYThLOW1aUDF6WURiQ19MbnVpTzBpZXB4cFFqOWpOTXRwSjV0N2paQkJzUnpkR0FaYXFKSExZNXVZSkxJQ1k3OHM5WkJHT3FNX2YyRDRCcW80aFU0R0tSYzhTS0FzTGE5ZzVRMGxHei1EdFJqT3dkRzZ1WEt4eF91dG9aSGl5VzN5emtBYzQ0OGRFaG1TTjlheEJLM3JSQ25MSXh2TXNhS1lVbjNPS3RTYlgwZmJzWFNIUmJneDBmWnNSenJUSGsya0k?oc=5",
+        "headline": "Hero MotoCorp Q1 Results: Standalone PAT rises 29% YoY to \u20b91,454 crore - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGhtMV9mVHBMMVNKdHIzRVlhM0c1MHlJTGRQT2NjRk03UGc0bmlTczhrakoxcTc4ck9GVHVybjJhNkItbFgtRTFuenFUQjlCYWN5YXRNX1BTOTR6N1JCOE5mTTFRS1JnYUZ2VUxvNGgzTWV6SW5sQ2doczJ1VWdWNlNmbzFoWnZSWldLNU9YMWxjWFZfMFkzZ0lpWW1jT1YxekdiRnRvcUZiZzNDZnBNUGExcHNWSmU3MnpsVk5wa0Ytdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hero MotoCorp Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+        "source": "Alice Blue",
+        "published": "Sun, 30 Aug 2026 16:24:37 GMT",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ReGt5RFFqUGFZWnZuMmRFMHpvUDNBSXdILXdGNFhRNGt2MHVuMHpYbGs5Q0ZXbmRLVnpNYmpMN1haSTd6LVdoRU52ZVRvNkljSjJjRmF5RnM0WC1hVHFtSm9xR1NlcXZEaFlfbFNHakM?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -415,24 +415,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero MotoCorp (NSE:HEROMOTOCO) Has Announced That It Will Be Increasing Its Dividend To \u20b9110.00 - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Mon, 09 Feb 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMVdTeDJjQkNYajVVOHpEUFAxbldMYUp4WUVvT0JWQm5PWi1uY21namplZzZaUXBmaG5LcjB1aDJiTjM0UDhEbEt0TXd4clEyNDhJSXFaOXlfN0Y4OU1SdHpfZzR3VXJiQUtWZzRGMExaV3ppNEstNHhHV2IzQXRDQWVvZUktN1VlQ2ZreDFoS2FZV29xLXY1Tkxnc2EyMmFrRmhRZjFadEY2QzdIV2dXaEFxTWxmNUNBUm10eXFNcTVRSzBvN3JJY1hHZzUwd2oxQU9HQ1BEb2pGZ2ZQMEp6UdIB5gFBVV95cUxQdTRXOEdrZ1J3TEo2TmVQa0o1VXVHbmFKcVNXRE5pWGNrb3N1QkF3RUthZ1psVWVKUm1uQXFFcGZ2ejZCU2FsTEMzNm92TlkyZW00Wk9LUGNMM1lhVEgwX3ltNmduWUp5OWFaSTFxN19QX3M1THpUVXVCZnl2cmx1UnRoUE94LU5ZMFpiSlh6Zy0wYzkwT3E0OFdURG83eVJXT3p2OVl6U1FnQXVqUTAzZWpMV3haeGlCdG9IR3FIcWNmVG9LX05BaHNXcFZiQ01GS3gyV0hZR2tZd0pUUzJVRlhQcm0tQQ?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "ETFs Investing in Hero Motocorp Limited Stocks - TradingView",
-        "source": "TradingView",
-        "published": "Mon, 17 Nov 2025 07:54:28 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOamJHcWhmWkZpMW1rLTQyYlpKZkpHR3ZuM2FpYnM0QzlMaXV3NkotWXFxQWE1VF9IcVVKTFlIVkdjUTVBUXM2WnVOM0VMcUVDdzdHMzFSdEp6TjYtdjBRUllNcEJ3UE0?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Hero MotoCorp Share Price - Live NSE: HEROMOTOCO Stock Price & Chart - Upstox",
         "source": "Upstox",
         "published": "Thu, 20 Jan 2022 17:26:19 GMT",
@@ -451,6 +433,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Hero MotoCorp Limited (HEROMOTOCO.NS) stock price, news, quote and history - Yahoo Finance UK",
+        "source": "Yahoo Finance UK",
+        "published": "Sun, 02 Jul 2017 10:42:52 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zTnNQNXNJaU91eko5cHRaOG5lc1k4Q2pKTlJoemxEeHpQN3BabWwwQklTUUo3cGVXZGV5Z0pXZ05MdkQ3QWVjSERlcUNrTnBhbk9nd1c2bjNkZ05NNkE?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Hero MotoCorp Limited (HEROMOTOCO.NS) stock price, news, quote and history - Yahoo Finance Singapore",
         "source": "Yahoo Finance Singapore",
         "published": "Sun, 21 May 2017 01:39:01 GMT",
@@ -460,10 +451,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero MotoCorp Limited (HEROMOTOCO.NS) stock price, news, quote and history - Yahoo Finance UK",
-        "source": "Yahoo Finance UK",
-        "published": "Sun, 02 Jul 2017 10:42:52 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zTnNQNXNJaU91eko5cHRaOG5lc1k4Q2pKTlJoemxEeHpQN3BabWwwQklTUUo3cGVXZGV5Z0pXZ05MdkQ3QWVjSERlcUNrTnBhbk9nd1c2bjNkZ05NNkE?oc=5",
+        "headline": "Hero MotoCorp Limited (HEROMOTOCO.NS) stock price, news, quote and history - Yahoo Finance Australia",
+        "source": "Yahoo Finance Australia",
+        "published": "Thu, 15 Jun 2017 02:54:42 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNTGRDQm9adlFtUVR0SDJLamNmUExEQVhoX1prMXIxbm9iS05TY1BMYVBpcGhxNWN0NUFsQ3ZOU1lpNkdJaGtjOEwyVVdaQUlJM1ZVRXNQNjQzanlNVVE?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -532,6 +523,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Hero MotoCorp Ltd Fundamental Analysis - Overview, Metrics - Alice Blue",
+        "source": "Alice Blue",
+        "published": "Wed, 28 Aug 2024 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LX3lyclBGOUFDSE1wejRWc0E5Vm5xVk1GdmIzWjVpdnVwZDZRN2RvdThUdGt2b0IwOGJiVlIwQ2s4NVlLQU9Id09ZVFc3RnF5eVhBR0VVSEVPZnJaN3ZFeVJuT0VUaVdzZUpRT191LW1lQmMxXzF6YjlTOE45Zw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Hero Motocorp vs Bajaj Auto: Which is a better stock to buy after Q4 results 2026? - Livemint",
         "source": "Livemint",
         "published": "Fri, 08 May 2026 07:00:00 GMT",
@@ -550,19 +550,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero MotoCorp Approves Additional \u20b91,000 Cr Investment in Ather Energy - Trade Brains",
+        "headline": "Why Did Hero MotoCorp Stock Crash 7% in Intraday Trade? - Trade Brains",
         "source": "Trade Brains",
-        "published": "Wed, 15 Jul 2026 05:00:39 GMT",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWThKa2ZlNEd0OGRaaEZQbUUtT3BRcEEwLW93MkNBUzBSWllST29sTHNLQ2lZci1aRktlOFpleks2UnVKd1ppekZfZnNkR2dOcndxenNTQ3FVbFo1Tk5aYjNSbWtVMlJlQUVaYzVXcUtFNkh2M0xLd0RMRjMxZjNGNVMyQm5RVVdzX2JtZFlqUVFiZmlOWmE4?oc=5",
+        "published": "Wed, 02 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTlRem9zaUpVb3U1a1dmbDZpYTFCM1A0R1p4ZlltWWtHUEM1NHVhck9vVDlzOFBtdXNsWVc5QVdsTjhHV2lMMmdnb2tfb3pmaWMzUzY2dzhRS3F0c19jR2ZWV21VT0UyV0lFWHRzdVJ5a1ZrMExwaFZSRFVrUGN3S1pLYTFqZHluQUNfaUlHYmxrblh5ZmVNcDU0TXNEMU1rU2c?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Hero MotoCorp Reports Strong July 2026 Dispatches Driven by Domestic Demand and Scooter Growth - EquityBulls",
+        "headline": "Hero MotoCorp Doubles Down on EV Bet with \u20b91,000 Crore Additional Investment in Ather Energy - EquityBulls",
         "source": "EquityBulls",
-        "published": "Sun, 02 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRzRWUXR4cjRNYlBVa2ZNdWR5SVRqNVktYnNyWGlRTzlhUmpkYUNWS1dHSC1qWFZRMFJDLU54TkFJU1VPT1BhdVhVc1hVblRtY2oycnBpcHJpQ3Jicm5iX0pXOEt6VEl3d2stU2o4ZnJLNTJyTXR1ci1DNlVhUG9ZcHBRVUVvdkRPUU91b2dFYmZvYU96aG1uOHNrRHBITHhMbGlfR1RCdk1yNFREeVNkNUswaVhqWVYtMWo4?oc=5",
+        "published": "Tue, 14 Jul 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRzFPall3aTdRY1BEU0xUcmU5M1gtMjBzMklRRklmcXJURWxENS16Mlp4TEF5Q0hvV1FHdHJaemJUdjJ1cldNX0hCT21rODNwbGxjUkxoZ1h2MHpwa3QtWGU4MEh2YzRoeFUxbk5nSnFWbVhFenBfeGt4VEhXOWZSdFdCNHphcjNSRC1UUFdIOG4wRHQ1Qm1nbFVObjIzMzhJVUhreG9BSS0tV1dFb2IyOW0wbDVBUW0xQXZ1ZQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -585,47 +585,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.00039468361604168284,
-    "atr_pct_of_price": 0.028729007120390407,
+    "atr_pct_of_price": 0.02810479026878155,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1055
   },
-  "9_fundamental_score": 66.0,
-  "10_technical_score": 44.0,
+  "9_fundamental_score": 63.0,
+  "10_technical_score": 52.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 50.6,
+    "score": 55.3,
     "technical_view": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 46.872412364236546,
-      "macd_histogram": -21.665605302980623,
+      "rsi_14": 49.293101764232475,
+      "macd_histogram": -26.420435982762555,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 4976.5,
-      "high": 5053.49,
+      "high": 5052.57,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 4668.53
+    "invalidation_level": 4672.24
   },
   "13_long_term_assessment": {
-    "score": 59.4,
+    "score": 59.7,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 5278.583749192963,
+      "ema_200_daily": 5279.9214052906445,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "Hero MotoCorp Limited (HEROMOTOCO) is classified as a 'average' business with a sideways technical trend. Balanced research score 55.0/100 (fundamental 66.0, technical 44.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 26.6% (>15%): capital allocated effectively.",
+  "14_investment_thesis": "Hero MotoCorp Limited (HEROMOTOCO) is classified as a 'average' business with a sideways technical trend. Balanced research score 57.5/100 (fundamental 63.0, technical 52.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 26.6% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 4668.53 (2x ATR under support)",
+    "Daily close below invalidation level 4672.24 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -658,14 +658,14 @@
     "neutral"
   ],
   "combined_scores": {
-    "long_term": 59.4,
-    "short_term": 50.6,
-    "balanced": 55.0,
+    "long_term": 59.7,
+    "short_term": 55.3,
+    "balanced": 57.5,
     "risk_score_higher_is_worse": 0
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-05 02:54 IST",
+    "generated_at": "2026-12-08 08:20 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-27 03:32 IST"
   }
