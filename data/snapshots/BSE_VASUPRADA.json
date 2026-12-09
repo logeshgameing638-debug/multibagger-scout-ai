@@ -1,7 +1,7 @@
 {
   "symbol": "VASUPRADA",
   "exchange": "BSE",
-  "updated_at": "2026-12-08 08:20 IST",
+  "updated_at": "2026-12-09 05:21 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Shri Vasuprada Plantations Limited",
   "scores": {
     "fundamental": 23.0,
-    "technical": 45.0,
+    "technical": 34.0,
     "data_confidence": 72.0,
     "risk": 20.0,
-    "long_term": 29.6,
-    "short_term": 38.4,
-    "balanced": 34.0
+    "long_term": 26.3,
+    "short_term": 30.7,
+    "balanced": 28.5
   },
   "classification": "neutral",
   "explanation": {
@@ -93,17 +93,17 @@
         ]
       },
       "ema_alignment": {
-        "points": 8,
+        "points": 0,
         "max": 15,
         "detail": [
-          "price above EMA50, partial alignment"
+          "below key EMAs"
         ]
       },
       "momentum": {
-        "points": 15.0,
+        "points": 12.0,
         "max": 15,
         "detail": [
-          "RSI 56: 7/7 (value 55.7 vs threshold 55)",
+          "RSI 47: 4/7 (value 47.1 vs threshold 45)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0 below all bands"
+          "relative volume: value 0.684 below all bands"
         ]
       },
       "price_structure": {
@@ -125,7 +125,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (51% of range)"
+          "price mid-range between S/R (40% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -205,11 +205,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 55.69328255214262,
+    "rsi_14": 47.06886578438885,
     "breakout": false,
     "breakdown": false,
     "support": 90.27999877929688,
-    "resistance": 111.0,
-    "trend": "sideways"
+    "resistance": 104.75,
+    "trend": "bearish"
   }
 }

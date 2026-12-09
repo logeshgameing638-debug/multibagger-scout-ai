@@ -1,7 +1,7 @@
 {
   "symbol": "WONDERLA",
   "exchange": "BSE",
-  "updated_at": "2026-12-08 08:20 IST",
+  "updated_at": "2026-12-09 05:21 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Wonderla Holidays Limited",
   "scores": {
     "fundamental": 38.0,
-    "technical": 52.0,
+    "technical": 34.0,
     "data_confidence": 72.0,
     "risk": 0.0,
-    "long_term": 42.2,
-    "short_term": 47.8,
-    "balanced": 45.0
+    "long_term": 36.8,
+    "short_term": 35.2,
+    "balanced": 36.0
   },
   "classification": "neutral",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 3,
         "max": 10,
         "detail": [
-          "P/E 30.3 (no industry benchmark): value 30.3 vs threshold 40"
+          "P/E 30.0 (no industry benchmark): value 30 vs threshold 40"
         ]
       },
       "industry_growth": {
@@ -93,25 +93,25 @@
         ]
       },
       "ema_alignment": {
-        "points": 8,
+        "points": 0,
         "max": 15,
         "detail": [
-          "price above EMA50, partial alignment"
+          "below key EMAs"
         ]
       },
       "momentum": {
         "points": 12.0,
         "max": 15,
         "detail": [
-          "RSI 53: 4/7 (value 53 vs threshold 45)",
+          "RSI 50: 4/7 (value 49.9 vs threshold 45)",
           "MACD histogram positive: 8.0/8"
         ]
       },
       "volume": {
-        "points": 10,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 1.08 vs threshold 1"
+          "relative volume: value 0.68 below all bands"
         ]
       },
       "price_structure": {
@@ -125,7 +125,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (66% of range)"
+          "price mid-range between S/R (59% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -204,11 +204,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 52.9517129985091,
+    "rsi_14": 49.93301233388744,
     "breakout": false,
     "breakdown": false,
     "support": 448.0,
     "resistance": 523.8499755859375,
-    "trend": "sideways"
+    "trend": "bearish"
   }
 }

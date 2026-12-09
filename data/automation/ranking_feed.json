@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08 08:20 IST",
-  "rotation_last_run_at": "2026-12-08 08:20 IST",
+  "generated_at": "2026-12-09 05:30 IST",
+  "rotation_last_run_at": "2026-12-09 05:30 IST",
   "cycle_started_at": "2026-11-19 09:36 IST",
-  "universe_size": 4993,
-  "ranked_count": 1840,
+  "universe_size": 4983,
+  "ranked_count": 1927,
   "excluded_count": 0,
   "top": [
     {
@@ -391,19 +391,21 @@
       "rank": 24
     },
     {
-      "symbol": "ZENTEC",
+      "symbol": "POWERMECH",
       "exchange": "BSE",
-      "verdict": "strong_technical_trend - balanced 60.5, stored risk 10.0",
-      "name": "Zen Technologies Limited",
+      "verdict": "neutral - balanced 60.5, stored risk 0.0, partial data",
+      "name": "Power Mech Projects Limited",
       "balanced": 60.5,
-      "long_term": 58.3,
-      "short_term": 62.7,
-      "risk": 10.0,
+      "long_term": 59.5,
+      "short_term": 61.5,
+      "risk": 0.0,
       "data_confidence": 72.0,
-      "classification": "strong_technical_trend",
-      "status": "complete",
-      "data_date": "2026-12-05 02:53 IST",
-      "missing_agents": [],
+      "classification": "neutral",
+      "status": "partial",
+      "data_date": "2026-12-09 05:29 IST",
+      "missing_agents": [
+        "fundamental"
+      ],
       "rank": 25
     }
   ]

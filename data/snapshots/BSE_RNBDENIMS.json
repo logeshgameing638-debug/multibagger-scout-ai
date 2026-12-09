@@ -1,7 +1,7 @@
 {
   "symbol": "RNBDENIMS",
   "exchange": "BSE",
-  "updated_at": "2026-12-08 08:20 IST",
+  "updated_at": "2026-12-09 05:21 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "R & B Denims Limited",
   "scores": {
     "fundamental": 40.5,
-    "technical": 31.0,
+    "technical": 32.0,
     "data_confidence": 72.0,
     "risk": 10.0,
-    "long_term": 37.6,
-    "short_term": 33.9,
-    "balanced": 35.8
+    "long_term": 37.9,
+    "short_term": 34.5,
+    "balanced": 36.2
   },
   "classification": "neutral",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 10.7 (no industry benchmark): value 10.7 vs threshold 15"
+          "P/E 10.6 (no industry benchmark): value 10.6 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -100,18 +100,18 @@
         ]
       },
       "momentum": {
-        "points": 4.0,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 46: 4/7 (value 46 vs threshold 45)",
+          "RSI 43: 0.0/7 (value 42.6 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 5,
+        "points": 10,
         "max": 15,
         "detail": [
-          "relative volume: value 0.989 vs threshold 0.7"
+          "relative volume: value 1.32 vs threshold 1"
         ]
       },
       "price_structure": {
@@ -125,7 +125,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (51% of range)"
+          "price mid-range between S/R (46% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -204,7 +204,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 45.974897429561764,
+    "rsi_14": 42.6219271792513,
     "breakout": false,
     "breakdown": false,
     "support": 6.630000114440918,
