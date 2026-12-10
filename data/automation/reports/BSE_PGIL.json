@@ -5,11 +5,11 @@
     "name": "Pearl Global Industries Limited",
     "sector": "Consumer Cyclical",
     "industry": "Apparel Manufacturing",
-    "market_cap": 141918863360,
+    "market_cap": 142288912384,
     "website": "https://www.pearlglobal.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-09 00:00:57.423663+00:00",
+    "generated_at": "2026-12-10 03:56:47.760685+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -54,7 +54,7 @@
     },
     "ownership": {
       "promoter_or_insider_holding_pct": 0.61812997,
-      "institutional_holding_pct": 0.25458,
+      "institutional_holding_pct": 0.2546,
       "promoter_pledge_pct": null
     },
     "red_flags": [],
@@ -79,36 +79,36 @@
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 1545.5999755859375,
+      "last_close": 1534.050048828125,
       "emas": {
-        "ema_20": 1442.6414194863999,
-        "ema_50": 1345.3810381045027,
-        "ema_100": 1236.6969521524331,
-        "ema_200": 1091.095925012957
+        "ema_20": 1451.347003233231,
+        "ema_50": 1352.7798228387624,
+        "ema_100": 1242.5851322845763,
+        "ema_200": 1095.5034175902545
       },
       "smas": {
-        "sma_20": 1434.0800048828125,
-        "sma_50": 1333.1280004882813,
-        "sma_100": 1228.898748779297,
-        "sma_200": 1022.243498840332
+        "sma_20": 1443.9325073242187,
+        "sma_50": 1337.8090014648437,
+        "sma_100": 1234.2477490234376,
+        "sma_200": 1025.9359991455078
       },
-      "rsi_14": 68.27415940040045,
+      "rsi_14": 66.15177003373186,
       "macd": {
-        "macd_line": 66.1162487034137,
-        "signal_line": 58.491798919135896,
-        "histogram": 7.624449784277807
+        "macd_line": 65.22044994980706,
+        "signal_line": 59.83752912527013,
+        "histogram": 5.3829208245369315
       },
-      "adx_14": 25.282492329947235,
-      "atr_14": 62.75654622194044,
+      "adx_14": 25.782029556895324,
+      "atr_14": 61.37392880206969,
       "bollinger": {
-        "middle": 1434.0800048828125,
-        "upper": 1588.551625906522,
-        "lower": 1279.608383859103
+        "middle": 1443.9325073242187,
+        "upper": 1597.4663776379996,
+        "lower": 1290.3986370104378
       },
-      "volume_sma_20": 18928.95,
-      "relative_volume": 1.297113680367902,
-      "support": 1236.0999755859375,
-      "resistance": 1553.699951171875,
+      "volume_sma_20": 18332.95,
+      "relative_volume": 0.4965922014733035,
+      "support": 1292.050048828125,
+      "resistance": 1566.199951171875,
       "price_structure": {
         "structure": "uptrend (higher highs, higher lows)",
         "higher_highs": true,
@@ -120,21 +120,21 @@
       "trend_strength": "strong",
       "breakout": false,
       "breakdown": false,
-      "momentum_divergence": "possible bearish divergence (price new high, RSI lower high)",
+      "momentum_divergence": null,
       "entry_zone": {
-        "low": 1236.1,
-        "high": 1267.48,
+        "low": 1292.05,
+        "high": 1322.74,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 1110.59,
-      "atr_risk_distance": 62.75654622194044,
+      "invalidation_level": 1169.3,
+      "atr_risk_distance": 61.37392880206969,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 68.27415940040045,
-      "macd_histogram": 7.624449784277807,
+      "rsi_14": 66.15177003373186,
+      "macd_histogram": 5.3829208245369315,
       "breakout": false,
       "breakdown": false
     },
@@ -144,7 +144,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 1091.095925012957,
+      "ema_200_daily": 1095.5034175902545,
       "price_vs_ema_200": "above"
     }
   },
@@ -157,7 +157,7 @@
     ],
     "sector": "Consumer Cyclical",
     "industry": "Apparel Manufacturing",
-    "market_cap": 141918863360,
+    "market_cap": 142288912384,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -172,11 +172,11 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 39.26414,
-      "pe_forward": 28.414911,
-      "pb": 8.506668,
-      "ev_ebitda": 27.027,
-      "ev_sales": 2.52,
+      "pe_trailing": 39.66091,
+      "pe_forward": 28.489004,
+      "pb": 8.528849,
+      "ev_ebitda": 27.134,
+      "ev_sales": 2.53,
       "peg": 0.85,
       "dividend_yield": 0.65,
       "industry_pe": null
@@ -202,8 +202,8 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -3.260941764113924,
-    "current_price": 1545.5999755859375,
+    "margin_of_safety_vs_base_case": -3.229100688756658,
+    "current_price": 1534.050048828125,
     "_run_id": 1082
   },
   "7_news_intelligence": {
@@ -227,12 +227,21 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Pearl Global shares hit 52-week high ahead of dividend record date; will the rally continue? Experts' views, target - TradingView",
-        "source": "TradingView",
-        "published": "Sun, 08 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNT2g2bE5tY0x1RDlOT09mYm1lOG85VnFYU0QwRnRGUHlOOERiZi1FN3FTbFg0aDd3Y0xpVy0xdFVwUGxWUTNKV0tPbThUdFdlcGR2QkdNMVN6M24yNmNkZjlPNHRETHRiaXhJVW41SVJfaXh5UHBWY2VrTERCX2pCa1NPcHl1amNHRE5HeVBHX0t6Q2FFa2p5NUFlWWsxSnl1MHNpY084NXd3ZEYzdGlHNXZ6WnBOVlhsR2NDMzJPYXZDY3djOTBaaWlBZWlRd0hyTGlyamJsRld1b0NOajAzOEQ5R2ZlVUFXcEw1b2tjMG5yLWp0b1lBZXdna2M?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
+        "headline": "Pearl Global Industries Allots Over 4.61 Crore Bonus Shares in 1:1 Ratio - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Tue, 15 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnd2dUZDNEtaYy1iN2JySjZIM2dLbVZnOVZ2OGxsLVNCbFVUcnNmSGctREhHQ3AxR25WdFVFR2VaSUduSXZIOVhLOU05Y05yME5UOWdBdFVSVXkzdjlPelZBZmxGRXI3V2V2Tk9RYXpSNTdYaEpBd3VhanRXazZmeDhhbnJ6ZWJqRjFUZHpLRmlTN1VLSVhHRWtIZzFUaXFFSzU1SWJuZlZnTHFGOHFRZXJR?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "1689% return in 5 years! Multibagger stock gets 'buy' tag from PL Capital | Target price, rationale - Livemint",
+        "source": "Livemint",
+        "published": "Fri, 25 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORGFwaGRoVkpsUWMyNWFRTW1EdDVLbEMwX1hzS0VxQmxyRlZrR0xyYlZ0eEV0V0RuQXkyaC01WnJZdE4yOTFUd2pmcWw4SFJmSU5RZ3YtOFJwZ1JtdTM2NE4tem5UeG50UlB6UlhVTTVnQ3ZLQUtkTGpZMGc1NW9HRFBJOWNoNFlSdm5mNGxBM0lEVDNpOEZBWVRONG1odDRQWERPN1lXZjZoT2hqbE0xcTVNNTZiNGNRc0lYSUp3cUZrZHFWRFFraEU3UHRsa25KSE11TFdiZWtyZUNyRDIzbUVheDY2eHdhNmk3T1VSeWVKQjRY0gH6AUFVX3lxTE9tOEMzMmQxSmY2b0NjTHhtMnFNWVNnZmRDZUVTMHROanVfMXJfbk1PMDlSX2phSlVRUFNRZVl3dWVEQV9nUy1KT083Ujc2Y01HSlp3cTlDVEQ0VGNDal9SX1RXdWpSc2pjZUJDZUNrLVkzQkZ6OXdhZjBhTXM5T1FZdlJ4VEQ2MWpkbENlOGVUZUE3Rl9DaHlQeWZtbXdyYTdFYkYtUHFQcW5CblVxLTZqWW1wcEVfTWticDhRNnBXSHBlVU5xZ0tWZXZLWm9IVmRkZUY4N295WlZNVFhnR2VJVkdNbkNFcVJjcmRrdVBFN2gzbFcxR1NkQWc?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
         "verification_status": "unverified"
       },
       {
@@ -245,21 +254,21 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Pearl Global shares hit 52-week high ahead of dividend record date; will the rally continue? Experts' views, target - TradingView",
+        "source": "TradingView",
+        "published": "Sun, 08 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNT2g2bE5tY0x1RDlOT09mYm1lOG85VnFYU0QwRnRGUHlOOERiZi1FN3FTbFg0aDd3Y0xpVy0xdFVwUGxWUTNKV0tPbThUdFdlcGR2QkdNMVN6M24yNmNkZjlPNHRETHRiaXhJVW41SVJfaXh5UHBWY2VrTERCX2pCa1NPcHl1amNHRE5HeVBHX0t6Q2FFa2p5NUFlWWsxSnl1MHNpY084NXd3ZEYzdGlHNXZ6WnBOVlhsR2NDMzJPYXZDY3djOTBaaWlBZWlRd0hyTGlyamJsRld1b0NOajAzOEQ5R2ZlVUFXcEw1b2tjMG5yLWp0b1lBZXdna2M?oc=5",
+        "sentiment": "positive",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Pearl Global Industries Declares \u20b95 Interim Dividend for FY27 - Multibagg AI",
         "source": "Multibagg AI",
         "published": "Thu, 05 Nov 2026 15:01:29 GMT",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmJid3JTb3lfelhOdmxlMHhieDd6dUhRbHNEU1JtQUNVdUx4dEdObXdyQjAzeHdEUjlHRXlpcWtGTXJlYTJ2d1dCakpZSTcwWHM1dmg5RFZ2SUxORThqS2hURDkzWkNzS3VtNXZKaHN4RDFRcmh1MFNYdU0zZzRKOHA2Y2hFaDFFbmhyXzRpTUplQ0VxN0U3NXdma2VTcFF0RkhWQ2FVSVdJTzQ?oc=5",
         "sentiment": "positive",
         "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "India's Pearl Global reports highest-ever quarterly revenue in Q1 FY27 - Fibre2Fashion",
-        "source": "Fibre2Fashion",
-        "published": "Thu, 06 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNWZjLW95RU5kVVJ1SU81UUF4R2M3bFlRRXBZQUhRVC1iMEZERURVdzFtN0hjRDlvbGxvUVZaWkpFSF9SYVVMVktQS2VMOFBBMi1HX0VHUjZsckw0VXJQYVhYUUVXajVMaFJ3OUJxQm14em11eHJUM044VGU0U2VOcmNpcUNNakhpU0Jwckk2VnQwd01ROUoydVVPZy1UcEhTUDg3My05MVZ6dmdxekFEN2RCbk42V3E4Rzk3MDRzdTZYX3RsZTRtQm1NUDB6N1VCdzFZM0t0OTY1aG1OZ1c0VThGSQ?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -290,10 +299,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Pearl Global Industries Limited posts record Rs 3,330 crore H1 revenue - Multibagg AI",
-        "source": "Multibagg AI",
-        "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQm53SXBsNVAzZEVSZ2pILVpJMzBwZnNLMXJYcEs4bnZVclhOSEVOWHl2bFdxTW5icGlIUHFtTzNEMjRVRkF0ZHJNS3pLVFRSMk5Qc3pYbkZJcUNlbFJKSDMwVC12Y3RkVHJfMFcwbzFZbWdvbGxEdEwxTnRlVjJMaGhFc1pMT19TREpUa29tWWJSRWFTUllMdnlQdmJpQjNnRGY0UGxtZC1wcFE3dnlhX19PVVlRODRRQWlyRg?oc=5",
+        "headline": "Pearl Global Industries Strengthens Bangladesh Manufacturing Footprint with New Manufacturing and Laundry Facility - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Wed, 23 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTmpwajJZYlAzM1N6eTE1UVEwb1JFZjI5aDNoSWY4M0g2X0hYTTRUb0NJbjB4WDFTTU5CbWRmbHV5THl2djN2cmZsdXlnRlVtR2gwbGtZcmZ0QTQ1QmlTZXpXWVpGQk9SWDR2QVZ1dWZ0Q2xCVlpOaFh1VE4tMW55M2VJQ3NPSTRsaElaRGM5ZVlWaEJub2ZETExwV05mZXEzeUxBWkhSdVhNeHI2bG5WdEtMOEpnaDJua3M4?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -308,30 +317,21 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Pearl Global Industries Limited posts record Rs 3,330 crore H1 revenue - Multibagg AI",
+        "source": "Multibagg AI",
+        "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQm53SXBsNVAzZEVSZ2pILVpJMzBwZnNLMXJYcEs4bnZVclhOSEVOWHl2bFdxTW5icGlIUHFtTzNEMjRVRkF0ZHJNS3pLVFRSMk5Qc3pYbkZJcUNlbFJKSDMwVC12Y3RkVHJfMFcwbzFZbWdvbGxEdEwxTnRlVjJMaGhFc1pMT19TREpUa29tWWJSRWFTUllMdnlQdmJpQjNnRGY0UGxtZC1wcFE3dnlhX19PVVlRODRRQWlyRg?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Pearl Global Industries seeks approval for 1:1 bonus shares and director appointment - scanx.trade",
         "source": "scanx.trade",
         "published": "Thu, 06 Aug 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWGFYVndqdllHMFl6VHB4akRsU2t5QkxzVEpZdGhNUF82VUJFZTZ3cVl2REVOeElsSGhZaWYteVJXOHIyclQyczFlMnBJTU41R0ZoRjlnSE9ET3RWRzVLRm1ndlBjYUxxZnozcGJZWjlJRk8zVEFTcGs3UDdFLU5uZFFFSEdZNGh3NTZINkFtbkYzR0JzcXo0T0U0VVFBMi1lVmZ1cmFqeDNvS1NESkE0YUw4MEk2eFE4MzZ0aXRwbmJEUENh?oc=5",
         "sentiment": "positive",
         "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Pearl Global Industries (NSE:PGIL) Q2 FY27: Revenue Up 37%, PAT Up 75%, Interim Dividend - Kalkine India",
-        "source": "Kalkine India",
-        "published": "Fri, 06 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPckJDU2Qyal80X1U1aFRKbHFxTkN4Y0FwX2RqM01sVEJySDhfTjlQSFVzUlYydkpMaHFfdkhGeEtSN0hTdnZvNFViNElRYi1INUc4VFphYXp0dmo0VVBqOXppQkZGSjhaZVBHZDRyNjlLdm5ydk9DRmJsbUphNTFqTllIMWhsazBfN2lkSnlUN05ZZU9pbTM5Tnhib3Z3X0JvTmR5LTAyZFN4R2xBdGZKTjJweEpvdUdPNWNLdVRQQUNUSkp6YjNXaHdaQ2w1c1RZUlZDaGhja0NfbkJSS1NkVS1Ldi0?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "1670% return in 5 years! Multibagger stock gets 'buy' tag from PL Capital | Target price, rationale - TradingView",
-        "source": "TradingView",
-        "published": "Fri, 25 Sep 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdkRWamR2ZW1zRGxjVVExWmN1SjA4dWxYTDd4aHJBejQtZTd6cjdia1lWSFpURTFJMVBxNXhOckk2U3VPcld1a25xdzVSaHhNM0FYV3EyY3JVYWR3dGFiUmtVcFhweFR3eEJTT1Jwc29kS3dRSl9ucHJ6RTF3Sk9YQm9qS05RZlBXSTkzcGV3NWgzbXBacTRlN3pQMEZfdXRxa0ZUb3NROU42N3QyWUlETndnVWVWMkdQa1lMNHNNQkZGemFrVWlpMWdfQm9qMzB5dE51bGZCWGtoNU95cnNEY1Bjdw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "low",
         "verification_status": "unverified"
       },
       {
@@ -344,12 +344,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Pearl Global Q2FY27 Results: Net profit up 72% YoY to \u20b91,260 crore - scanx.trade",
+        "headline": "Pearl Global Industries promoter Dr. Seth sells 1.19% stake - scanx.trade",
         "source": "scanx.trade",
-        "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTl0emJ3VWpBVWVkUlZRb1Z3d1pMbFJtdV80YVA1US0xbVJnSU10Rl9VSU1CQy1hM1haRHdhOEpBYlo3cEtHc2dXX0R2eC15X1l1VlJfcGlDekpQVzB1QmtqNzBvWTZFZ19vcFBVaEtEVG02YlZMd0IwZC0yYTdnVExuNHV6YWlWSklLODNTVzNCdzBQbU4wSVA2VEwxSDBvd3RfQVlxQkItbXR0VXc?oc=5",
+        "published": "Mon, 31 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFZFRnFyZkU4aTJ6TVA2OHhpdUZZUWtiV0V4eWE4MmVxdHRLV1ZHNGdQNlNSbzgtTXRKblZrSkplU0h4Zk00bUN0LVdUUFZ0TzBJOGNuY3NTbWpBS2cyUHBNSDN6ZzZGUXJCLU42el96UTVEZWRRYV9yRUlGSGZkRy1ZNnJSVVJZRlBXY0FLMHNYWXJxRDVKRmw3aVo5cm1fb2YtdGJEWmxqRk1FVl90Rl9oT08?oc=5",
         "sentiment": "neutral",
-        "relevance": "high",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -362,12 +362,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Pearl Global Industries promoter Dr. Seth sells 1.19% stake - scanx.trade",
+        "headline": "Pearl Global Q2FY27 Results: Net profit up 72% YoY to \u20b91,260 crore - scanx.trade",
         "source": "scanx.trade",
-        "published": "Mon, 31 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFZFRnFyZkU4aTJ6TVA2OHhpdUZZUWtiV0V4eWE4MmVxdHRLV1ZHNGdQNlNSbzgtTXRKblZrSkplU0h4Zk00bUN0LVdUUFZ0TzBJOGNuY3NTbWpBS2cyUHBNSDN6ZzZGUXJCLU42el96UTVEZWRRYV9yRUlGSGZkRy1ZNnJSVVJZRlBXY0FLMHNYWXJxRDVKRmw3aVo5cm1fb2YtdGJEWmxqRk1FVl90Rl9oT08?oc=5",
+        "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTl0emJ3VWpBVWVkUlZRb1Z3d1pMbFJtdV80YVA1US0xbVJnSU10Rl9VSU1CQy1hM1haRHdhOEpBYlo3cEtHc2dXX0R2eC15X1l1VlJfcGlDekpQVzB1QmtqNzBvWTZFZ19vcFBVaEtEVG02YlZMd0IwZC0yYTdnVExuNHV6YWlWSklLODNTVzNCdzBQbU4wSVA2VEwxSDBvd3RfQVlxQkItbXR0VXc?oc=5",
         "sentiment": "neutral",
-        "relevance": "medium",
+        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -389,10 +389,28 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Pearl Global Industries Limited (PGIL.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-        "source": "Yahoo Finance Singapore",
-        "published": "Thu, 24 Aug 2017 05:37:04 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95SFUzeDdOMnVQUEg5cEgxd2VSOVRQazY4bWlRYXpZSWxuZERMMjJfSmhQWTdRQ2NNWWxoelFLTFRHdFVHeXE5SkVYakZMamRoVXVPZ0JR?oc=5",
+        "headline": "1670% return in 5 years! Multibagger stock gets 'buy' tag from PL Capital | Target price, rationale - TradingView",
+        "source": "TradingView",
+        "published": "Fri, 25 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdkRWamR2ZW1zRGxjVVExWmN1SjA4dWxYTDd4aHJBejQtZTd6cjdia1lWSFpURTFJMVBxNXhOckk2U3VPcld1a25xdzVSaHhNM0FYV3EyY3JVYWR3dGFiUmtVcFhweFR3eEJTT1Jwc29kS3dRSl9ucHJ6RTF3Sk9YQm9qS05RZlBXSTkzcGV3NWgzbXBacTRlN3pQMEZfdXRxa0ZUb3NROU42N3QyWUlETndnVWVWMkdQa1lMNHNNQkZGemFrVWlpMWdfQm9qMzB5dE51bGZCWGtoNU95cnNEY1Bjdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Pearl Global Industries (NSE:PGIL) Q2 FY27: Revenue Up 37%, PAT Up 75%, Interim Dividend - Kalkine India",
+        "source": "Kalkine India",
+        "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPckJDU2Qyal80X1U1aFRKbHFxTkN4Y0FwX2RqM01sVEJySDhfTjlQSFVzUlYydkpMaHFfdkhGeEtSN0hTdnZvNFViNElRYi1INUc4VFphYXp0dmo0VVBqOXppQkZGSjhaZVBHZDRyNjlLdm5ydk9DRmJsbUphNTFqTllIMWhsazBfN2lkSnlUN05ZZU9pbTM5Tnhib3Z3X0JvTmR5LTAyZFN4R2xBdGZKTjJweEpvdUdPNWNLdVRQQUNUSkp6YjNXaHdaQ2w1c1RZUlZDaGhja0NfbkJSS1NkVS1Ldi0?oc=5",
+        "sentiment": "positive",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Pearl Global Reports Record Quarterly Revenue and EBITDA - Passionate In Marketing",
+        "source": "Passionate In Marketing",
+        "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPak1iakNBamlySUFZM1VfcGdrWl80YXJpa1ZtSkIwYjRRZUFUZTZKcHhuNU9RamNfWXZnaFY5Z0UtVEIwNXFEbkVCZkRkTE9GUzRSZ2VTdHJZVUNVbHJjczNhcHV6WC01RFE0akRhV3ItWWhnZXJMeU03VVh5ZWl4MmlDTzM1bnBIcUZfSHZvMGFvYTVOcG5RMG9fRXFaZGQ3ajQ5S2dqeGV1ZkdpU3JiOTBjQkI1SGlTRkZUVnpXUUdTLVZHaTdXNUk2bjhQUUZ2dDkxS0l6X1R5S2ZiMklvVF9wUDN6LUF1cjZsb1hoT3pza0hs?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -403,6 +421,24 @@
         "published": "Sun, 06 Aug 2017 10:49:34 GMT",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84cy1FOWRLY2d1UEJ1am81b3RpVWkyUFZycjJ5U2Y0ZU8wUHBXVHNJMHExY2w3SlNHQ2lxNlVpbTE3MGx4RUdkUGVSb2ZGMkN5Tk0wcTlR?oc=5",
         "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Pearl Global Industries Limited (PGIL.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+        "source": "Yahoo Finance Singapore",
+        "published": "Thu, 24 Aug 2017 05:37:04 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95SFUzeDdOMnVQUEg5cEgxd2VSOVRQazY4bWlRYXpZSWxuZERMMjJfSmhQWTdRQ2NNWWxoelFLTFRHdFVHeXE5SkVYakZMamRoVXVPZ0JR?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Pearl Global Industries reports 12.7% revenue growth in H1FY26 - BusinessLine",
+        "source": "BusinessLine",
+        "published": "Tue, 11 Nov 2025 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVUQ3OFNfcU1GaEZjX0w2aTRRazlCVFBWYWlaTVBnZU1GLW9Hcm9MbHVJS1o0b2hEODBhT2M5QU1jTlVYdTAtUkJ6M2hsVHdTV0RULTlFQUltMWN5VjgyVnd6bUtYSUd3SkJVS3c5dUxQQ0dEa19wZ1liLURvTlJqTXY1UlpZVk14TmRxcDhSR0t5WWx4cHVVS0lpSjZzeGJ0VG9vU2xsVlgxQVMxTlM0UGFIWnd0V1pDcFFIYU16aHZkYnfSAcoBQVVfeXFMTUI2bTFzel9rVkkwc0JyVFZiVzRha0p3dVIwN2hXVmZGei1IM3dsSEllbVl3Ny1rTDVqbmhrUzZyWFp6Wm90T1RXRnBaLW9iMXBRck1mMGtGRVhCRDk2MXJ6alZYQXYwRGxBcEg0TDFwTEtxYWRNWEhHY1gyaFlZY3pvYTVwRU5ubENld1QxUXBIbmhBRHZ0UDZvRU4ycVZIZjROVkJWVnNFYzZtRUZRbUlCZmgzakMzOUw3Ul9YcVlpQUxlWWcyQnRLUQ?oc=5",
+        "sentiment": "positive",
         "relevance": "medium",
         "verification_status": "unverified"
       },
@@ -434,11 +470,11 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Pearl Global Industries reports 12.7% revenue growth in H1FY26 - BusinessLine",
-        "source": "BusinessLine",
-        "published": "Tue, 11 Nov 2025 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVUQ3OFNfcU1GaEZjX0w2aTRRazlCVFBWYWlaTVBnZU1GLW9Hcm9MbHVJS1o0b2hEODBhT2M5QU1jTlVYdTAtUkJ6M2hsVHdTV0RULTlFQUltMWN5VjgyVnd6bUtYSUd3SkJVS3c5dUxQQ0dEa19wZ1liLURvTlJqTXY1UlpZVk14TmRxcDhSR0t5WWx4cHVVS0lpSjZzeGJ0VG9vU2xsVlgxQVMxTlM0UGFIWnd0V1pDcFFIYU16aHZkYnfSAcoBQVVfeXFMTUI2bTFzel9rVkkwc0JyVFZiVzRha0p3dVIwN2hXVmZGei1IM3dsSEllbVl3Ny1rTDVqbmhrUzZyWFp6Wm90T1RXRnBaLW9iMXBRck1mMGtGRVhCRDk2MXJ6alZYQXYwRGxBcEg0TDFwTEtxYWRNWEhHY1gyaFlZY3pvYTVwRU5ubENld1QxUXBIbmhBRHZ0UDZvRU4ycVZIZjROVkJWVnNFYzZtRUZRbUlCZmgzakMzOUw3Ul9YcVlpQUxlWWcyQnRLUQ?oc=5",
-        "sentiment": "positive",
+        "headline": "Pearl Global Industries Share Price - Upstox",
+        "source": "Upstox",
+        "published": "Wed, 27 Oct 2021 12:07:57 GMT",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZ0VfMXNNWmhwZGFoSy0tRFNzV2V1Q1lsdDVwY2dlQ1gxUzdKZUktdGV4QlRBUXVhaHFiejVwOEUwVzlLMFZwa2pEV3diekRzbXFWMGJUajM4ZEJ6Z2x5QUFsSGhoeHBBMk9ESlkyY2Q?oc=5",
+        "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
@@ -461,19 +497,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Pearl Global Industries Share Price - Upstox",
-        "source": "Upstox",
-        "published": "Wed, 27 Oct 2021 12:07:57 GMT",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZ0VfMXNNWmhwZGFoSy0tRFNzV2V1Q1lsdDVwY2dlQ1gxUzdKZUktdGV4QlRBUXVhaHFiejVwOEUwVzlLMFZwa2pEV3diekRzbXFWMGJUajM4ZEJ6Z2x5QUFsSGhoeHBBMk9ESlkyY2Q?oc=5",
+        "headline": "Pearl Global Industries Limited (PGIL.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "source": "Yahoo! Finance Canada",
+        "published": "Fri, 16 Jun 2017 13:08:29 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rNEEzUW9EODRodG9JazFBcHdmNU5kUmZkTFptSjFCWkxvUnktQlhEMFYza1NlaGZUdXh5YUN1QVBISEZmamdYQms1MXo2VDRfLXhHeWRR?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Pearl Global Industries Limited (PGIL.NS) stock historical prices and data - Yahoo Finance Australia",
-        "source": "Yahoo Finance Australia",
-        "published": "Thu, 06 Jul 2017 16:45:32 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sZjBsZFBrQ2kxcU1icVpuczNkc0xjaWo4aC1tMnVtdW14U1RDOHNicUVKM0l3MkpGclRGaU9tZWM3WEFaUVpDUjhPdUY5MmJKS3VmRC1oY0l1d3ZSYzZCWg?oc=5",
+        "headline": "Pearl Global Industries Limited expands its facility in Indonesia - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Wed, 19 Apr 2023 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQTkxM3FzX3NuVWc1THBOV2plSzdzNEtWY0JGSVktOFRtY0ExUzBKSXRRZ0NLcFVHYWIzOWpXbS03M0xoT3k2NmtMWlNXUE1RTzlETVRiQ1lIaGxNdGZaVUVSRWxRd3NLaHRvZG1wbllqVXpKZDdaY2E5eU5JSE56LTkxREJqUVRVbmkyQ0U2aHR5YkFQTHNmb2QyY1dUV1JSSHMwd1A1Z1g?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -488,48 +524,30 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Pearl Global Industries Limited (PGIL.NS) stock historical prices and data - Yahoo Finance Australia",
+        "source": "Yahoo Finance Australia",
+        "published": "Thu, 06 Jul 2017 16:45:32 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sZjBsZFBrQ2kxcU1icVpuczNkc0xjaWo4aC1tMnVtdW14U1RDOHNicUVKM0l3MkpGclRGaU9tZWM3WEFaUVpDUjhPdUY5MmJKS3VmRC1oY0l1d3ZSYzZCWg?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Pearl Global Industries Reports Strong Q2FY26 Results - Passionate In Marketing",
+        "source": "Passionate In Marketing",
+        "published": "Wed, 12 Nov 2025 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVUxCcmtrelhjZGg0bmw4VlpOM3JJdGw1VUpocWhNTTAtVm9ndGNxX0J6WTVnTnhNS2Y2dlVaUS1SVE1kQzdRRjkwZEhGUGpHT0tYU08ybG15bzNPRUxnMGxtQjRidjJXZVpzOTAtdF9HLXJoV2drdGdHR0lqb2hXMFhJU2JHQ0k1Vm51SE9uUXNacFY2dU5JU1dQNVgxTHcyRjRMVndXbVU0UmJBOEJlWW9iQ3doOUNTeG1SSjZzMUZGNWVueFVPV2lTcWxUMW1zR0htcGhnRmtiR2h0d1dHQ2NrdkpxaTIwbEIxSzl3UGlWbnJ2ZWljUS1TdFNMWlJ6Vng0TGt3?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Pearl Global to expand capacity in South India - Business Standard",
         "source": "Business Standard",
         "published": "Thu, 22 Jan 2015 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeHJhR0FkQUQ5MFRGRnNFYVhZaDN1UWRGTi0zTE9MSXVVa2NvREZieW9yUGJodVZRNWxvQ01WcFpvQjVzR0NkWTJsQzZJZ0pLRnVBOFdZQmFVRTVqV0ZLWkRFQUlES2dTWUZ5dW4wemtRY2w5ZUJUbjNHQzlyc3FqR3ljQWw3UmgwTld2QlMxWDNtMkVKdXJOOUwyMlpRb1B0aEJObzN6RWxJdV93NFBOd3Bvam1uTnN2M2Y3MHFSbE8xZ3dhZkN5ckxnQUhTV3E10gHWAUFVX3lxTE53MHFzYTgzVGN3X3A0WWU2SkhjWVJlcGI0clFmblZraEM3Q0tvdlBEZndIXzd1N2J1RlNqTFJyRmtaYUdIWkRVcmFnaWJRQ01Qekt1a29SQWh1Q2hhakJnT3BWRG5oMFo1STFNaXNvMHdqaFh0UHhOWUFzd0U2elpHZTJoYXkwakwxNDJKYW1xUWhvdmZfLUJGc25zLWQ0Z3NBT21sQ3dyMlVhdElMVG1DMFk2Zm5Mdm9wV20xSnE4WEtFanJfZm1VSUVSRFBSWjZPNzNlMVE?oc=5",
         "sentiment": "neutral",
         "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "PAGEIND Stock Price and Chart \u2014 NSE:PAGEIND - TradingView",
-        "source": "TradingView",
-        "published": "Mon, 07 Aug 2017 15:12:55 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBb05IZDUwMVYxajRsd2hkZjFvbWVMUDF0NkNSZEc1VEExbVFDYWJYVzRmQUI1YV8yZEZMMFpfaWNkajQyNS1oWUcyVWU4Yks1aHJ3VkdLWXhjVVpv?oc=5",
-        "sentiment": "neutral",
-        "relevance": "low",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Pearl Global Industries Allots Over 4.61 Crore Bonus Shares in 1:1 Ratio - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Tue, 15 Sep 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnd2dUZDNEtaYy1iN2JySjZIM2dLbVZnOVZ2OGxsLVNCbFVUcnNmSGctREhHQ3AxR25WdFVFR2VaSUduSXZIOVhLOU05Y05yME5UOWdBdFVSVXkzdjlPelZBZmxGRXI3V2V2Tk9RYXpSNTdYaEpBd3VhanRXazZmeDhhbnJ6ZWJqRjFUZHpLRmlTN1VLSVhHRWtIZzFUaXFFSzU1SWJuZlZnTHFGOHFRZXJR?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "1689% return in 5 years! Multibagger stock gets 'buy' tag from PL Capital | Target price, rationale - Livemint",
-        "source": "Livemint",
-        "published": "Fri, 25 Sep 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORGFwaGRoVkpsUWMyNWFRTW1EdDVLbEMwX1hzS0VxQmxyRlZrR0xyYlZ0eEV0V0RuQXkyaC01WnJZdE4yOTFUd2pmcWw4SFJmSU5RZ3YtOFJwZ1JtdTM2NE4tem5UeG50UlB6UlhVTTVnQ3ZLQUtkTGpZMGc1NW9HRFBJOWNoNFlSdm5mNGxBM0lEVDNpOEZBWVRONG1odDRQWERPN1lXZjZoT2hqbE0xcTVNNTZiNGNRc0lYSUp3cUZrZHFWRFFraEU3UHRsa25KSE11TFdiZWtyZUNyRDIzbUVheDY2eHdhNmk3T1VSeWVKQjRY0gH6AUFVX3lxTE9tOEMzMmQxSmY2b0NjTHhtMnFNWVNnZmRDZUVTMHROanVfMXJfbk1PMDlSX2phSlVRUFNRZVl3dWVEQV9nUy1KT083Ujc2Y01HSlp3cTlDVEQ0VGNDal9SX1RXdWpSc2pjZUJDZUNrLVkzQkZ6OXdhZjBhTXM5T1FZdlJ4VEQ2MWpkbENlOGVUZUE3Rl9DaHlQeWZtbXdyYTdFYkYtUHFQcW5CblVxLTZqWW1wcEVfTWticDhRNnBXSHBlVU5xZ0tWZXZLWm9IVmRkZUY4N295WlZNVFhnR2VJVkdNbkNFcVJjcmRrdVBFN2gzbFcxR1NkQWc?oc=5",
-        "sentiment": "neutral",
-        "relevance": "low",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Pearl Global Industries Strengthens Bangladesh Manufacturing Footprint with New Manufacturing and Laundry Facility - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Wed, 23 Sep 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTmpwajJZYlAzM1N6eTE1UVEwb1JFZjI5aDNoSWY4M0g2X0hYTTRUb0NJbjB4WDFTTU5CbWRmbHV5THl2djN2cmZsdXlnRlVtR2gwbGtZcmZ0QTQ1QmlTZXpXWVpGQk9SWDR2QVZ1dWZ0Q2xCVlpOaFh1VE4tMW55M2VJQ3NPSTRsaElaRGM5ZVlWaEJub2ZETExwV05mZXEzeUxBWkhSdVhNeHI2bG5WdEtMOEpnaDJua3M4?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -542,28 +560,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Pearl Global Reports Record Quarterly Revenue and EBITDA - Passionate In Marketing",
-        "source": "Passionate In Marketing",
-        "published": "Thu, 06 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPak1iakNBamlySUFZM1VfcGdrWl80YXJpa1ZtSkIwYjRRZUFUZTZKcHhuNU9RamNfWXZnaFY5Z0UtVEIwNXFEbkVCZkRkTE9GUzRSZ2VTdHJZVUNVbHJjczNhcHV6WC01RFE0akRhV3ItWWhnZXJMeU03VVh5ZWl4MmlDTzM1bnBIcUZfSHZvMGFvYTVOcG5RMG9fRXFaZGQ3ajQ5S2dqeGV1ZkdpU3JiOTBjQkI1SGlTRkZUVnpXUUdTLVZHaTdXNUk2bjhQUUZ2dDkxS0l6X1R5S2ZiMklvVF9wUDN6LUF1cjZsb1hoT3pza0hs?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "5 Stocks in Which Mutual Funds Increased Their Stake by Up to 2% in September 2026; Do You Hold Any? - Trade Brains",
+        "headline": "3 Stocks in Which Mukul Agrawal Exited His Majority Stake in Q4 - Trade Brains",
         "source": "Trade Brains",
-        "published": "Mon, 05 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX0JzQWdjaW80RWI2MVAwRndoMjV5ajJGNFAxUnFXWl9jQUEwTmRvS19qTC1uRm1pbkRONkxzMmcyVmp6c05LcWF2SmxMVkpWS2t3bFc4YzVWcjZubmNhdi1HOWg1d2RkZVVnOTduX2dGNUZMdXU1UXIzQmtoYWxZMDB1UVl3NG1DbGJ3b01ETzVzWDg1NEpqeGEtcUNGVm0yNGNPRWstdUJnd3JtRkxkRDNTOUdpa013VXQwTVFpMjVpeGxQQnB3RkFSMGpER1V6Nlp1OE15VElORU1q?oc=5",
-        "sentiment": "neutral",
-        "relevance": "low",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Multibagger apparel stock turned ex-split today; up 618% in three years - Business Today",
-        "source": "Business Today",
-        "published": "Fri, 05 Jan 2024 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRE04c2I4TW56cUUwT19lLWtnd2RlclVybHZ3ZElPZGc2Uk9wbXFGdllES1RPZVFQWDR0WVZrb1hoTHNnanlIQ3lDN3lHNnJrLWRVMU9WbWhjNVJpSG9CTnBJTmJTQkpkWW9mcUdhaER1ck5NX3UtM0lxeDdEcTlWdTlrSXFoLVB4V1VkaVlOOVdWMU1GZXk3ZmliVVZuWHRseGg4cHRhZkotUlJOMzV3VHlaRjdRUFJQeHotRTEwd2XSAcYBQVVfeXFMT0ZEVGg3SThxcVFMd0JjY25uZkFJenQ0M1FGNFJhNUZ4UHNObTd0SUpvZFh1ZXRzRXhuWlE4bXA1THFPZEZxZkdKT0QyWTlkN3RZNmVjWXFIdXAzYmI5Q1RpVzBhNlpId2VvZ01xOVZMVWF3Snp1SVBFQ20wa3cxS1pXUlNSbkhBUUc5MGk3andhMXFwbGwzMnhWb2ZXRTRvUXg0RGs1Yy1Wc2g5SWtVTl96WW44TXJaWjdicXVLNFZxSTRSWERB?oc=5",
+        "published": "Sat, 25 Apr 2026 10:36:02 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWRkWVQ1NDdhTktCR1pNTlRpR19LMlQwUFFKX2ZYczBZYXpRS1pnS3lTZVFObEJGa0R0SEhUREtEeFluVWdCbkJBNUpOOVRzczdpVzFJbVc1SDNlbkM5cFFTdjRhVm5Zc204YjQtcm9CaUNFa056M1hWVS1FWmdMNTE4UFk2NWVYQzBLMFFPck0?oc=5",
         "sentiment": "neutral",
         "relevance": "low",
         "verification_status": "unverified"
@@ -580,10 +580,10 @@
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 4.1% of price (>4%)",
+        "evidence": "ATR 4.0% of price (>4%)",
         "source": "computed",
-        "date": "2026-12-09",
-        "detected_at": "2026-12-09 00:00:56.982280+00:00"
+        "date": "2026-12-10",
+        "detected_at": "2026-12-10 03:56:47.404209+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -595,47 +595,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0045901650907244984,
-    "atr_pct_of_price": 0.04060335611622238,
+    "atr_pct_of_price": 0.04000777474565045,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1083
   },
   "9_fundamental_score": 53.0,
-  "10_technical_score": 66.0,
+  "10_technical_score": 56.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 62.1,
+    "score": 55.1,
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 68.27415940040045,
-      "macd_histogram": 7.624449784277807,
+      "rsi_14": 66.15177003373186,
+      "macd_histogram": 5.3829208245369315,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
-      "low": 1236.1,
-      "high": 1267.48,
+      "low": 1292.05,
+      "high": 1322.74,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 1110.59
+    "invalidation_level": 1169.3
   },
   "13_long_term_assessment": {
-    "score": 56.9,
+    "score": 53.9,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 1091.095925012957,
+      "ema_200_daily": 1095.5034175902545,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "Pearl Global Industries Limited (PGIL) is classified as a 'average' business with a bullish technical trend. Balanced research score 59.5/100 (fundamental 53.0, technical 66.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 19.0% (>15%): capital allocated effectively.",
+  "14_investment_thesis": "Pearl Global Industries Limited (PGIL) is classified as a 'average' business with a bullish technical trend. Balanced research score 54.5/100 (fundamental 53.0, technical 56.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 19.0% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 1110.59 (2x ATR under support)",
+    "Daily close below invalidation level 1169.3 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -665,17 +665,17 @@
     "rss_news (headlines, unverified)"
   ],
   "labels": [
-    "strong_technical_trend"
+    "neutral"
   ],
   "combined_scores": {
-    "long_term": 56.9,
-    "short_term": 62.1,
-    "balanced": 59.5,
+    "long_term": 53.9,
+    "short_term": 55.1,
+    "balanced": 54.5,
     "risk_score_higher_is_worse": 10
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-09 05:30 IST",
+    "generated_at": "2026-12-10 09:26 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-12-02 17:01 IST"
   }

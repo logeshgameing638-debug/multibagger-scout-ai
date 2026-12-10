@@ -1,6 +1,326 @@
 {
-  "generated_at": "2026-12-09 05:30 IST",
+  "generated_at": "2026-12-10 09:26 IST",
   "alerts": [
+    {
+      "symbol": "AXTEL",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "AXTEL RSI(14) 26 <= 30 (oversold zone)",
+      "data_date": "2026-11-24 06:02 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "BHARATWIRE",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "BHARATWIRE balanced score moved +12.6 pts (37.2 -> 49.8)",
+      "data_date": "2026-12-10 09:22 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "BIGBLOC",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "BIGBLOC balanced score moved -12.0 pts (31.0 -> 19.0)",
+      "data_date": "2026-12-10 09:24 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "BLS",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "BLS balanced score moved -22.5 pts (57.5 -> 35.0)",
+      "data_date": "2026-12-10 09:25 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "DOLLEX",
+      "type": "risk_high",
+      "severity": "critical",
+      "message": "DOLLEX stored risk score 70 >= 70 (high stored risk)",
+      "data_date": "2026-11-21 02:21 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "DRREDDY",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "DRREDDY RSI(14) 74 >= 70 (overbought zone)",
+      "data_date": "2026-11-21 02:22 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "ECLERX",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "ECLERX RSI(14) 28 <= 30 (oversold zone)",
+      "data_date": "2026-11-21 02:24 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "ELGIRUBCO",
+      "type": "risk_high",
+      "severity": "critical",
+      "message": "ELGIRUBCO stored risk score 85 >= 70 (high stored risk)",
+      "data_date": "2026-11-21 02:26 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "ELITECON",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "ELITECON RSI(14) 18 <= 30 (oversold zone)",
+      "data_date": "2026-11-21 02:26 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "EMAMILTD",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "EMAMILTD RSI(14) 73 >= 70 (overbought zone)",
+      "data_date": "2026-11-21 02:26 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "EMCURE",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "EMCURE RSI(14) 78 >= 70 (overbought zone)",
+      "data_date": "2026-11-21 02:27 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "EMPOWER",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "EMPOWER RSI(14) 28 <= 30 (oversold zone)",
+      "data_date": "2026-11-21 02:27 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "EVONILE",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "EVONILE RSI(14) 30 <= 30 (oversold zone)",
+      "data_date": "2026-11-24 06:00 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "EXICOM",
+      "type": "risk_high",
+      "severity": "critical",
+      "message": "EXICOM stored risk score 80 >= 70 (high stored risk)",
+      "data_date": "2026-11-24 06:01 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "FEDERALBNK RSI(14) 70 >= 70 (overbought zone)",
+      "data_date": "2026-11-24 06:02 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "FILATFASH",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "FILATFASH RSI(14) 13 <= 30 (oversold zone)",
+      "data_date": "2026-11-24 06:02 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "FISCHER",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "FISCHER RSI(14) 28 <= 30 (oversold zone)",
+      "data_date": "2026-11-24 06:03 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "FLEXITUFF",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "FLEXITUFF RSI(14) 73 >= 70 (overbought zone)",
+      "data_date": "2026-11-24 06:03 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "FORCEMOT",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "FORCEMOT RSI(14) 71 >= 70 (overbought zone)",
+      "data_date": "2026-11-24 06:04 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "GAIL",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "GAIL RSI(14) 71 >= 70 (overbought zone)",
+      "data_date": "2026-11-24 06:05 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "IDFSENSEXE",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "IDFSENSEXE RSI(14) 74 >= 70 (overbought zone)",
+      "data_date": "2026-12-10 09:26 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "NIITMTS",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "NIITMTS RSI(14) 71 >= 70 (overbought zone)",
+      "data_date": "2026-12-10 09:19 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "NILKAMAL",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "NILKAMAL balanced score moved -10.8 pts (49.8 -> 39.0)",
+      "data_date": "2026-12-10 09:19 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "NINSYS",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "NINSYS RSI(14) 92 >= 70 (overbought zone)",
+      "data_date": "2026-12-10 09:20 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "NITINSPIN",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "NITINSPIN balanced score moved +25.6 pts (26.2 -> 51.8)",
+      "data_date": "2026-12-10 09:20 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "NOIDATOLL",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "NOIDATOLL balanced score moved -16.0 pts (54.0 -> 38.0)",
+      "data_date": "2026-12-10 09:21 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "NORTHARC",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "NORTHARC RSI(14) 30 <= 30 (oversold zone)",
+      "data_date": "2026-12-10 09:21 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "NRBBEARING",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "NRBBEARING balanced score moved +23.5 pts (28.0 -> 51.5)",
+      "data_date": "2026-12-10 09:21 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "OCCLLTD",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "OCCLLTD RSI(14) 29 <= 30 (oversold zone)",
+      "data_date": "2026-12-10 09:23 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "OIL",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "OIL balanced score moved +14.0 pts (22.5 -> 36.5)",
+      "data_date": "2026-12-10 09:23 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "ONEPOINT",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "ONEPOINT RSI(14) 70 >= 70 (overbought zone)",
+      "data_date": "2026-12-10 09:24 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "ORCHASP",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "ORCHASP RSI(14) 80 >= 70 (overbought zone)",
+      "data_date": "2026-12-10 09:25 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "ORCHPHARMA",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "ORCHPHARMA RSI(14) 73 >= 70 (overbought zone)",
+      "data_date": "2026-12-10 09:25 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "ORIENTLTD",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "ORIENTLTD balanced score moved +11.5 pts (29.5 -> 41.0)",
+      "data_date": "2026-12-10 09:26 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "ORIRAIL",
+      "type": "score_change",
+      "severity": "warning",
+      "message": "ORIRAIL balanced score moved -16.5 pts (48.0 -> 31.5)",
+      "data_date": "2026-12-10 09:26 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "PIIND",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "PIIND RSI(14) 24 <= 30 (oversold zone)",
+      "data_date": "2026-11-24 06:01 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "POONAWALLA",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "POONAWALLA RSI(14) 72 >= 70 (overbought zone)",
+      "data_date": "2026-11-24 06:03 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "type": "rsi_overbought",
+      "severity": "info",
+      "message": "QUICKHEAL RSI(14) 77 >= 70 (overbought zone)",
+      "data_date": "2026-12-10 09:21 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "UNIDT",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "UNIDT RSI(14) 29 <= 30 (oversold zone)",
+      "data_date": "2026-11-21 02:25 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
+    {
+      "symbol": "VADILENT",
+      "type": "rsi_oversold",
+      "severity": "info",
+      "message": "VADILENT RSI(14) 25 <= 30 (oversold zone)",
+      "data_date": "2026-11-21 02:21 IST",
+      "detected_at": "2026-12-10 09:26 IST"
+    },
     {
       "symbol": "ADANIENSOL",
       "type": "score_change",
@@ -1280,331 +1600,11 @@
       "message": "HINDOILEXP RSI(14) 71 >= 70 (overbought zone)",
       "data_date": "2026-11-27 03:33 IST",
       "detected_at": "2026-11-27 03:39 IST"
-    },
-    {
-      "symbol": "HINDUNILVR",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "HINDUNILVR RSI(14) 70 >= 70 (overbought zone)",
-      "data_date": "2026-11-27 03:34 IST",
-      "detected_at": "2026-11-27 03:39 IST"
-    },
-    {
-      "symbol": "HIRECT",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "HIRECT RSI(14) 27 <= 30 (oversold zone)",
-      "data_date": "2026-11-27 03:34 IST",
-      "detected_at": "2026-11-27 03:39 IST"
-    },
-    {
-      "symbol": "HMAAGRO",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "HMAAGRO RSI(14) 89 >= 70 (overbought zone)",
-      "data_date": "2026-11-27 03:35 IST",
-      "detected_at": "2026-11-27 03:39 IST"
-    },
-    {
-      "symbol": "HONASA",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "HONASA RSI(14) 72 >= 70 (overbought zone)",
-      "data_date": "2026-11-27 03:35 IST",
-      "detected_at": "2026-11-27 03:39 IST"
-    },
-    {
-      "symbol": "ICEMAKE",
-      "type": "risk_high",
-      "severity": "critical",
-      "message": "ICEMAKE stored risk score 70 >= 70 (high stored risk)",
-      "data_date": "2026-11-27 03:37 IST",
-      "detected_at": "2026-11-27 03:39 IST"
-    },
-    {
-      "symbol": "ICICIBANK",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "ICICIBANK RSI(14) 71 >= 70 (overbought zone)",
-      "data_date": "2026-11-27 03:37 IST",
-      "detected_at": "2026-11-27 03:39 IST"
-    },
-    {
-      "symbol": "ICIL",
-      "type": "score_change",
-      "severity": "warning",
-      "message": "ICIL balanced score moved +24.5 pts (18.5 -> 43.0)",
-      "data_date": "2026-11-27 03:37 IST",
-      "detected_at": "2026-11-27 03:39 IST"
-    },
-    {
-      "symbol": "IFBAGRO",
-      "type": "classification_change",
-      "severity": "info",
-      "message": "IFBAGRO classification changed neutral -> attractive_valuation",
-      "data_date": "2026-11-27 03:38 IST",
-      "detected_at": "2026-11-27 03:39 IST"
-    },
-    {
-      "symbol": "IGARASHI",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "IGARASHI RSI(14) 29 <= 30 (oversold zone)",
-      "data_date": "2026-11-27 03:39 IST",
-      "detected_at": "2026-11-27 03:39 IST"
-    },
-    {
-      "symbol": "PRAVEG",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "PRAVEG RSI(14) 29 <= 30 (oversold zone)",
-      "data_date": "2026-11-27 03:32 IST",
-      "detected_at": "2026-11-27 03:39 IST"
-    },
-    {
-      "symbol": "VAIBHAVGBL",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "VAIBHAVGBL RSI(14) 29 <= 30 (oversold zone)",
-      "data_date": "2026-11-27 03:35 IST",
-      "detected_at": "2026-11-27 03:39 IST"
-    },
-    {
-      "symbol": "AKCAPIT",
-      "type": "score_change",
-      "severity": "warning",
-      "message": "AKCAPIT balanced score moved +15.0 pts (30.8 -> 45.8)",
-      "data_date": "2026-11-26 03:35 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "AKCAPIT",
-      "type": "classification_change",
-      "severity": "info",
-      "message": "AKCAPIT classification changed high_risk -> high_risk,strong_technical_trend",
-      "data_date": "2026-11-26 03:35 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "AKCAPIT",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "AKCAPIT RSI(14) 77 >= 70 (overbought zone)",
-      "data_date": "2026-11-26 03:35 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "AQYLON",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "AQYLON RSI(14) 29 <= 30 (oversold zone)",
-      "data_date": "2026-11-26 03:37 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "ARYAMAN",
-      "type": "score_change",
-      "severity": "warning",
-      "message": "ARYAMAN balanced score moved +15.0 pts (44.5 -> 59.5)",
-      "data_date": "2026-11-26 03:34 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "ARYAMAN",
-      "type": "classification_change",
-      "severity": "info",
-      "message": "ARYAMAN classification changed neutral -> strong_technical_trend",
-      "data_date": "2026-11-26 03:34 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "ARYAMAN",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "ARYAMAN RSI(14) 75 >= 70 (overbought zone)",
-      "data_date": "2026-11-26 03:34 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "ASIANENE",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "ASIANENE RSI(14) 27 <= 30 (oversold zone)",
-      "data_date": "2026-11-26 03:34 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "GRAPHITE",
-      "type": "score_change",
-      "severity": "warning",
-      "message": "GRAPHITE balanced score moved +26.0 pts (16.5 -> 42.5)",
-      "data_date": "2026-11-26 03:34 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "GRASIM",
-      "type": "risk_high",
-      "severity": "critical",
-      "message": "GRASIM stored risk score 75 >= 70 (high stored risk)",
-      "data_date": "2026-11-26 03:34 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "GREAVESCOT",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "GREAVESCOT RSI(14) 80 >= 70 (overbought zone)",
-      "data_date": "2026-11-26 03:34 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "GSPCROP",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "GSPCROP RSI(14) 29 <= 30 (oversold zone)",
-      "data_date": "2026-11-26 03:35 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "GYFTR",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "GYFTR RSI(14) 71 >= 70 (overbought zone)",
-      "data_date": "2026-11-26 03:37 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "HARRMALAYA",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "HARRMALAYA RSI(14) 28 <= 30 (oversold zone)",
-      "data_date": "2026-11-26 03:38 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "HAVELLS",
-      "type": "score_change",
-      "severity": "warning",
-      "message": "HAVELLS balanced score moved +24.0 pts (30.5 -> 54.5)",
-      "data_date": "2026-11-26 03:38 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "HCL-INSYS",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "HCL-INSYS RSI(14) 72 >= 70 (overbought zone)",
-      "data_date": "2026-11-26 03:39 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "SHILCTECH",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "SHILCTECH RSI(14) 23 <= 30 (oversold zone)",
-      "data_date": "2026-11-26 03:38 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "VSTTILLERS",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "VSTTILLERS RSI(14) 23 <= 30 (oversold zone)",
-      "data_date": "2026-11-26 03:39 IST",
-      "detected_at": "2026-11-26 03:40 IST"
-    },
-    {
-      "symbol": "AUROPHARMA",
-      "type": "score_change",
-      "severity": "warning",
-      "message": "AUROPHARMA balanced score moved -26.5 pts (54.5 -> 28.0)",
-      "data_date": "2026-11-25 04:22 IST",
-      "detected_at": "2026-11-25 04:28 IST"
-    },
-    {
-      "symbol": "GANGAFORGE",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "GANGAFORGE RSI(14) 26 <= 30 (oversold zone)",
-      "data_date": "2026-11-25 04:21 IST",
-      "detected_at": "2026-11-25 04:28 IST"
-    },
-    {
-      "symbol": "GCSL",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "GCSL RSI(14) 88 >= 70 (overbought zone)",
-      "data_date": "2026-11-25 04:22 IST",
-      "detected_at": "2026-11-25 04:28 IST"
-    },
-    {
-      "symbol": "GENESYS",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "GENESYS RSI(14) 28 <= 30 (oversold zone)",
-      "data_date": "2026-11-25 04:22 IST",
-      "detected_at": "2026-11-25 04:28 IST"
-    },
-    {
-      "symbol": "GKSL",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "GKSL RSI(14) 28 <= 30 (oversold zone)",
-      "data_date": "2026-11-25 04:24 IST",
-      "detected_at": "2026-11-25 04:28 IST"
-    },
-    {
-      "symbol": "GOACARBON",
-      "type": "score_change",
-      "severity": "warning",
-      "message": "GOACARBON balanced score moved -10.5 pts (33.0 -> 22.5)",
-      "data_date": "2026-11-25 04:27 IST",
-      "detected_at": "2026-11-25 04:28 IST"
-    },
-    {
-      "symbol": "GODREJIND",
-      "type": "risk_high",
-      "severity": "critical",
-      "message": "GODREJIND stored risk score 85 >= 70 (high stored risk)",
-      "data_date": "2026-11-25 04:28 IST",
-      "detected_at": "2026-11-25 04:28 IST"
-    },
-    {
-      "symbol": "SOTL",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "SOTL RSI(14) 27 <= 30 (oversold zone)",
-      "data_date": "2026-11-25 04:20 IST",
-      "detected_at": "2026-11-25 04:28 IST"
-    },
-    {
-      "symbol": "TFCILTD",
-      "type": "rsi_overbought",
-      "severity": "info",
-      "message": "TFCILTD RSI(14) 72 >= 70 (overbought zone)",
-      "data_date": "2026-11-25 04:25 IST",
-      "detected_at": "2026-11-25 04:28 IST"
-    },
-    {
-      "symbol": "URJA",
-      "type": "rsi_oversold",
-      "severity": "info",
-      "message": "URJA RSI(14) 26 <= 30 (oversold zone)",
-      "data_date": "2026-11-25 04:27 IST",
-      "detected_at": "2026-11-25 04:28 IST"
-    },
-    {
-      "symbol": "AAREYDRUGS",
-      "type": "score_change",
-      "severity": "warning",
-      "message": "AAREYDRUGS balanced score moved +14.5 pts (37.5 -> 52.0)",
-      "data_date": "2026-11-24 06:05 IST",
-      "detected_at": "2026-11-24 06:05 IST"
     }
   ],
   "stats": {
-    "snapshots_scanned": 1927,
-    "new_alerts": 30,
+    "snapshots_scanned": 2004,
+    "new_alerts": 40,
     "active_alerts": 200
   }
 }
