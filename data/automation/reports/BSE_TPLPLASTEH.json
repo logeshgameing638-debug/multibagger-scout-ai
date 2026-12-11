@@ -5,11 +5,11 @@
     "name": "TPL Plastech Limited",
     "sector": "Consumer Cyclical",
     "industry": "Packaging & Containers",
-    "market_cap": 6664576512,
+    "market_cap": 6159897088,
     "website": "https://www.tplplastech.in"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-10 03:56:56.110333+00:00",
+    "generated_at": "2026-12-11 06:25:30.903678+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -71,41 +71,41 @@
       "2026-06-30",
       "2026-09-30"
     ],
-    "_run_id": 1100
+    "_run_id": 1093
   },
   "4_technical_analysis": {
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 88.20999908447266,
+      "last_close": 78.97000122070312,
       "emas": {
-        "ema_20": 76.98325075457863,
-        "ema_50": 73.07287988993647,
-        "ema_100": 71.87131915807822,
-        "ema_200": 71.46234807746225
+        "ema_20": 77.89340933262817,
+        "ema_50": 73.7667145677482,
+        "ema_100": 72.27350642219318,
+        "ema_200": 71.67386191433863
       },
       "smas": {
-        "sma_20": 76.27349967956543,
-        "sma_50": 70.43619972229004,
-        "sma_100": 72.73559970855713,
-        "sma_200": 69.98674976348877
+        "sma_20": 77.13699989318847,
+        "sma_50": 71.0923998260498,
+        "sma_100": 72.74799968719482,
+        "sma_200": 70.11939975738525
       },
-      "rsi_14": 67.65727076079725,
+      "rsi_14": 53.32752205621372,
       "macd": {
-        "macd_line": 4.069445652614107,
-        "signal_line": 3.0204683180328478,
-        "histogram": 1.048977334581259
+        "macd_line": 3.7816870299944014,
+        "signal_line": 3.364706486476911,
+        "histogram": 0.41698054351749025
       },
-      "adx_14": 28.01094791763808,
-      "atr_14": 5.468435879753812,
+      "adx_14": 30.854572029145977,
+      "atr_14": 5.529671294140504,
       "bollinger": {
-        "middle": 76.27349967956543,
-        "upper": 86.74712672944963,
-        "lower": 65.79987262968123
+        "middle": 77.13699989318847,
+        "upper": 88.17169752465169,
+        "lower": 66.10230226172526
       },
-      "volume_sma_20": 44643.0,
-      "relative_volume": 6.787738279237506,
-      "support": 68.0,
+      "volume_sma_20": 46729.2,
+      "relative_volume": 0.20725798858101574,
+      "support": 65.2300033569336,
       "resistance": 94.58000183105469,
       "price_structure": {
         "structure": "consolidation / mixed",
@@ -118,21 +118,21 @@
       "trend_strength": "strong",
       "breakout": false,
       "breakdown": false,
-      "momentum_divergence": "possible bearish divergence (price new high, RSI lower high)",
+      "momentum_divergence": null,
       "entry_zone": {
-        "low": 68.0,
-        "high": 70.73,
+        "low": 65.23,
+        "high": 67.99,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 57.06,
-      "atr_risk_distance": 5.468435879753812,
-      "provisional_last_bar": false
+      "invalidation_level": 54.17,
+      "atr_risk_distance": 5.529671294140504,
+      "provisional_last_bar": true
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 67.65727076079725,
-      "macd_histogram": 1.048977334581259,
+      "rsi_14": 53.32752205621372,
+      "macd_histogram": 0.41698054351749025,
       "breakout": false,
       "breakdown": false
     },
@@ -142,7 +142,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 71.46234807746225,
+      "ema_200_daily": 71.67386191433863,
       "price_vs_ema_200": "above"
     }
   },
@@ -155,7 +155,7 @@
     ],
     "sector": "Consumer Cyclical",
     "industry": "Packaging & Containers",
-    "market_cap": 6664576512,
+    "market_cap": 6159897088,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -166,17 +166,17 @@
       "expansion projects / order book",
       "management quality and corporate governance depth"
     ],
-    "_run_id": 1102
+    "_run_id": 1095
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 21.096296,
-      "pe_forward": 4.671405,
-      "pb": 3.8522928,
-      "ev_ebitda": 13.733,
-      "ev_sales": 1.399,
+      "pe_trailing": 19.498764,
+      "pe_forward": 4.31766,
+      "pb": 3.5605752,
+      "ev_ebitda": 13.397,
+      "ev_sales": 1.365,
       "peg": 0.96,
-      "dividend_yield": 1.65,
+      "dividend_yield": 1.56,
       "industry_pe": null
     },
     "valuation_view_vs_industry": null,
@@ -200,9 +200,9 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -0.1651161289488736,
-    "current_price": 88.20999908447266,
-    "_run_id": 1103
+    "margin_of_safety_vs_base_case": -0.04307020836994383,
+    "current_price": 78.97000122070312,
+    "_run_id": 1096
   },
   "7_news_intelligence": {
     "items": [
@@ -216,10 +216,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TPL Plastech Board Meets To Consider Merger With Time Technoplast - Sahi",
-        "source": "Sahi",
-        "published": "Wed, 26 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORk4wVnV3TzBIMGFCLTIycDdBbGtGNTdSaWxNZ1JvdmFwa1V0VzhuTlZ5RkZZdE5kN2d3Z3RjNmxFSDJfbk1hTm9Id3A4N0gzdjVUN3VCS0h3T1Z5TmM3QjFCZWU3NXU3SWdQR0dtZFFzRGVJSmdRUmVzQU1MLWMzQWgtN2pEcS1ETnl2a1JNWEpfRGlYMG1nVFkwbWJhZFpPQ1RKY3V5WQ?oc=5",
+        "headline": "TPL Plastech Board Approves Merger with Parent Company Time Technoplast - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Tue, 29 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlJdVRwaVQwVXRqUzZ1VUhzSWd5NGZlNmRWUDBrZllhdXNfeHlLTG9xM3JDVkpEaWdTWU92eGtCZUJtWEpmRHFVZDk1bmxIRVphNWNSVU8yenBDdGs5ZkN1NEdoQjVidGZBdVhlMlFFel9xWklVaUhUOFdpRFFlOE00anlWdnBkLTlDZ1VLRW9ISW1DeHZoUktEVi1jVUQzakF3d3d6M2FHMERETlBzdw?oc=5",
         "sentiment": "neutral",
         "relevance": "high",
         "verification_status": "unverified"
@@ -229,6 +229,15 @@
         "source": "scanx.trade",
         "published": "Fri, 21 Aug 2026 14:17:10 GMT",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeW1mV3d5N1RXYVVDblZvQk9SVFJEeVBJNEZpZDZCLVBoQWdLMnNIak1GM0FXM0dTMklUOG5CZ0d1dWNDOVNkZ2pqM25La1VoNWtGYTA3TGJfTzA1a0FaQjdqV3QwZTBkd1FxRS10NUxlRVdSM214MTRZUmlUdmJmVjlTZHlZZzlwaUl1RllLdTVoOFNnQWMtM1pibjNfTFA2Mk9EM253by1sSlhqanJCaDhlNA?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "TPL Plastech Board Meets To Consider Merger With Time Technoplast - Sahi",
+        "source": "Sahi",
+        "published": "Wed, 26 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORk4wVnV3TzBIMGFCLTIycDdBbGtGNTdSaWxNZ1JvdmFwa1V0VzhuTlZ5RkZZdE5kN2d3Z3RjNmxFSDJfbk1hTm9Id3A4N0gzdjVUN3VCS0h3T1Z5TmM3QjFCZWU3NXU3SWdQR0dtZFFzRGVJSmdRUmVzQU1MLWMzQWgtN2pEcS1ETnl2a1JNWEpfRGlYMG1nVFkwbWJhZFpPQ1RKY3V5WQ?oc=5",
         "sentiment": "neutral",
         "relevance": "high",
         "verification_status": "unverified"
@@ -279,21 +288,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TPL Plastech Limited Files SEBI Compliance Certificate for Q4 FY26 - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Wed, 08 Apr 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzdBeUdpMldRTmZYRDlRMzZJdGs2Y3F2OHJqRlo4T0V2UXNsdXJsazFRWHI2NmNhMjVOZDhtRFA5a0JlVVVud3plYWpmcUs0N0tvSHI3OWVDXzlWdzZZXzNRWlpXcHFPNDJjV3VMWV9jQk5mX29jeEYzTzJnbURnRzd3aFJLendpc1ZCYmltRlNSNjNkNjJvODBSRHVydE56TTN5QnFzem80RW5WSXBDblBkZ2xfYkY4UEwwU3puWFQ?oc=5",
+        "headline": "TPL Plastech Limited (526582) Company Information - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Mon, 08 Aug 2022 10:26:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOVJuYnpybVN2N1VKaDh2aks3M0pNS0U5R0gzNnc5eUZ2dXJJWlU1cXppS1g4U0o5b3d6YjRvcjhnLWI5ekpSVEFJSEJGWHB3OHlBdEl1QUFMSUpYVTdKMndPZzFrbnp2WUM0VTc1ekstVENMRXhveXdaeG5NVmJJMlJwcXZrWkN0dHU4SA?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "TPL Plastech Board Approves Merger with Parent Company Time Technoplast - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Tue, 29 Sep 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlJdVRwaVQwVXRqUzZ1VUhzSWd5NGZlNmRWUDBrZllhdXNfeHlLTG9xM3JDVkpEaWdTWU92eGtCZUJtWEpmRHFVZDk1bmxIRVphNWNSVU8yenBDdGs5ZkN1NEdoQjVidGZBdVhlMlFFel9xWklVaUhUOFdpRFFlOE00anlWdnBkLTlDZ1VLRW9ISW1DeHZoUktEVi1jVUQzakF3d3d6M2FHMERETlBzdw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -318,7 +318,7 @@
     "stored_new": 12,
     "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
-    "_run_id": 1105
+    "_run_id": 1098
   },
   "8_risk_analysis": {
     "classification": "MODERATE",
@@ -326,10 +326,10 @@
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 6.2% of price (>4%)",
+        "evidence": "ATR 7.0% of price (>4%)",
         "source": "computed",
-        "date": "2026-12-10",
-        "detected_at": "2026-12-10 03:56:55.486921+00:00"
+        "date": "2026-12-11",
+        "detected_at": "2026-12-11 06:25:30.626251+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -341,47 +341,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.06199337871568355,
+    "atr_pct_of_price": 0.07002242888013051,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
-    "_run_id": 1104
+    "_run_id": 1097
   },
   "9_fundamental_score": 64.0,
-  "10_technical_score": 70.0,
+  "10_technical_score": 52.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 68.2,
+    "score": 55.6,
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 67.65727076079725,
-      "macd_histogram": 1.048977334581259,
+      "rsi_14": 53.32752205621372,
+      "macd_histogram": 0.41698054351749025,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
-      "low": 68.0,
-      "high": 70.73,
+      "low": 65.23,
+      "high": 67.99,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 57.06
+    "invalidation_level": 54.17
   },
   "13_long_term_assessment": {
-    "score": 65.8,
+    "score": 60.4,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 71.46234807746225,
+      "ema_200_daily": 71.67386191433863,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "TPL Plastech Limited (TPLPLASTEH) is classified as a 'average' business with a bullish technical trend. Balanced research score 67.0/100 (fundamental 64.0, technical 70.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 17.2% (>15%): capital allocated effectively.",
+  "14_investment_thesis": "TPL Plastech Limited (TPLPLASTEH) is classified as a 'average' business with a bullish technical trend. Balanced research score 58.0/100 (fundamental 64.0, technical 52.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 17.2% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 57.06 (2x ATR under support)",
+    "Daily close below invalidation level 54.17 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -411,17 +411,17 @@
     "rss_news (headlines, unverified)"
   ],
   "labels": [
-    "strong_technical_trend"
+    "neutral"
   ],
   "combined_scores": {
-    "long_term": 65.8,
-    "short_term": 68.2,
-    "balanced": 67.0,
+    "long_term": 60.4,
+    "short_term": 55.6,
+    "balanced": 58.0,
     "risk_score_higher_is_worse": 10
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-10 09:26 IST",
+    "generated_at": "2026-12-11 11:55 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-25 04:24 IST"
   }
