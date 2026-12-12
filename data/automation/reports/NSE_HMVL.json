@@ -5,14 +5,14 @@
     "name": "Hindustan Media Ventures Limited",
     "sector": "Communication Services",
     "industry": "Publishing",
-    "market_cap": 7569821696,
+    "market_cap": 7211804160,
     "website": "https://www.hmvl.in"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-11-27 21:54:52.434660+00:00",
+    "generated_at": "2026-12-12 06:24:50.358099+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
-      "fundamental": "success",
+      "fundamental": "partial",
       "technical": "success",
       "business": "success",
       "valuation": "success",
@@ -24,20 +24,20 @@
   "3_financial_analysis": {
     "is_financial_sector": false,
     "growth": {
-      "sales_growth_1y": 0.06350760291168622,
-      "sales_cagr_3y": 0.002887038851444368,
+      "sales_growth_1y": null,
+      "sales_cagr_3y": null,
       "sales_cagr_5y": null,
       "profit_growth_1y": -0.3740035998971458,
       "profit_cagr_3y": null,
       "profit_cagr_5y": null,
-      "eps_growth_1y": -0.3740530303030303
+      "eps_growth_1y": null
     },
     "profitability": {
       "roe": 0.03067299151437265,
       "roce": 0.10183762191512136,
-      "operating_margin": 0.1419090463676451,
-      "net_margin": 0.07229076655828248,
-      "gross_margin": 0.46954107463661604
+      "operating_margin": null,
+      "net_margin": null,
+      "gross_margin": null
     },
     "balance_sheet": {
       "total_debt": 848800000.0,
@@ -79,36 +79,36 @@
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 98.20999908447266,
+      "last_close": 96.98999786376953,
       "emas": {
-        "ema_20": 88.98081628662986,
-        "ema_50": 84.71702495884561,
-        "ema_100": 83.04735273923855,
-        "ema_200": 81.00067364286714
+        "ema_20": 94.57902712494315,
+        "ema_50": 89.12335666625812,
+        "ema_100": 85.78902974865358,
+        "ema_200": 82.63919960960318
       },
       "smas": {
-        "sma_20": 86.83999977111816,
-        "sma_50": 80.81879974365235,
-        "sma_100": 85.8973998260498,
-        "sma_200": 77.98124963760375
+        "sma_20": 95.6294994354248,
+        "sma_50": 84.76279983520507,
+        "sma_100": 86.74089981079102,
+        "sma_200": 79.29439966201782
       },
-      "rsi_14": 65.49203615277423,
+      "rsi_14": 56.23373201569379,
       "macd": {
-        "macd_line": 4.782640021770391,
-        "signal_line": 3.7528577728610144,
-        "histogram": 1.0297822489093762
+        "macd_line": 3.5401091592280522,
+        "signal_line": 4.185644368170788,
+        "histogram": -0.6455352089427357
       },
-      "adx_14": 34.01202068449296,
-      "atr_14": 5.276286354109092,
+      "adx_14": 36.73247571876454,
+      "atr_14": 5.672441975678349,
       "bollinger": {
-        "middle": 86.83999977111816,
-        "upper": 105.09608562317251,
-        "lower": 68.5839139190638
+        "middle": 95.6294994354248,
+        "upper": 103.93593420745455,
+        "lower": 87.32306466339506
       },
-      "volume_sma_20": 46695.3,
-      "relative_volume": 0.8925737708077686,
-      "support": 72.0,
-      "resistance": 101.5,
+      "volume_sma_20": 39871.4,
+      "relative_volume": 0.9535155525012916,
+      "support": 78.0,
+      "resistance": 104.76000213623047,
       "price_structure": {
         "structure": "uptrend (higher highs, higher lows)",
         "higher_highs": true,
@@ -122,19 +122,19 @@
       "breakdown": false,
       "momentum_divergence": null,
       "entry_zone": {
-        "low": 72.0,
-        "high": 74.64,
+        "low": 78.0,
+        "high": 80.84,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 61.45,
-      "atr_risk_distance": 5.276286354109092,
+      "invalidation_level": 66.66,
+      "atr_risk_distance": 5.672441975678349,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 65.49203615277423,
-      "macd_histogram": 1.0297822489093762,
+      "rsi_14": 56.23373201569379,
+      "macd_histogram": -0.6455352089427357,
       "breakout": false,
       "breakdown": false
     },
@@ -144,7 +144,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 81.00067364286714,
+      "ema_200_daily": 82.63919960960318,
       "price_vs_ema_200": "above"
     }
   },
@@ -157,7 +157,7 @@
     ],
     "sector": "Communication Services",
     "industry": "Publishing",
-    "market_cap": 7569821696,
+    "market_cap": 7211804160,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -172,11 +172,11 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 4.3612876,
-      "pe_forward": 3.502381,
-      "pb": 0.449474,
-      "ev_ebitda": -1.71,
-      "ev_sales": -0.286,
+      "pe_trailing": 4.155019,
+      "pe_forward": 3.3367348,
+      "pb": 0.42821598,
+      "ev_ebitda": -1.958,
+      "ev_sales": -0.328,
       "peg": 0.18,
       "dividend_yield": 0.0,
       "industry_pe": null
@@ -202,44 +202,44 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": 0.3595071875637409,
-    "current_price": 98.20999908447266,
+    "margin_of_safety_vs_base_case": 0.36746362805155425,
+    "current_price": 96.98999786376953,
     "_run_id": 1117
   },
   "7_news_intelligence": {
     "items": [
       {
-        "headline": "HT Media confirms no encumbrance on Hindustan Media Ventures shares - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Wed, 04 Nov 2026 02:18:52 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeW91cVpxRkctTGg2V05OQjkyMmJlTlBqSXgwWG1YSmFkeTd0OUVVM1c3V21BZ3FwWTRkTWFfcy1vcnNkSERzNEU3OHdKVmhzcnRFdFo5WHR4V290bDRZZW84czZrd2VJQUxFczhrT3g3cmFla3dpS1JtOUNaMkQtSHNwN3N5QkJoQ1huYjBtT0JKeWFoTHVSRnNyNFpPYjFRdVFJNkEzMWtxV0FsX2VCeFU3YVNBTGgwaG5KVnI0SnJDdw?oc=5",
+        "headline": "Hindustan Media Ventures Limited (HMVL.NS) stock price, news, quote and history - Yahoo Finance UK",
+        "source": "Yahoo Finance UK",
+        "published": "Fri, 11 Dec 2026 17:31:16 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aQnVBdEV0QnRmanRRQVJqZl9UUjk1VjFWOEl0aGZkVGFqMWVSOHdIRmU1ZHdXWXdDdGRIajRYWlRXd1lhc2RiTi13UG1QZDRJSUdiaFZOVW9NUW5NSnc4M25ubFk?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Hindustan Media Ventures (HMVL.NS) Jumps 5.00% to \u20b977.92, Nearing Resistance - Bull Pennant - SIAM India",
-        "source": "SIAM India",
-        "published": "Thu, 22 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd1JlMFp1ZWhkNmxIdFBvb3lyX0JRS2JMVTBXWVBQamVMclBmTmN2bTlUYUJ3eFVBRTZwaVJVWGZCNHQ5djJfd1hVZUFIVjR3YkxWcEpFNlF4enR5NWg2RTdLQ2NGRzJ3MzEtYmJpb0s4LWwwZEFlMXlIeENNMTQ5T0FpMEFLZlJmejU1aEVJaWRMajNxOWw0YVJZc0w3NmlFWkVQbTcyN0prcGVYc1lvVw?oc=5",
+        "headline": "Hindustan Media Ventures Limited Announces Rs. 9.34 Crore Investment in KSKT Agromart Private Limited - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Fri, 20 Mar 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMHRibXc2d3c0RjF5b2ZySUt1TFN5VzRscjJXd0hPSTRNOVhjajV6T3FDUFZMTUlmY2VwZm5KN190SlpOcFh5NTFZMkFWRGRnUGZfY1gwVG5XNGtYUWxONUhFVE5EckhhUHBEV1gzZ01qczRLSWxiYnp0RDVBcGF0aFlVZnBZbEdIWDlWMEFaamN2X0pRTkdtVzZ4cVJqYld0ODRITVFUTnBrQVNxZUcybmtUNjh2M2FCOUlzQ3E4T0I4ZVgzbEk2UnZTLTVWRk9wTy1vUENOTmoxakIzU1gtRHhIelFJSWJuRGZVZnV3?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Hindustan Media Ventures posts 5% revenue growth in Q2 FY27 - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Fri, 13 Nov 2026 13:42:41 GMT",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFFmWWpQZ2d0TzlwM2J0NlJnY0tPeDV5Sm00UVZfc3JmMWhpV29fX09tWGN6akkwSE9CU2hIOVhFNWhHRzBrQ09aSExIWDB6YXZDRHRicFg5ck1BdGJ0MFVyWE9EalBWVndyV0lZWkRWUFpqdTUtVkl2XzcxSkNZUFdwMHBwM3A2ajFDMUVHRlFUc0ZlcHVMR0dtVTJtdHc3VDJvRWVucktYM3FmenhiLXZB?oc=5",
-        "sentiment": "positive",
+        "headline": "Hindustan Media Ventures says advertising drove print growth - Multibagg AI",
+        "source": "Multibagg AI",
+        "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFM0YnF2dzdpdWxLT1E5WTNfN2JFSGxGT3ZpcE10U0VNR1c4WlkyLUVZaUNremtUUlQtOHo0cWl0VDYzWVNVRkotR0RSTlhkc3VzQ0RseGJxZi1ETTM4X3AtRnhVRGRmRTMzZkswT2c4YXJqQld1WXRON05KZE44LVg0S1RvT3luYjlDanMwM0xMWjZORGhpd1gwempvT3BGalAtV3VsRXkxV0Y2Nnc?oc=5",
+        "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Hindustan Media Ventures HMVL Board Meeting Outcome November 2026 - Kalkine India",
-        "source": "Kalkine India",
-        "published": "Wed, 04 Nov 2026 07:39:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ2FsVDBuMkwzekkxY3NXMGRCTzZ1cXVXNjEtR0lzeDlybmVBN21NcDF4NmRjcFZLLXJ3TlY1UVFfMlBXbS1vZE1tc2U2aDZ2bTUtSnkweEJnNC14OEVDaVB5ekI2ZG1scnVzcTh0ZXczclhyQV9jUW9NZTVPLXc1dVMxXzN6bFFiUUR1WXFMN3dQTzNYZ3ctdEJxbVRhSTE4Rmh2YVRqZG9DNnRxOXRCRlU5ZVl0TmdtN0Nvam4wWFAwbms?oc=5",
+        "headline": "Hindustan Media Ventures\u2019 printing revenue rises 18% in Q4, invests Rs 21.6 crore in AasaanWill - Storyboard18",
+        "source": "Storyboard18",
+        "published": "Thu, 28 May 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUEowdklBRkVCOVpiX05Zd3ludVZ0VXlfdFhWN3k2YkZYR09xR3B2bkQ4V2xaMnR1RWRMMjc0c1hIMVBnMWc0Z09WS2w3S29hUk5mRzREN3pjUVAybXJOWDJCd3pHQ01NaVhqVnkydmpiZVc1WVFtQ290TzNwaDBSenl4WUxvb1JDUjM2dDl3UU53TUFBb2FMWnFjY1J6N1FCQVdsTTRuWG9jX3V5aGs0b045eDctUE1FNldDR0Q3SjdnYi1vbGU3eUd2b9IB0AFBVV95cUxQN1BrWl9GbWxhQUFMSjVZZjREcERncGR0ajFkWThva2Z6X1N6UTBLLTI1ZGpkREVaNjlwWXN5WHBDT0xjZXdPTWROT1l4OUZuRVBaQ1c5MFJLYUt5N2x6Mi1yUTVJZUlwa2NTb3dFeVhJMTBJUnZLYVNTcWx5dG85MzFMUTBjMGJJeExlYXYtUVlkaW14QjZXdmdYMVRYcERjcnlLbzJiOE8yV0gyUERwMVl2aEc3dy1WT0FWZmh5XzNfb016ei10NzBYNkZ2Umht?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -263,12 +263,21 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hindustan Media Ventures Shareholders Approve Sameer Singh's Appointment as Managing Director - scanx.trade",
+        "headline": "Hindustan Media Ventures Announces Closure of OTTplay Business Operations - scanx.trade",
         "source": "scanx.trade",
-        "published": "Thu, 05 Mar 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY1JaTzU4WmpMcm52M25vZFNXOWZLeFhkNDdSZ3Y0OUdUNVpYdWRHNmxPMzdsWm5yT2tCUEoyaFJ6TXpWMkdRV0NucmxadFRmUGs1Q0dzS2l4VFB1MEVjdERPZ2VkR0lyZUhlMTVrUG1Gd2RsNTVYY3VyaGlMM01HUzJjOWF5UXU3YmhXYVRzTF91M3Z4Rl9henNMdlNyUDR3YnEwZWdGbmZQQmcxV1d5cG5HYkVQbWlFWm9YVWs2aURPaTg5ck9kUnp5U2haSklyZ0twMUlCdmZOWDZOVExMSA?oc=5",
+        "published": "Thu, 26 Mar 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0x3SU9EbTY5Z2RHOVVRR0kwcno5c1ZWTElGWWJKWEFPV2pfZkg3YWgzMm5Qc3hySjF2QUpDOVQzVGhZS3lyWTJZbHBEb05TQ1R2ZFk4ZGl2eGJlNUw5LUNRVWVtNDdKUVVaY3hKa093N0xYcU9nT2kwb215eEVSN2Z0REx1NUlDcDlaQ25TbEhPczZXZDNrUzhCeXlRNnMyQjZxRVlpcEhsSGdvWC01QWZRWng4UWU3SWtadE44LUNrS3lsNW1RQVlB?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Novus Loyalty Limited plans 80.87% AutoPe stake for Rs 96.52 crore - Multibagg AI",
+        "source": "Multibagg AI",
+        "published": "Fri, 27 Nov 2026 14:52:16 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQclpqdHNyeDMyaWEtQ09LU2ZHZEtnRjgyTkRtdFNDdnhXal81V2pkSVliT1RXUHBTS0tfTDFGTVRCc3VqaTZFVGJ2VnMxMWRPRDZNQS1oV1Y0UnFOTzVQN3pxNTlpb0NYUHdEbzBiMnllQktOcVNvRll3OFdqOEdjZWRKQ1gyUFVPWEFqTUxLUkZRVzZiZFEwekVUTzRYNTlHZEJnRU9SY0VGZFE4cDhSR3ZtN2lFZFN4OWppTElTeXNubV9t?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
         "verification_status": "unverified"
       },
       {
@@ -281,10 +290,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "HMVL Q1 FY27 Earnings Call: Key Takeaways for Investors - Kalkine India",
-        "source": "Kalkine India",
-        "published": "Wed, 12 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdE5rbVh1Sy1sTVNNc2Y0T3h5eW4zUC1qZXZVcndzU0plVFFoUDJ3Q2s1Z0tfTTJQYy1OMy03ZktUQllyanJGOTJ5MTdWOExnLVdfNFlBMmF3RG85MWVfYTlQRWhzbWRWSXhENHhqQVN2MlVCanFsMHNoYjdpRkNJT3M1X3FCV2R5U0pNTkt0OWp1ZkM0Y192dFpuSVI2dF9YTVJZVjJuR29DMl85Q0Ztcl9Ld0V5T0N6QlNXUFJwUUwwYVo4OUJ5X1VXblRtQQ?oc=5",
+        "headline": "Alt DRX secures funding from Hindustan Media Ventures Limited in Pre Series A Round - VCCircle",
+        "source": "VCCircle",
+        "published": "Wed, 07 May 2025 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRGFxOW9VYlBBVnQ5dzEtelRGdWdIOGlvMkJ4WVFvYWtTdFY1ZkltTWl3WmdVQkxSMkEwZFlvMnYxTFgzbkowaFk4LU0tc1pXUGw1NURrQVpBX01IQXJHZnBuT2NqNjRIazhiZnVlWEdVZHdqTzNmR0Q1aWVRVU1Lb0RlMDdFSmZUSDB6OXExdWhPQk05Sm9CMVpsZGxDWHBlT0hoM3pWaC1ycTTSAbMBQVVfeXFMUHU4ZFpYb2VMb3NyWTNRZWVGS3djamxaUGxYR2lGUHQyRHpxZ0xvSER4Vlo4TnRCUWxNZEd3NUtBeGoyV29JM0tkX29Mc0ExNXdrXzZWUFJKcXd5RXJaekpRMk5Vb3VYbTdoSlF1bmtjYVA2c2xKYnFmaXNNRFVBZ3ZQMnVVYnVLeG5QSTJZS2M1N0o4Vnp2SnBBaVlaN1p5QTJyS0ZzRGpSaWplTXZQdzVOcEk?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -299,39 +308,201 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Hindustan Media Ventures Limited Announces Rs. 9.34 Crore Investment in KSKT Agromart Private Limited - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Fri, 20 Mar 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMHRibXc2d3c0RjF5b2ZySUt1TFN5VzRscjJXd0hPSTRNOVhjajV6T3FDUFZMTUlmY2VwZm5KN190SlpOcFh5NTFZMkFWRGRnUGZfY1gwVG5XNGtYUWxONUhFVE5EckhhUHBEV1gzZ01qczRLSWxiYnp0RDVBcGF0aFlVZnBZbEdIWDlWMEFaamN2X0pRTkdtVzZ4cVJqYld0ODRITVFUTnBrQVNxZUcybmtUNjh2M2FCOUlzQ3E4T0I4ZVgzbEk2UnZTLTVWRk9wTy1vUENOTmoxakIzU1gtRHhIelFJSWJuRGZVZnV3?oc=5",
+        "headline": "Hindustan Media Ventures Limited (HMVL.BO) Company Profile & Facts - Yahoo Finance - Yahoo! Finance Canada",
+        "source": "Yahoo! Finance Canada",
+        "published": "Sun, 11 Mar 2018 21:56:30 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UZUIzdjd5UnFpMjJHQmxsTVpmQ21GZUhGZThITDItOXZ1ZVBIdUI4QUlaMm0zYVFtSFNNR2RjNGRrZm9IdHpkakF0cGdQLU92VTg1UjIyX2VMMVVIb0tCag?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "HMVL FY26 PAT rises 44% to \u20b9153 crore, revenue stable - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Thu, 21 May 2026 15:08:40 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ29YQlJ4bDFDa2I5d2d2RHJHaWt0bHJEdTl5QldmRlNaR01Jc3hwQ284Y0hjVGdzNXVfZUpyTWtEUXFualByckVrUmgyaWRLWjRtMmN3SGlWX3RHb0ZaUEJPVHptNFdzNm5rdk5mTWhpRm5xRjJTQ2NTb21vU3JFNzNDNjEyTzh2LUtURFI4U1lGN0d4T3Ntd1l3ZW1IdDN3OGlZM0htSlA4ZGRrOF9F?oc=5",
+        "headline": "[Funding alert] B2B eCommerce portal Beldara raises $7.4M from Hindustan Media Ventures - YourStory.com",
+        "source": "YourStory.com",
+        "published": "Wed, 14 Apr 2021 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU05wV3FGc2Z1M1FfS29NbkU5VzBKbkg2cm9FX0dodnRIT00wYjdha0pabGxUTEZwdjhNNGlQanJaQnpueHBnMjJIa0dzSWd4ZWRKY0lla0ZveUMycGNuNk5qWjhabkxWcjJlSjFseVZSWlpCSVY5UUdRUU5McGE3c0hqd3BZbjc1Z2lTV3hVekM1aVQ3UEp2bmZCdFRNdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "HT Media\u2019s print ad revenue rises 15% to Rs 295 crore in Q1 FY27 - Social Samosa",
+        "source": "Social Samosa",
+        "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUXpodW9lVl9BLWRVTkNaOGc2bGRLWllxZk1Fb2E5QnF1TzBVYVVNYUdFSTI2T2gtRkozYnZaOTlueHZicXJtTkh4WC1WZlhRYmd3TjY3WkxIOEp4akZhaElHSnIyR01EdXlRT3pqOXlXNnJTcmJELWFXUkNlZ3NKSUs4YmFYTGV2clJjV3Q3OXJPQ0dMTVRkSzU1TDZRekdfdmMzRmI2MlBMWHZnMzdsTWUxTdIBswFBVV95cUxQUXpodW9lVl9BLWRVTkNaOGc2bGRLWllxZk1Fb2E5QnF1TzBVYVVNYUdFSTI2T2gtRkozYnZaOTlueHZicXJtTkh4WC1WZlhRYmd3TjY3WkxIOEp4akZhaElHSnIyR01EdXlRT3pqOXlXNnJTcmJELWFXUkNlZ3NKSUs4YmFYTGV2clJjV3Q3OXJPQ0dMTVRkSzU1TDZRekdfdmMzRmI2MlBMWHZnMzdsTWUxTQ?oc=5",
         "sentiment": "neutral",
         "relevance": "low",
         "verification_status": "unverified"
       },
       {
-        "headline": "JAGRAN Stock Price and Chart \u2014 NSE:JAGRAN - TradingView",
+        "headline": "Top Metaverse Stocks in India: What Promise Do They Hold? - INDmoney",
+        "source": "INDmoney",
+        "published": "Tue, 19 Dec 2023 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OV2F1QzFzYUZpQ3ZHdWx3T202TVk0bkJTb0VyUUJ4QmJQTVBURUU2cjBpV21CSjhoeEtkV19NLXVFanE1VW5EQkVneFFYSld3WVY3SnR6TktNMmdhOHI5UV9HZ00zTm9NaXY2c3J6T1g1QVd4UWc?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Atlanture Sports Secures Funding from Hindustan Media Ventures Limited, Fuelling Growth in Real Kabaddi League, facilitated by its strategic investment arm \u2013 HT AdVentures - VCCircle",
+        "source": "VCCircle",
+        "published": "Tue, 06 May 2025 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZE5YM1UxaWk0WF94RWM2S2N2bVlXUS1ldVNFUjdMUVlCc29RTFY0eXl5bWhoZ0RPbUpUMTR4VXIxMHY1OUFvZHp4WjVpanowNjZmRWd5N05yMUVaajN3TVhJOWtoamtKUFJfbDZfV0Yzd0l5Z285YktMMk1fSG01WnFNSzFIWS1CVk5Sd015dks1SmpuWGZuV2R5Z2xSZFhsTWJiTy1NdG9kbGRsODRyM2JlUTllMWZwajdXTjVnem5YX1VNa2Y3TE5yZHlXZWppR3I2OE1aRy1FRG1MRVhZM0pMb1AwdXd2TnNPRGtmUDIteHEtYXV1eE9TVmxpR19HQk9FbTBBVUJnUDFTY3V6U09qbHZqWEl0LWIw0gGjAkFVX3lxTE1NblJuN0VGVGpCcnBISWtHVnVjd2JiWlpiM1NnejhrTnZ2Y1d6UnlZa256MFpRalNEN0QwVDJJVkhWRG9LaUFHZUM1V0hEdzdNSXZkYnpucDAtbW9ZMFN1dHhzMXEtNGpsRHBWOUV2R2FjdUdhWGNYTzZfRUF0MHRyQmc1VWNOZVJ4MzRrU2tXVGZFN09mdldMRE9wM2g2SEJSVXd4azA4S21vaXIwd1NDUmpMTnpPdDcxY0U2YkhiU3VSbS1PQS1WZS1XMkVyc2FBRnlYVnNmZjBEQ1ZlbE5hQWRYQWFtUk9rT01JNnZaVXlyQ0tFMkVPWWtyeXNnX2VlYnhRbk5CT1FYMVNvdTlqMmdBQUhRMzNXbjBhV3dMeGk2QQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hindustan Media Ventures Limited (HMVL.BO) company profile and facts - Yahoo Finance UK",
+        "source": "Yahoo Finance UK",
+        "published": "Sun, 11 Mar 2018 21:50:57 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaN3dDazAySVBpNjJhd0s0VV9lMUtzTmJJcUxMVGt4ejIydGtVUWJRQWZsTUg0SGdUc281ZTc4UUpnYmpSZFNzcWNjaDlDTlhEUEtXRHRxRTY5WkVyaHVrQg?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Prorata Secures Undisclosed Strategic Investment from Hindustan Media Ventures Limited, Propelling India\u2019s First Fractional Car Ownership Platform to New Heights - VCCircle",
+        "source": "VCCircle",
+        "published": "Fri, 20 Dec 2024 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOHhLVFdUdUt0Z1ZjckRSS1JiZ2tEQzJucEdFTVNIWXYyclcyWF9Sa2t3Vlh2bC1HV3BTVWJ3QzJjX1B3MGtkTl9RLUtpMk55TjVCMzl6RFQ3OW8zRFdtdlNuQVZ3NEd4MU9rZjNkdEp0MHpLOXRnd1FPRUEtdHhoUWc0aXJ1cmdqUUYwRmRRSGxqa1pIY2YtNXVrNUlQQkIxM3lHUmpYSVBYVndQa0EwSjVOaFlfNHl4dXVEbUd5MmtYSlZVWDNhVmJ1R2FTTXhDYTZnaWxqODZfdGg3MnkxeGxYUGNYN1pGcmxMaXpZR3g2aTRBaW84LU5Sbmw2Q2QzZTMtRk9QSVQ1cWxySTJ5OTJ30gGaAkFVX3lxTE5Sb2dfel8yU0ViRXpuMy1rdjZoY2dtbjl4ZlF1YUg2U2ZLbVNhUHRFN0prVFAtNHpQcmE0RFhsWjh2V0Nsa2V2TzZDSUFpSGp4Q1dPaWRCX2daSkJuVGxTcmFtUUlTZzJYaHJNdG5PNF94N1lMVmViQzFLVm9FRWxHYVhOb3MtRjdadlhhRl9CNE5nRncySk92UHNoU0JPZmVtWWxsMWtGQWJRNXdSeXA0aTRvY050RGN4aGlFX3JGM21oUWcxeUNkbXhkM3BVNzdUbUdYUjFMcy1PY3NacjN2WUVUbUdadVllRnRvcktYakxRc3Q2U2FtTXZEdkhhQ0d4LU9kZjREUzRha0tlRldOdkZEM3pzOHJSUQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hindustan Media Ventures Limited, via its strategic investment arm \u2013 HT AdVentures, invests Rs. 7.7 Cr in VIR Mobility Private Limited to drive Electric Mobility Innovation - VCCircle",
+        "source": "VCCircle",
+        "published": "Tue, 26 Aug 2025 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNd09FcnNwLUFvSVIwaWNYRURkTUoxb1JlcE5tYjQ4NnRfSFRDUWFRN01yaFduaHlUSlBURG4wYmM4TmQwTk9MX2pEZVBzYkhKYlZMX05oQ1JsbzYxUnpqUjl4LTFoUVdxYjJJcTNoSHVLUllsOWZ0UWstVVl3QV84U2VhQkJ4VXRFazJDUFRTU3prNXdVMmJNcU1qX3dLTVVXcm1mRTE3Z1E1b2tJQTVFVkk5TzVWV1FRVzdTdFRPUC1haUtIWk9WQmRpUzhJUlVwT1dEVGdMN0NoSFVYMWpuYkpqVTdhWlBscWJ2VzZUc3U4dkhJZzR6Vks3ZWo2MjR00gGIAkFVX3lxTE5FMmpGQWgtX3A2anRGVndzbkZ3YmNQT2JZb3FvTVM1YmlMQml3X2wwcVdJQV96YjcxdTM5U1hHTU9DbWxqUnFhN3I4d2hNRktTT2d6VlRyeGJfY1g4NllkTnUxY0k4NXJLOUl5UWppMGZLblA3TU5rWFhlMVpBOV9LSEhuWUllQ2ljT25RQU04OFdmX1RFZk1hWE1LSGNHdXNRWWUydk5MZTd5OGtIZE5RRVdHT18zdXR3ZjVUek5XQzc0N2t5RF9lS1hEMnp4SmFfUkFyWXFtZElJYmRicjFxeHJJZVczSy1tbUNEOU1FTUl4ZjlmN0dCMWxZdDROZktEVVlCNXExXw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "MPS Limited (MPSLTD.BO) stock price, news, quote and history - Yahoo Finance Singapore",
+        "source": "Yahoo Finance Singapore",
+        "published": "Sat, 08 Jul 2017 07:34:41 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZWVRMZ3VLMWphazFCTXBETVJnYk4zSVpUbG91VzZTX2ZvSU1kZklTaU5iTHBZTTlHeTBaVWdTeUFNR2xOUUxZZEZtRklWNkh3WUowWmdZWU4?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "HT Media returns to Q2 profit as continuing earnings double - Multibagg AI",
+        "source": "Multibagg AI",
+        "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1p5LUU3QVVHWU0ydlY2eFVwVTNRdHZiWGlsa0YtQWlnaUhmRkN6QXpnSmN6d3lMcVplUktiUFBWRjNyWm1oMjAtcm1rakpNMVYtSmZ2VGV5dXVXVG4xSGtVa2FHR2RKLS1GNFVSNnBRY3dPbjlWUXlHNVNZV0ZlYk9hZEpvZmRMRWhtb0F5dWNORE1KNGlXc3BBZEFQRjVJbHQtZDNUcklGTTYzb0E?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Novus Loyalty to acquire 80.87% stake in AutoPe Payment Solutions for \u20b996.52 crore - https://smallcapspotlight.in/",
+        "source": "https://smallcapspotlight.in/",
+        "published": "Thu, 03 Dec 2026 05:46:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSUw3MHFfTVhhRGE1VGxMaEJMNVgzWE95TDVROUpibG5yY1JwYXRlWUlOWjdCMzhyZ1lLczdxUHlkSC1NVk1TR09rTk8wQlZ5c211TUlzRW9KR3NqZUdYQ3VSckdJM2hDazNCckE3WV9DaVVEczY5c2dBQV9GSHN3OGU1SldMQmdVRnRiajFLVUJvQmdxcm5zV1lKTTdUX1lPZVNrV1g2SFZ6YnBFdEZMeUhPTEduaXVvdzJfUWJ5bjVHdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "DBCORP Stock Price and Chart \u2014 NSE:DBCORP - TradingView",
         "source": "TradingView",
-        "published": "Fri, 11 Aug 2017 21:16:58 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FcUFUcnNjYTdtRTJ6NUNTbTBWWXBSdmRJY2VQaHhNNGI4NXRWM2E5NjhyRWJnVXV3Q1BIS0JWQjlWbTJzcHFhTlhzV2RaNVRESGhnbUJydGR2TGc?oc=5",
+        "published": "Sun, 30 Jul 2017 19:04:30 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FTUN4Zmdxd2p3YW9kSkJtWHZaREJBSVBDaUJhcXlJdVFMWFdRNVJRQTZZaHZydVJwVFZyTllUejdfZDJDeWIzb084ZUxySzF5ZnZQYWZ6cXNzakk?oc=5",
         "sentiment": "neutral",
         "relevance": "low",
         "verification_status": "unverified"
       },
       {
-        "headline": "Hindustan Media Ventures Announces Closure of OTTplay Business Operations - scanx.trade",
-        "source": "scanx.trade",
+        "headline": "HMVL to halt new OTTplay subscriptions from March 31 amid profitability concerns - Exchange4Media",
+        "source": "Exchange4Media",
         "published": "Thu, 26 Mar 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa0x3SU9EbTY5Z2RHOVVRR0kwcno5c1ZWTElGWWJKWEFPV2pfZkg3YWgzMm5Qc3hySjF2QUpDOVQzVGhZS3lyWTJZbHBEb05TQ1R2ZFk4ZGl2eGJlNUw5LUNRVWVtNDdKUVVaY3hKa093N0xYcU9nT2kwb215eEVSN2Z0REx1NUlDcDlaQ25TbEhPczZXZDNrUzhCeXlRNnMyQjZxRVlpcEhsSGdvWC01QWZRWng4UWU3SWtadE44LUNrS3lsNW1RQVlB?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcTBPWmJhZVBvbVpKSTdSSGRVM1V6QlZaSi1jNkhKRV8tclNHNzlOT1pPZkItZ1dVai1CX296UGJFQWlteV9VNXRlLVpCdThfOVpENy1TelpQUWt6QUZCYkthaV9LYkZfYzNGeEZlWW1Sc3FtVlhpUkg0Vkt0ZkFCRUZBQzA4SDAxejdoekV1R3g1NXJIT0kwVGhsSnA1cHVSWVZsTTdSSkdTUTJIWHpxVWFiY1NGTHhjcUI5UFlleDBKZXI1M0xpMzFFQ05TdW1nVkE?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hindustan Media Ventures y-o-y PAT up 23%; ad & circulation revenue grows - Indian Television Dot Com",
+        "source": "Indian Television Dot Com",
+        "published": "Fri, 17 Jul 2015 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ21uU3l6ZzB3UHZ5blVWQ0hfZzVuQVZfcU1CdHBEcVpwX0lvTXdXWTlzTnNJd2NUSmtRQ053aFQ0dVB4UFNFZGFjcHNGLXFOUEV5d1VHT01obGJiN0s2U185YUI2T2pfY1JHclF5dzd6SzBxUHpOX0hyZkJDQzI3bTdSOXJMWGhvREdXSWZCY1NBNGtLTUpsMmNHZnRmSm5mbG9zMGFSazk3Zzh2QlgxVHF3dG04TWU0?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Novus Loyalty to acquire 80.87% stake in AutoPe for \u20b996.52 crore - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Fri, 27 Nov 2026 16:08:01 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT2cwY3dic2tGSEpzN3FjQlRsaHFrMUNKMjkwdEZoNnNjSk9ldi02VEhZbFh3Z01HQ3I5NmFWdDRTQUJtcUcwQlNmYkNwZi13NGxzNE5mdFFHaU96QmlfbVd3N0NUdFZzd0V3U3A0cXdXUDR6dklsaF8wa2N1N1V2X203OFJFS3BjTno4ZXJOM09wb3FiaXJWLWloMHZTVFNIMjdybW9JbDlPbHVCNXc?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Jagran Prakashan Limited (JAGRAN.NS) stock price, news, quote and history - Yahoo Finance Australia",
+        "source": "Yahoo Finance Australia",
+        "published": "Mon, 21 Aug 2017 20:25:36 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OLU05QzNjeWREc29jLWM2UzJYMGU4TEMzS1ZWX0Z3VjlIMGxtWWZUelRWUjJZal80bm9rdFl3ZEh3dkp1cDNnMzFKVksxMXBTSVYtMjA0eWY?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "SANDESH Stock Price and Chart \u2014 NSE:SANDESH - TradingView",
+        "source": "TradingView",
+        "published": "Fri, 28 Jul 2017 03:25:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FQjQ4Q2N4RnludElmSVJMTHg0WE9LMktSVmZERktUR1FMTjlwNTk2aUhENHJSV2RTbWZYUndHUmxZbi1sVEc3NkczaTduMjNTaGdsRUJhZEY1ZGdo?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Hindustan Media Ventures launches 'Hindustan' in Aligarh! - Adgully",
+        "source": "Adgully",
+        "published": "Mon, 12 Dec 2011 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVlaU2lZYjhPN1d3YUtpa0djakhERVRjWXZBQlpQdmp1M2NXYm13Y3pPZzdrODVwWldVSVJid3hqNXY3WXBadjBJSmYzTzBaZFp2Z2x0ZThieHh4djhhSXlkWnVjbnU0WWpPSXpqYTVLX1A1ZFE2d2pXaDdHdFE5bnA5bXAtdVZNa2RQQXhsd19jczg?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "RDX director to team up with Prithviraj Sukumaran next? Nahas Hidayath shares an update | Exclusive - OTTPlay",
+        "source": "OTTPlay",
+        "published": "Thu, 04 Apr 2024 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc1pKa3MxbzNPb2VOVEVpOEd2X0tCbTFtMEM2aGJoWnBwNnZ1dUcyUXJKRjdUSGR1OEZIdHRxcURqSi1TaWUyTHR3U2pTRTM2TEQzTTNGeUhmaHlkNzNaVThpZEJrV1Y1R0hGQnBLbHdfbDFJQ2pjYTg0bFFiSG44Wk90RGlDdDRVN3B1Wi1uRzhzYkU0X3RQakxLRS00dW4yS0FFX1JhcXYxZm1zWFNCWHlydmRja2pFQlkyeTFEdUU3UHVQOWVISzBNTkM4RDlUYzlnNEVR0gHbAUFVX3lxTFB3cy00T2FkeFVFQnY4c3R4U2FoNXV2WW92Y2JXTUJrWHRBRTcyekJRb216SW5FeVBGRW11aThmd3QzaUdxX21HaDdrbDdETG52NXAzOUxDcDlVbExMMDFqY0sxVGo5elNMYjRGNmVBRko3dnNVOTR6eFZMYnB4VG9VUFpBWnhXLU9YT2ZuMmY0UWFNckdibjlEajRaQ2thalg1QzVjdWYtZURUbkVIRk1xcHY5ZjR1NllUSl9icHB1Y1hhY1p2Y3ZqeERTVE9KSnVDY2dVc1hCeTBKSQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Citadel: Honey Bunny - Raj & DK to share an exciting update of Samantha Ruth Prabhu and Varun Dhawan\u2019s show on THIS date - OTTPlay",
+        "source": "OTTPlay",
+        "published": "Thu, 25 Jul 2024 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNm9PcUxXU25CdWFqMEUzOS1XeTRBRFVYaUJBamlsM2IzRTRONTBtdjVlc0hUbUF0WmlpNTF5OEtPTFJQaXJDUzlWZHB4LUQ1SG5VdmZ5NFg4VFJwemdPVGItcFVfTHpSYUV1SXFldWlzdFpkWWZRdjJzMkxsUW1SWGNBTlNfLWptLVpwSFdPeVBwYXJJaG41Y20tZWJYTGNrVV9KdVdzUjNXMkZ3RlHSAbMBQVVfeXFMT3gza2N1R3VhVzhJcW90b1VXWUNyMkRNc1lsV1NiLUYweHFoZnBrRkNJLWd4a1ZwYktXZnlGMlBVYU9YcmQtSllBYkFkNDZqVENlZURQT29oMlBTR3JiaHdEaGZhOUpMTWhuVVZDX19iSDU5Y1NaelI4bUtuUTlxMGl1OFljeTlNa3FSV3pJYkI1bHA2enVFWjR6cm9NcURuLWtrM0VkWE1yMGxnbEZBNE5kQ3c?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Shraddha Kapoor wants to share screen space with father Shakti Kapoor: There\u2019s so much to learn from him - OTTPlay",
+        "source": "OTTPlay",
+        "published": "Thu, 21 Apr 2022 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaUlmalRySHZnT1NvSjZTYlNhX19IVmZCdFFvQmM3T3dmRmt4MVJKM01pY1Y4TzQ2QzRsb2h1MkE5cldDV1lmRFUxNDNmSDZ6WWVpT3AtbWY3a1drWHc2bHJIbHlmMkktelZYaUJyV09TNjhDX0M1WUdwZW0yOExJcEZiTnZLTXRrRHMxLXpHaExDVFZYdEtjcy1jcDNnY2dFRGVOdE1aU3NoWlZCb3ByZzU3TFZIU2ZMTmFIM2xFdF9NcWdZMW9uMlV3NmVKa2RoRTBYdElVbUxBTlBMVVHSAeMBQVVfeXFMTUNtbXprQ3VySEJBVWxBaWdvczhPbXRPME1WdkpqTjQxQkx4eW5sUnUwVG9Ra0tUOVhXYk44U3Y4aTFxbXdyOVZrRkV0OThuNlNkX2Z2N3FUdk9EWTRrNFdYYXhpckV6TzRQeDllaGlyUUtOWThpQnd5Ukh4OGVYZjZMYW5WMl8tR0pzUWROY1Zsc3ZUWUd3YWNOUWlHQlM4bjkxMExWX0ItSnZmWXVuOWlreXp5RFNoS25tQzhTOEJyYzhGWDEtU2NBaGM5RE5ON3RWVDl2UU9pZ1RHeWlYN1FuMWs?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Elnaaz Norouzi bags Emmy nominated Tehran season 2, to share screen space with Glenn Close - OTTPlay",
+        "source": "OTTPlay",
+        "published": "Mon, 04 Oct 2021 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOHBKVlhKYy1ScHRBekpMaTkxcktIZ0h3Zm5MLTZ1OFRlVjhxdU83UUpYTFdwT1hWNVFCcExsSWdwdkdsajN5ZDUtVUUtdGZPYkw1V3pPeWQzZjhid2tnSEZBSHR5eW1PVmJpMjJKTU5WT3ktSTFtVlFBLTNuS2xaU0JhTUtndmdpREhFTU11QWRXZFcyUW82dlA4MjZtV0Rmc0UtTlNvdFBkYmV1UnBCd2tfQUlmRVNZT2dnRy1TZjR6N1hNRDVSb0tQdkLSAdIBQVVfeXFMTkkyRS1NaTk5NXRJRy1Ra04tZHVKck1QdV9FWk9mNkJiX3hsYktwWHU5U3BlVjlpMlNIdEdUUEFGbnI1Zmc5TlZqbnJRaXJkRUR2X2V4U2NYMEtUVGlMSVJSUkMwNHhJa2dhSTk3QVZBNDhxMC1UdzIyT1FLOXBxdDZxM1RSZExMeUxVOFVnVHpDUEFBYkhieWJsSl90Mk5rdWY0eHVtOUVZbE1CZnU2ZjFRVzBPUW1KX0ZGakdWZ25QTTA0TTF6bXJfS0JVcF9zZzBR?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
         "verification_status": "unverified"
       },
       {
@@ -344,6 +515,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Hindustan Media Ventures Ltd to invest Rs. 35.02 crores in Newsreach - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Fri, 25 Aug 2023 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLXZ3SjA1NXNXcWFfQTd1TVIwbmhELTJWOUI0QnFBRkVaMUd3Zjk5SVBrV3NOb1BYU3hnRzE0aDhZOVc0Q1pDZmJYUERJdjVleE15Y1Rld0VkcEZDOUxnc1QyMWJBSmZmbWZZR19rd3NOVXhxQk1MeHZ3Vk5oY3pBRHAxaHlVRnFWSXZaWmhMVGdyYTZYcXdBWFZmTkxldVB1OGFkOTBWaDI2OTQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "BankBazaar Secures Investment from Hindustan Media Ventures Limited for Growth. - Livemint",
         "source": "Livemint",
         "published": "Tue, 18 Nov 2025 08:00:00 GMT",
@@ -351,10 +531,37 @@
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
+      },
+      {
+        "headline": "Skill tech startup, Expertrons receives funding from Hindustan Media Ventures Ltd - Livemint",
+        "source": "Livemint",
+        "published": "Mon, 07 Aug 2023 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN3VwX3UyZUFyVlZ0TGxnLUFlN0xxR1RzYVVId29YSnY3T0t4cHd5TU16MC11c2pwWnZpZFR1N3JJQ1VCYmloX084TU9Jd1Z4RVZlcGxzVm9HRXI4MkVqNTZHYTh1S29iOEdZNDNVVzExXzJzOEVOUDNZVnVnZk9UY3piZGgxcURvM2QwdC1ja3ZjQ2k1TXJjVVhEYldLM2h2NEJwdE9JYjhleTdyQ0RGMWtHQUstby1lZnp0VWRWSmd2SExiZ3dFTzFWdUFhM2R0dXE4cXl3d3BvcXV5UTR3TUJndXIzVVR6MG9v0gHwAUFVX3lxTE9xYjhOQ1hYOXUtaEFWMHR3TTZtUWpHQzhIS0lqcUQybmhnOVhtLW9MXzFrSEplRjJHLWs1ODNEcXdkN2dfWlh4S0w4YmNtN2xyeERDdTRSa01KTFdhY285dzBaOTFISnUxRnlfd3ZBeEEwWW5sU29fNHFOdHA3RVhteFpNbWR1ZC1NbFZnNldzNEJUVm1Gb2NpZWxhWElLZGIwbk9lVXNWREwtQ1BQSXZKTFRHa0dHVk5iU3JENjBFTzNncXRic1VQcXJGX2Q4V3hIWG1qV3dnN2g4UG1nZUNHTEJOczZoYmF1TGdPdUw4aw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "ZeboLive signs ad-for-equity partnership with Hindustan Media Ventures - Livemint",
+        "source": "Livemint",
+        "published": "Wed, 20 Jul 2022 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOejFLOFF5dE4zc1lFWEVSSUVuOE15aWlLNno3d3lUQzlQck5UNkNMN0FhaVZnYXZTamRDOWt6bUxycDRoV1ZMbDNZczVTXzZxMVVvSkYyWmZ6blF0NENrM3dwcEo4TU11UjRRQ2FaYVJhOHd2bWlKZFFNTXZsaU1UZnhFRGtQbl9JdlJhUnJFZXR4MzczdDA3TVlYTDNrSkIyLXlEMVdjNUNrN0pCTjBydHlyTDdxWnJnS0lYYTJiOGVSb1oybHVlYS130gHPAUFVX3lxTE4wSnNXbFNkOVZZWGRIYzVITDllS0pCQWFGRXhTbkE4UnJoQ2dKLVNJc01adzlQNFlZX1RzYkhKM0NuOExkRG5CQkN5clJDa21uakhiVGgzUjMxUUQ3cnBjMXZ6QjZjVGtGcm9vVnFVbG1ENjdyU010cFlvdmx3SWxJcjJranF3bndvUkpld1hHRzRFcjI0dW9sZG9HYkRzMVljeFlOdkJnczBBSHhHNkpGdnNnMzJSQXd5dDN4QXpCOXliS05icUVWV0hZdG1xOA?oc=5",
+        "sentiment": "positive",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Media Giant Hindustan Times Group Bets \u20b916 Crore (USD 2M) on BrickCircle to Capture India\u2019s $60Bn SM REIT Opportunity - Livemint",
+        "source": "Livemint",
+        "published": "Fri, 10 Apr 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdmlHR0l3cEZ2czZPenFnc195VlZTN0JjT0paQnVZNUxMVm1hbTg0WGdpZHphUG1GT2Z6NHdFSGtTeUtzRXU5ZjJaUm9vY2doZnpoT25GRE5sR1RyeTcxZXNQTXN3VVFBLTFqNjNXWTdGcFZTWGFHU3MwcjhGSmRVWEZ3LTQtR015eExNMl92aEI2a1RablhraXpwRS1kbm9ZcUhsbjU0Uy1Rc0hIa0N2UFdxYzYxb3FBcHlsQ2NNNW05OHZ0NURqbzU3bEdTWjdmLV92UFVnTGMtZUZkdjItZEtMWFF5WXlVbU40UGpBM3ZvTWhCZ3hR?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
       }
     ],
-    "stored_new": 16,
-    "duplicates_skipped": 0,
+    "stored_new": 39,
+    "duplicates_skipped": 1,
     "note": "headlines are unverified signals, not confirmed financial evidence",
     "_run_id": 1119
   },
@@ -364,10 +571,10 @@
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 5.4% of price (>4%)",
+        "evidence": "ATR 5.8% of price (>4%)",
         "source": "computed",
-        "date": "2026-11-27",
-        "detected_at": "2026-11-27 21:54:52.089337+00:00"
+        "date": "2026-12-12",
+        "detected_at": "2026-12-12 06:24:50.037022+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -379,47 +586,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.053724533176818766,
+    "atr_pct_of_price": 0.05848481390468492,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1118
   },
-  "9_fundamental_score": 52.5,
-  "10_technical_score": 61.0,
+  "9_fundamental_score": 51.0,
+  "10_technical_score": 57.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 58.4,
+    "score": 55.2,
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 65.49203615277423,
-      "macd_histogram": 1.0297822489093762,
+      "rsi_14": 56.23373201569379,
+      "macd_histogram": -0.6455352089427357,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
-      "low": 72.0,
-      "high": 74.64,
+      "low": 78.0,
+      "high": 80.84,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 61.45
+    "invalidation_level": 66.66
   },
   "13_long_term_assessment": {
-    "score": 55.0,
+    "score": 52.8,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 81.00067364286714,
+      "ema_200_daily": 82.63919960960318,
       "price_vs_ema_200": "above"
     },
     "business_classification": "weak"
   },
-  "14_investment_thesis": "Hindustan Media Ventures Limited (HMVL) is classified as a 'weak' business with a bullish technical trend. Balanced research score 56.8/100 (fundamental 52.5, technical 61.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 3.1% (<8%): weak returns on equity.",
+  "14_investment_thesis": "Hindustan Media Ventures Limited (HMVL) is classified as a 'weak' business with a bullish technical trend. Balanced research score 54.0/100 (fundamental 51.0, technical 57.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 3.1% (<8%): weak returns on equity.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 61.45 (2x ATR under support)",
+    "Daily close below invalidation level 66.66 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -452,14 +659,14 @@
     "attractive_valuation"
   ],
   "combined_scores": {
-    "long_term": 55.0,
-    "short_term": 58.4,
-    "balanced": 56.8,
+    "long_term": 52.8,
+    "short_term": 55.2,
+    "balanced": 54.0,
     "risk_score_higher_is_worse": 10
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-11-28 03:24 IST",
+    "generated_at": "2026-12-12 11:54 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-27 03:35 IST"
   }
