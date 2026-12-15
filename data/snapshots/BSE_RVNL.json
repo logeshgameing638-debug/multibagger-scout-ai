@@ -1,7 +1,7 @@
 {
   "symbol": "RVNL",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:51 IST",
+  "updated_at": "2026-12-15 15:56 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Rail Vikas Nigam Limited",
   "scores": {
     "fundamental": 23.0,
-    "technical": 33.0,
+    "technical": 24.0,
     "data_confidence": 72.0,
     "risk": 30.0,
-    "long_term": 26.0,
-    "short_term": 30.0,
-    "balanced": 28.0
+    "long_term": 23.3,
+    "short_term": 23.7,
+    "balanced": 23.5
   },
   "classification": "high_risk",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 42.5 (no industry benchmark): value 42.5 below all bands"
+          "P/E 41.7 (no industry benchmark): value 41.7 below all bands"
         ]
       },
       "industry_growth": {
@@ -100,18 +100,18 @@
         ]
       },
       "momentum": {
-        "points": 4.0,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 47: 4/7 (value 46.6 vs threshold 45)",
+          "RSI 41: 0.0/7 (value 41.2 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 5,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.784 vs threshold 0.7"
+          "relative volume: value 0.572 below all bands"
         ]
       },
       "price_structure": {
@@ -132,7 +132,7 @@
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1232 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1233 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -205,11 +205,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 46.623631759216956,
+    "rsi_14": 41.1512278816416,
     "breakout": false,
     "breakdown": false,
     "support": 178.0,
-    "resistance": 220.25,
+    "resistance": 199.60000610351562,
     "trend": "bearish"
   }
 }

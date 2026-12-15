@@ -1,7 +1,7 @@
 {
   "symbol": "SNXT50BEES",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:53 IST",
+  "updated_at": "2026-12-15 15:57 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "failed",
@@ -15,12 +15,12 @@
   "name": "Nippon Mutual Funds - Nippon India ETF S&P BSE Sensex Next 50",
   "scores": {
     "fundamental": 0.0,
-    "technical": 62.0,
+    "technical": 57.0,
     "data_confidence": 52.0,
     "risk": 0.0,
-    "long_term": 18.6,
-    "short_term": 43.4,
-    "balanced": 31.0
+    "long_term": 17.1,
+    "short_term": 39.9,
+    "balanced": 28.5
   },
   "classification": "neutral",
   "explanation": {
@@ -103,15 +103,15 @@
         "points": 7.0,
         "max": 15,
         "detail": [
-          "RSI 60: 7/7 (value 59.7 vs threshold 55)",
+          "RSI 57: 7/7 (value 57.4 vs threshold 55)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 10,
+        "points": 5,
         "max": 15,
         "detail": [
-          "relative volume: value 1.05 vs threshold 1"
+          "relative volume: value 0.828 vs threshold 0.7"
         ]
       },
       "price_structure": {
@@ -125,14 +125,14 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (57% of range)"
+          "price mid-range between S/R (53% of range)"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -204,7 +204,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 59.7398821051929,
+    "rsi_14": 57.38799936086226,
     "breakout": false,
     "breakdown": false,
     "support": 89.43000030517578,

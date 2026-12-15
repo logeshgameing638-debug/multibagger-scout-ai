@@ -1,7 +1,7 @@
 {
   "symbol": "AARTECH",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:51 IST",
+  "updated_at": "2026-12-15 15:55 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -73,7 +73,7 @@
         "points": 3,
         "max": 10,
         "detail": [
-          "P/E 35.0 (no industry benchmark): value 35 vs threshold 40"
+          "P/E 35.9 (no industry benchmark): value 35.9 vs threshold 40"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 12.0,
         "max": 15,
         "detail": [
-          "RSI 49: 4/7 (value 48.8 vs threshold 45)",
+          "RSI 48: 4/7 (value 48.1 vs threshold 45)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.534 below all bands"
+          "relative volume: value 0.658 below all bands"
         ]
       },
       "price_structure": {
@@ -125,14 +125,14 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (66% of range)"
+          "price mid-range between S/R (63% of range)"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1232 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1233 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -206,7 +206,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 48.753385286495885,
+    "rsi_14": 48.10829330991406,
     "breakout": false,
     "breakdown": false,
     "support": 34.52000045776367,

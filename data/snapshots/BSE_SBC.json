@@ -1,7 +1,7 @@
 {
   "symbol": "SBC",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:53 IST",
+  "updated_at": "2026-12-15 15:57 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,14 +15,14 @@
   "name": "SBC Exports Limited",
   "scores": {
     "fundamental": 31.0,
-    "technical": 61.0,
+    "technical": 70.0,
     "data_confidence": 72.0,
     "risk": 85.0,
-    "long_term": 40.0,
-    "short_term": 52.0,
-    "balanced": 46.0
+    "long_term": 42.7,
+    "short_term": 58.3,
+    "balanced": 50.5
   },
-  "classification": "high_risk",
+  "classification": "high_risk,strong_technical_trend",
   "explanation": {
     "fundamental": {
       "growth": {
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 88.8 (no industry benchmark): value 88.8 below all bands"
+          "P/E 95.8 (no industry benchmark): value 95.8 below all bands"
         ]
       },
       "industry_growth": {
@@ -103,15 +103,15 @@
         "points": 15.0,
         "max": 15,
         "detail": [
-          "RSI 75: 7/7 (value 74.6 vs threshold 55)",
+          "RSI 85: 7/7 (value 85.3 vs threshold 55)",
           "MACD histogram positive: 8.0/8"
         ]
       },
       "volume": {
-        "points": 5,
+        "points": 10,
         "max": 15,
         "detail": [
-          "relative volume: value 0.978 vs threshold 0.7"
+          "relative volume: value 1.22 vs threshold 1"
         ]
       },
       "price_structure": {
@@ -122,17 +122,17 @@
         ]
       },
       "support_resistance": {
-        "points": 6,
+        "points": 10,
         "max": 10,
         "detail": [
-          "near resistance: reduced reward/risk"
+          "price mid-range between S/R (48% of range)"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1233 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1234 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -198,7 +198,8 @@
       ]
     },
     "labels": [
-      "high_risk"
+      "high_risk",
+      "strong_technical_trend"
     ],
     "weights": {
       "long_term": "0.7F+0.3T",
@@ -207,11 +208,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 74.63827863651386,
+    "rsi_14": 85.25031957245713,
     "breakout": false,
     "breakdown": false,
     "support": 67.08000183105469,
-    "resistance": 75.69999694824219,
+    "resistance": 96.7300033569336,
     "trend": "bullish"
   }
 }

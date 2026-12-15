@@ -1,7 +1,7 @@
 {
   "symbol": "KRANTI",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:50 IST",
+  "updated_at": "2026-12-15 15:55 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Kranti Industries Limited",
   "scores": {
     "fundamental": 22.0,
-    "technical": 44.0,
+    "technical": 48.0,
     "data_confidence": 72.0,
     "risk": 40.0,
-    "long_term": 28.6,
-    "short_term": 37.4,
-    "balanced": 33.0
+    "long_term": 29.8,
+    "short_term": 40.2,
+    "balanced": 35.0
   },
   "classification": "high_risk",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 61.2 (no industry benchmark): value 61.2 below all bands"
+          "P/E 61.9 (no industry benchmark): value 61.9 below all bands"
         ]
       },
       "industry_growth": {
@@ -100,10 +100,10 @@
         ]
       },
       "momentum": {
-        "points": 12.0,
+        "points": 15.0,
         "max": 15,
         "detail": [
-          "RSI 53: 4/7 (value 53.5 vs threshold 45)",
+          "RSI 56: 7/7 (value 56.1 vs threshold 55)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -111,28 +111,28 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.305 below all bands"
+          "relative volume: value 0.0867 below all bands"
         ]
       },
       "price_structure": {
-        "points": 10,
+        "points": 5,
         "max": 10,
         "detail": [
-          "uptrend (higher highs, higher lows)"
+          "consolidation / mixed"
         ]
       },
       "support_resistance": {
-        "points": 4,
+        "points": 10,
         "max": 10,
         "detail": [
-          "near support: watch for breakdown or bounce confirmation"
+          "price mid-range between S/R (31% of range)"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1231 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1232 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -206,7 +206,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 53.48416653800706,
+    "rsi_14": 56.11497048250149,
     "breakout": false,
     "breakdown": false,
     "support": 44.0,

@@ -1,7 +1,7 @@
 {
   "symbol": "CHALET",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:50 IST",
+  "updated_at": "2026-12-15 15:55 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,14 +15,14 @@
   "name": "Chalet Hotels Limited",
   "scores": {
     "fundamental": 50.0,
-    "technical": 71.0,
+    "technical": 60.0,
     "data_confidence": 72.0,
     "risk": 0.0,
-    "long_term": 56.3,
-    "short_term": 64.7,
-    "balanced": 60.5
+    "long_term": 53.0,
+    "short_term": 57.0,
+    "balanced": 55.0
   },
-  "classification": "strong_technical_trend",
+  "classification": "neutral",
   "explanation": {
     "fundamental": {
       "growth": {
@@ -73,7 +73,7 @@
         "points": 3,
         "max": 10,
         "detail": [
-          "P/E 32.6 (no industry benchmark): value 32.6 vs threshold 40"
+          "P/E 32.7 (no industry benchmark): value 32.7 vs threshold 40"
         ]
       },
       "industry_growth": {
@@ -103,15 +103,15 @@
         "points": 15.0,
         "max": 15,
         "detail": [
-          "RSI 62: 7/7 (value 62 vs threshold 55)",
+          "RSI 57: 7/7 (value 57.1 vs threshold 55)",
           "MACD histogram positive: 8.0/8"
         ]
       },
       "volume": {
-        "points": 15,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 2.27 vs threshold 1.5"
+          "relative volume: value 0.126 below all bands"
         ]
       },
       "price_structure": {
@@ -122,17 +122,17 @@
         ]
       },
       "support_resistance": {
-        "points": 6,
+        "points": 10,
         "max": 10,
         "detail": [
-          "near resistance: reduced reward/risk"
+          "price mid-range between S/R (69% of range)"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1232 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1233 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -195,7 +195,7 @@
       ]
     },
     "labels": [
-      "strong_technical_trend"
+      "neutral"
     ],
     "weights": {
       "long_term": "0.7F+0.3T",
@@ -204,11 +204,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 62.03696133054166,
+    "rsi_14": 57.14532829816411,
     "breakout": false,
     "breakdown": false,
-    "support": 801.1500244140625,
-    "resistance": 905.7000122070312,
+    "support": 807.0,
+    "resistance": 911.0,
     "trend": "bullish"
   }
 }

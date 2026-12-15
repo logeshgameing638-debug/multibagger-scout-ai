@@ -1,7 +1,7 @@
 {
   "symbol": "METROPOLIS",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:51 IST",
+  "updated_at": "2026-12-15 15:56 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Metropolis Healthcare Limited",
   "scores": {
     "fundamental": 47.0,
-    "technical": 60.0,
+    "technical": 56.0,
     "data_confidence": 72.0,
-    "risk": 10.0,
-    "long_term": 50.9,
-    "short_term": 56.1,
-    "balanced": 53.5
+    "risk": 0.0,
+    "long_term": 49.7,
+    "short_term": 53.3,
+    "balanced": 51.5
   },
   "classification": "neutral",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 56.2 (no industry benchmark): value 56.2 below all bands"
+          "P/E 57.2 (no industry benchmark): value 57.2 below all bands"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 15.0,
         "max": 15,
         "detail": [
-          "RSI 60: 7/7 (value 60.2 vs threshold 55)",
+          "RSI 61: 7/7 (value 61.3 vs threshold 55)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.111 below all bands"
+          "relative volume: value 0.0794 below all bands"
         ]
       },
       "price_structure": {
@@ -122,17 +122,17 @@
         ]
       },
       "support_resistance": {
-        "points": 10,
+        "points": 6,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (79% of range)"
+          "near resistance: reduced reward/risk"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1235 validated daily bars (value 1.24e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1236 validated daily bars (value 1.24e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -178,13 +178,13 @@
     },
     "risk": {
       "findings_contribution": {
-        "points": 10,
+        "points": 0,
         "max": 100,
         "detail": [
-          "high_volatility (moderate): +10"
+          "no findings"
         ]
       },
-      "classification": "MODERATE",
+      "classification": "LOW",
       "unassessed_items": [
         "auditor resignation history",
         "qualified audit opinions",
@@ -204,7 +204,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 60.20918008465909,
+    "rsi_14": 61.302437122017345,
     "breakout": false,
     "breakdown": false,
     "support": 512.0,

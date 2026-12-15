@@ -1,7 +1,7 @@
 {
   "symbol": "ARVINDFASN",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:51 IST",
+  "updated_at": "2026-12-15 15:55 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Arvind Fashions Limited",
   "scores": {
     "fundamental": 41.0,
-    "technical": 30.0,
+    "technical": 21.0,
     "data_confidence": 72.0,
     "risk": 20.0,
-    "long_term": 37.7,
-    "short_term": 33.3,
-    "balanced": 35.5
+    "long_term": 35.0,
+    "short_term": 27.0,
+    "balanced": 31.0
   },
   "classification": "high_risk",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 3,
         "max": 10,
         "detail": [
-          "P/E 33.9 (no industry benchmark): value 33.9 vs threshold 40"
+          "P/E 34.6 (no industry benchmark): value 34.6 vs threshold 40"
         ]
       },
       "industry_growth": {
@@ -100,18 +100,18 @@
         ]
       },
       "momentum": {
-        "points": 8.0,
-        "max": 15,
-        "detail": [
-          "RSI 45: 0.0/7 (value 45 below all bands)",
-          "MACD histogram positive: 8.0/8"
-        ]
-      },
-      "volume": {
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.057 below all bands"
+          "RSI 41: 0.0/7 (value 40.8 below all bands)",
+          "MACD histogram non-positive/missing: 0.0/8"
+        ]
+      },
+      "volume": {
+        "points": 5,
+        "max": 15,
+        "detail": [
+          "relative volume: value 0.922 vs threshold 0.7"
         ]
       },
       "price_structure": {
@@ -122,17 +122,17 @@
         ]
       },
       "support_resistance": {
-        "points": 10,
+        "points": 4,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (46% of range)"
+          "near support: watch for breakdown or bounce confirmation"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1230 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1231 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -204,7 +204,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 44.96994859946244,
+    "rsi_14": 40.763746367625174,
     "breakout": false,
     "breakdown": false,
     "support": 333.95001220703125,

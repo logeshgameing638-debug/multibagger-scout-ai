@@ -1,7 +1,7 @@
 {
   "symbol": "SPANDANA",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:53 IST",
+  "updated_at": "2026-12-15 15:58 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -101,7 +101,7 @@
         "points": 8.0,
         "max": 15,
         "detail": [
-          "RSI 31: 0.0/7 (value 31.1 below all bands)",
+          "RSI 32: 0.0/7 (value 31.7 below all bands)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -109,7 +109,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.671 below all bands"
+          "relative volume: value 0.426 below all bands"
         ]
       },
       "price_structure": {
@@ -130,7 +130,7 @@
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -163,7 +163,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1231 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1232 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -203,11 +203,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 31.14477825792649,
+    "rsi_14": 31.6533012077209,
     "breakout": false,
     "breakdown": false,
-    "support": 166.60000610351562,
-    "resistance": 200.0,
+    "support": 164.0,
+    "resistance": 188.9499969482422,
     "trend": "bearish"
   }
 }

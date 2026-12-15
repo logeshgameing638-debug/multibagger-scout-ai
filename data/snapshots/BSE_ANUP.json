@@ -1,7 +1,7 @@
 {
   "symbol": "ANUP",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:50 IST",
+  "updated_at": "2026-12-15 15:55 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 59.1 (no industry benchmark): value 59.1 below all bands"
+          "P/E 58.5 (no industry benchmark): value 58.5 below all bands"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 7.0,
         "max": 15,
         "detail": [
-          "RSI 55: 7/7 (value 55.2 vs threshold 55)",
+          "RSI 57: 7/7 (value 57.1 vs threshold 55)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.132 below all bands"
+          "relative volume: value 0.666 below all bands"
         ]
       },
       "price_structure": {
@@ -125,14 +125,14 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (77% of range)"
+          "price mid-range between S/R (75% of range)"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1234 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1235 validated daily bars (value 1.24e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -205,10 +205,10 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 55.173755883087225,
+    "rsi_14": 57.09979289825497,
     "breakout": false,
     "breakdown": false,
-    "support": 1270.0,
+    "support": 1409.800048828125,
     "resistance": 1835.3499755859375,
     "trend": "sideways"
   }

@@ -1,7 +1,7 @@
 {
   "symbol": "GKP",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:52 IST",
+  "updated_at": "2026-12-15 15:57 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "G. K. P. Printing & Packaging Limited",
   "scores": {
     "fundamental": 36.0,
-    "technical": 31.0,
+    "technical": 16.0,
     "data_confidence": 72.0,
     "risk": 10.0,
-    "long_term": 34.5,
-    "short_term": 32.5,
-    "balanced": 33.5
+    "long_term": 30.0,
+    "short_term": 22.0,
+    "balanced": 26.0
   },
   "classification": "attractive_valuation",
   "explanation": {
@@ -103,15 +103,15 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 25: 0.0/7 (value 24.7 below all bands)",
+          "RSI 33: 0.0/7 (value 33.1 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 15,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 2.72 vs threshold 1.5"
+          "relative volume: value 0.235 below all bands"
         ]
       },
       "price_structure": {
@@ -132,7 +132,7 @@
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1232 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1233 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -204,7 +204,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 24.695652331168787,
+    "rsi_14": 33.06065051064286,
     "breakout": false,
     "breakdown": false,
     "support": 4.949999809265137,

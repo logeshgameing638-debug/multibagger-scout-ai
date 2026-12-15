@@ -1,7 +1,7 @@
 {
   "symbol": "NEOGEN",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:52 IST",
+  "updated_at": "2026-12-15 15:56 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Neogen Chemicals Limited",
   "scores": {
     "fundamental": 12.0,
-    "technical": 51.0,
+    "technical": 52.0,
     "data_confidence": 72.0,
     "risk": 70.0,
-    "long_term": 23.7,
-    "short_term": 39.3,
-    "balanced": 31.5
+    "long_term": 24.0,
+    "short_term": 40.0,
+    "balanced": 32.0
   },
   "classification": "high_risk",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 193.2 (no industry benchmark): value 193 below all bands"
+          "P/E 182.5 (no industry benchmark): value 183 below all bands"
         ]
       },
       "industry_growth": {
@@ -93,25 +93,25 @@
         ]
       },
       "ema_alignment": {
-        "points": 15,
+        "points": 8,
         "max": 15,
         "detail": [
-          "full bullish alignment (price > 20 > 50 > 100 > 200)"
+          "price above EMA50, partial alignment"
         ]
       },
       "momentum": {
-        "points": 15.0,
+        "points": 4.0,
         "max": 15,
         "detail": [
-          "RSI 66: 7/7 (value 65.5 vs threshold 55)",
-          "MACD histogram positive: 8.0/8"
+          "RSI 46: 4/7 (value 46.3 vs threshold 45)",
+          "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 0.0,
+        "points": 15,
         "max": 15,
         "detail": [
-          "relative volume: value 0.666 below all bands"
+          "relative volume: value 1.71 vs threshold 1.5"
         ]
       },
       "price_structure": {
@@ -122,17 +122,17 @@
         ]
       },
       "support_resistance": {
-        "points": 6,
+        "points": 10,
         "max": 10,
         "detail": [
-          "near resistance: reduced reward/risk"
+          "price mid-range between S/R (65% of range)"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1232 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1233 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -208,11 +208,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 65.50781427996142,
+    "rsi_14": 46.33705109470705,
     "breakout": false,
     "breakdown": false,
-    "support": 2658.60009765625,
+    "support": 2023.949951171875,
     "resistance": 3100.199951171875,
-    "trend": "bullish"
+    "trend": "sideways"
   }
 }

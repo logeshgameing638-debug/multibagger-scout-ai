@@ -1,7 +1,7 @@
 {
   "symbol": "NSL",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:51 IST",
+  "updated_at": "2026-12-15 15:56 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -9,18 +9,18 @@
     "business": "success",
     "valuation": "success",
     "risk": "success",
-    "news": "success",
+    "news": "failed",
     "scoring": "success"
   },
   "name": "Northern Spirits Limited",
   "scores": {
     "fundamental": 46.0,
-    "technical": 63.0,
-    "data_confidence": 72.0,
+    "technical": 42.0,
+    "data_confidence": 70.0,
     "risk": 40.0,
-    "long_term": 51.1,
-    "short_term": 57.9,
-    "balanced": 54.5
+    "long_term": 44.8,
+    "short_term": 43.2,
+    "balanced": 44.0
   },
   "classification": "high_risk",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 0.3 (no industry benchmark): value 0.272 vs threshold 15"
+          "P/E 0.3 (no industry benchmark): value 0.269 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -100,18 +100,18 @@
         ]
       },
       "momentum": {
-        "points": 15.0,
+        "points": 4.0,
         "max": 15,
         "detail": [
-          "RSI 56: 7/7 (value 56 vs threshold 55)",
-          "MACD histogram positive: 8.0/8"
+          "RSI 51: 4/7 (value 51.4 vs threshold 45)",
+          "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 10,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 1.45 vs threshold 1"
+          "relative volume: value 0.165 below all bands"
         ]
       },
       "price_structure": {
@@ -125,26 +125,26 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (72% of range)"
+          "price mid-range between S/R (67% of range)"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
     "data_confidence": {
       "source_reliability": {
-        "points": 12,
+        "points": 10,
         "max": 25,
         "detail": [
           "yahoo_finance: ok",
           "nse_archives: failed/unused",
           "bse_site: failed/unused",
-          "rss_news: ok"
+          "rss_news: failed/unused"
         ]
       },
       "completeness": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1232 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1233 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -206,10 +206,10 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 56.00789686589457,
+    "rsi_14": 51.42429485061107,
     "breakout": false,
     "breakdown": false,
-    "support": 108.30000305175781,
+    "support": 106.0,
     "resistance": 133.5,
     "trend": "sideways"
   }

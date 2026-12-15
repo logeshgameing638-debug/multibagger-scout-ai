@@ -1,0 +1,318 @@
+{
+  "1_company_profile": {
+    "symbol": "ROTO",
+    "exchange": "NSE",
+    "name": "Roto Pumps Limited",
+    "sector": "Industrials",
+    "industry": "Specialty Industrial Machinery",
+    "market_cap": 15150674944,
+    "website": "https://www.rotopumps.com"
+  },
+  "2_source_and_timestamp": {
+    "generated_at": "2026-12-15 10:34:29.059018+00:00",
+    "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
+    "agent_statuses": {
+      "fundamental": "partial",
+      "technical": "success",
+      "business": "success",
+      "valuation": "success",
+      "risk": "success",
+      "news": "success",
+      "scoring": "success"
+    }
+  },
+  "3_financial_analysis": {
+    "is_financial_sector": false,
+    "growth": {
+      "sales_growth_1y": null,
+      "sales_cagr_3y": null,
+      "sales_cagr_5y": null,
+      "profit_growth_1y": -0.26745710253079535,
+      "profit_cagr_3y": -0.09163901630759896,
+      "profit_cagr_5y": null,
+      "eps_growth_1y": null
+    },
+    "profitability": {
+      "roe": 0.10304526461207142,
+      "roce": 0.1466706120633567,
+      "operating_margin": null,
+      "net_margin": null,
+      "gross_margin": null
+    },
+    "balance_sheet": {
+      "total_debt": 317953000.0,
+      "debt_to_equity": 0.1323416233891373,
+      "interest_coverage": 12.718356548624614,
+      "current_ratio": 2.205017765055154,
+      "working_capital": 1134470000.0
+    },
+    "cash_flow": {
+      "operating_cash_flow": 368441000.0,
+      "free_cash_flow": 139730000.0,
+      "ocf_to_net_profit": 1.4882416144251276,
+      "fcf_conversion": 0.37924660936215027
+    },
+    "ownership": {
+      "promoter_or_insider_holding_pct": 0.70578,
+      "institutional_holding_pct": 1.0000001e-05,
+      "promoter_pledge_pct": null
+    },
+    "red_flags": [],
+    "annual_periods": [
+      "2022-03-31",
+      "2023-03-31",
+      "2024-03-31",
+      "2025-03-31",
+      "2026-03-31"
+    ],
+    "quarterly_periods": [
+      "2025-09-30",
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "_run_id": 1086
+  },
+  "4_technical_analysis": {
+    "assessment": "bullish",
+    "daily": {
+      "timeframe": "1d",
+      "last_close": 80.19999694824219,
+      "emas": {
+        "ema_20": 72.59227082484733,
+        "ema_50": 68.66356224862969,
+        "ema_100": 66.55081470542815,
+        "ema_200": 66.06892278032694
+      },
+      "smas": {
+        "sma_20": 72.2555004119873,
+        "sma_50": 66.22040016174316,
+        "sma_100": 65.81850009918213,
+        "sma_200": 63.08585006713867
+      },
+      "rsi_14": 66.08298840781956,
+      "macd": {
+        "macd_line": 3.2558880482036443,
+        "signal_line": 2.362812933838008,
+        "histogram": 0.8930751143656361
+      },
+      "adx_14": 36.83517757054775,
+      "atr_14": 4.09397801286771,
+      "bollinger": {
+        "middle": 72.2555004119873,
+        "upper": 80.16889567151355,
+        "lower": 64.34210515246104
+      },
+      "volume_sma_20": 4553810.3,
+      "relative_volume": 3.059814766548356,
+      "support": 67.75,
+      "resistance": 85.4800033569336,
+      "price_structure": {
+        "structure": "uptrend (higher highs, higher lows)",
+        "higher_highs": true,
+        "higher_lows": true,
+        "lower_highs": false,
+        "lower_lows": false
+      },
+      "trend": "bullish",
+      "trend_strength": "strong",
+      "breakout": false,
+      "breakdown": false,
+      "momentum_divergence": null,
+      "entry_zone": {
+        "low": 67.75,
+        "high": 69.8,
+        "basis": "near identified support plus half ATR buffer"
+      },
+      "invalidation_level": 59.56,
+      "atr_risk_distance": 4.09397801286771,
+      "provisional_last_bar": true
+    },
+    "short_term_report": {
+      "timeframe": "daily",
+      "trend": "bullish",
+      "rsi_14": 66.08298840781956,
+      "macd_histogram": 0.8930751143656361,
+      "breakout": false,
+      "breakdown": false
+    },
+    "long_term_report": {
+      "timeframes": [
+        "weekly",
+        "monthly"
+      ],
+      "trend": "sideways",
+      "ema_200_daily": 66.06892278032694,
+      "price_vs_ema_200": "above"
+    }
+  },
+  "5_business_quality": {
+    "classification": "insufficient_evidence",
+    "positive_evidence_count": 0,
+    "negative_evidence_count": 0,
+    "evidence": [],
+    "sector": "Industrials",
+    "industry": "Specialty Industrial Machinery",
+    "market_cap": 15150674944,
+    "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
+    "unassessed_areas": [
+      "business model detail (needs annual report reading)",
+      "industry growth rate",
+      "market share and competitor comparison",
+      "customer concentration",
+      "supplier dependency",
+      "expansion projects / order book",
+      "management quality and corporate governance depth"
+    ],
+    "_run_id": 1088
+  },
+  "6_valuation": {
+    "multiples": {
+      "pe_trailing": 22.216066,
+      "pe_forward": null,
+      "pb": 5.6903644,
+      "ev_ebitda": 22.623,
+      "ev_sales": 4.811,
+      "peg": 1.01,
+      "dividend_yield": 0.23,
+      "industry_pe": null
+    },
+    "valuation_view_vs_industry": null,
+    "dcf": {
+      "scenarios": {
+        "bear": 9.075749825098319,
+        "base": 12.019466281197825,
+        "bull": 13.850087805013882
+      },
+      "assumptions": {
+        "base_fcf": 139730000.0,
+        "growth_rates": {
+          "bear": 0.04,
+          "base": 0.08,
+          "bull": 0.1
+        },
+        "cost_of_equity": 0.13,
+        "terminal_growth": 0.05,
+        "projection_years": 10,
+        "shares_outstanding": 188445660
+      }
+    },
+    "dcf_not_calculated_reason": null,
+    "margin_of_safety_vs_base_case": -5.672509000977844,
+    "current_price": 80.19999694824219,
+    "_run_id": 1089
+  },
+  "7_news_intelligence": {
+    "items": [],
+    "stored_new": 0,
+    "duplicates_skipped": 10,
+    "note": "headlines are unverified signals, not confirmed financial evidence",
+    "_run_id": 1091
+  },
+  "8_risk_analysis": {
+    "classification": "MODERATE",
+    "findings": [
+      {
+        "category": "high_volatility",
+        "severity": "moderate",
+        "evidence": "ATR 5.1% of price (>4%)",
+        "source": "computed",
+        "date": "2026-12-15",
+        "detected_at": "2026-12-15 10:34:29.047962+00:00"
+      }
+    ],
+    "unassessed_governance_items": [
+      "auditor resignation history",
+      "qualified audit opinions",
+      "related-party transactions",
+      "regulatory actions",
+      "promoter pledging (source unavailable)",
+      "promoter selling (source unavailable)"
+    ],
+    "shares_outstanding_growth_yoy": 0.0,
+    "atr_pct_of_price": 0.05104710933480206,
+    "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
+    "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
+    "_run_id": 1090
+  },
+  "9_fundamental_score": 52.0,
+  "10_technical_score": 75.0,
+  "11_data_confidence": 72.0,
+  "12_short_term_assessment": {
+    "score": 68.1,
+    "technical_view": {
+      "timeframe": "daily",
+      "trend": "bullish",
+      "rsi_14": 66.08298840781956,
+      "macd_histogram": 0.8930751143656361,
+      "breakout": false,
+      "breakdown": false
+    },
+    "entry_zone": {
+      "low": 67.75,
+      "high": 69.8,
+      "basis": "near identified support plus half ATR buffer"
+    },
+    "invalidation_level": 59.56
+  },
+  "13_long_term_assessment": {
+    "score": 58.9,
+    "trend": {
+      "timeframes": [
+        "weekly",
+        "monthly"
+      ],
+      "trend": "sideways",
+      "ema_200_daily": 66.06892278032694,
+      "price_vs_ema_200": "above"
+    },
+    "business_classification": "insufficient_evidence"
+  },
+  "14_investment_thesis": "Roto Pumps Limited (ROTO) is classified as a 'insufficient_evidence' business with a bullish technical trend. Balanced research score 63.5/100 (fundamental 52.0, technical 75.0, data confidence 72.0, risk 10/100 higher=worse).",
+  "15_thesis_invalidation": [
+    "Daily close below invalidation level 59.56 (2x ATR under support)",
+    "Operating cash flow turning negative in the next annual report",
+    "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
+  ],
+  "16_missing_evidence": {
+    "fundamental_gaps": [],
+    "unassessed_governance": [
+      "auditor resignation history",
+      "qualified audit opinions",
+      "related-party transactions",
+      "regulatory actions",
+      "promoter pledging (source unavailable)",
+      "promoter selling (source unavailable)"
+    ],
+    "valuation_gaps": null,
+    "business_unassessed": [
+      "business model detail (needs annual report reading)",
+      "industry growth rate",
+      "market share and competitor comparison",
+      "customer concentration",
+      "supplier dependency",
+      "expansion projects / order book",
+      "management quality and corporate governance depth"
+    ]
+  },
+  "17_sources": [
+    "yahoo_finance (prices, statements, profile)",
+    "rss_news (headlines, unverified)"
+  ],
+  "labels": [
+    "strong_technical_trend"
+  ],
+  "combined_scores": {
+    "long_term": 58.9,
+    "short_term": 68.1,
+    "balanced": 63.5,
+    "risk_score_higher_is_worse": 10
+  },
+  "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
+  "automation": {
+    "generated_at": "2026-12-15 16:04 IST",
+    "source": "scheduled GitHub Actions run",
+    "rotation_data_date": "2026-12-15 16:03 IST"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "symbol": "SWSOLAR",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:53 IST",
+  "updated_at": "2026-12-15 15:58 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Sterling and Wilson Renewable Energy Limited",
   "scores": {
     "fundamental": 18.0,
-    "technical": 26.0,
+    "technical": 25.0,
     "data_confidence": 72.0,
-    "risk": 40.0,
-    "long_term": 20.4,
-    "short_term": 23.6,
-    "balanced": 22.0
+    "risk": 50.0,
+    "long_term": 20.1,
+    "short_term": 22.9,
+    "balanced": 21.5
   },
   "classification": "high_risk",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 6,
         "max": 10,
         "detail": [
-          "P/E 18.1 (no industry benchmark): value 18.1 vs threshold 25"
+          "P/E 17.6 (no industry benchmark): value 17.6 vs threshold 25"
         ]
       },
       "industry_growth": {
@@ -100,10 +100,10 @@
         ]
       },
       "momentum": {
-        "points": 4.0,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 50: 4/7 (value 50.3 vs threshold 45)",
+          "RSI 40: 0.0/7 (value 40.4 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -111,28 +111,28 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.453 below all bands"
+          "relative volume: value 0.51 below all bands"
         ]
       },
       "price_structure": {
-        "points": 2,
+        "points": 5,
         "max": 10,
         "detail": [
-          "downtrend (lower highs, lower lows)"
+          "consolidation / mixed"
         ]
       },
       "support_resistance": {
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (63% of range)"
+          "price mid-range between S/R (42% of range)"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1232 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1233 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -178,11 +178,12 @@
     },
     "risk": {
       "findings_contribution": {
-        "points": 40,
+        "points": 50,
         "max": 100,
         "detail": [
           "high_debt (high): +20",
-          "negative_ocf (high): +20"
+          "negative_ocf (high): +20",
+          "high_volatility (moderate): +10"
         ]
       },
       "classification": "HIGH",
@@ -205,7 +206,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 50.34328034495442,
+    "rsi_14": 40.44262956555479,
     "breakout": false,
     "breakdown": false,
     "support": 135.0500030517578,

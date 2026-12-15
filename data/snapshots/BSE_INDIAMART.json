@@ -1,7 +1,7 @@
 {
   "symbol": "INDIAMART",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:53 IST",
+  "updated_at": "2026-12-15 15:57 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "IndiaMART InterMESH Limited",
   "scores": {
     "fundamental": 64.0,
-    "technical": 16.0,
+    "technical": 19.0,
     "data_confidence": 72.0,
     "risk": 0.0,
-    "long_term": 49.6,
-    "short_term": 30.4,
-    "balanced": 40.0
+    "long_term": 50.5,
+    "short_term": 32.5,
+    "balanced": 41.5
   },
   "classification": "neutral",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 6,
         "max": 10,
         "detail": [
-          "P/E 18.2 (no industry benchmark): value 18.2 vs threshold 25"
+          "P/E 17.9 (no industry benchmark): value 17.9 vs threshold 25"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 41: 0.0/7 (value 41.5 below all bands)",
+          "RSI 36: 0.0/7 (value 36.1 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -111,14 +111,14 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.489 below all bands"
+          "relative volume: value 0.673 below all bands"
         ]
       },
       "price_structure": {
-        "points": 2,
+        "points": 5,
         "max": 10,
         "detail": [
-          "downtrend (lower highs, lower lows)"
+          "consolidation / mixed"
         ]
       },
       "support_resistance": {
@@ -132,7 +132,7 @@
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1232 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1233 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -204,11 +204,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 41.459910470219775,
+    "rsi_14": 36.134120776810434,
     "breakout": false,
     "breakdown": false,
     "support": 1468.0,
-    "resistance": 1644.300048828125,
+    "resistance": 1596.449951171875,
     "trend": "bearish"
   }
 }

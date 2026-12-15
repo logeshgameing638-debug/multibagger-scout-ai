@@ -1,7 +1,7 @@
 {
   "symbol": "VIKASLIFE",
   "exchange": "BSE",
-  "updated_at": "2026-12-12 11:52 IST",
+  "updated_at": "2026-12-15 15:56 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Vikas Lifecare Limited",
   "scores": {
     "fundamental": 31.0,
-    "technical": 58.0,
+    "technical": 37.0,
     "data_confidence": 72.0,
     "risk": 0.0,
-    "long_term": 39.1,
-    "short_term": 49.9,
-    "balanced": 44.5
+    "long_term": 32.8,
+    "short_term": 35.2,
+    "balanced": 34.0
   },
   "classification": "attractive_valuation",
   "explanation": {
@@ -93,25 +93,25 @@
         ]
       },
       "ema_alignment": {
-        "points": 8,
+        "points": 0,
         "max": 15,
         "detail": [
-          "price above EMA50, partial alignment"
+          "below key EMAs"
         ]
       },
       "momentum": {
-        "points": 15.0,
+        "points": 12.0,
         "max": 15,
         "detail": [
-          "RSI 57: 7/7 (value 56.8 vs threshold 55)",
+          "RSI 49: 4/7 (value 49.5 vs threshold 45)",
           "MACD histogram positive: 8.0/8"
         ]
       },
       "volume": {
-        "points": 10,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 1.39 vs threshold 1"
+          "relative volume: value 0.392 below all bands"
         ]
       },
       "price_structure": {
@@ -125,14 +125,14 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (50% of range)"
+          "price mid-range between S/R (33% of range)"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "no confirmed breakout"
+          "last bar provisional (intraday): breakout confirmation withheld"
         ]
       }
     },
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1232 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1233 validated daily bars (value 1.23e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -204,11 +204,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 56.757670649376436,
+    "rsi_14": 49.489893261156034,
     "breakout": false,
     "breakdown": false,
     "support": 1.100000023841858,
-    "resistance": 1.2400000095367432,
+    "resistance": 1.2200000286102295,
     "trend": "sideways"
   }
 }
