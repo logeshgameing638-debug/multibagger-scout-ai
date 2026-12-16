@@ -5,11 +5,11 @@
     "name": "Rolex Rings Limited",
     "sector": "Industrials",
     "industry": "Metal Fabrication",
-    "market_cap": 53382168576,
+    "market_cap": 53820264448,
     "website": "https://www.rolexrings.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-16 06:20:36.517043+00:00",
+    "generated_at": "2026-12-16 21:35:59.144084+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -17,7 +17,7 @@
       "business": "success",
       "valuation": "success",
       "risk": "success",
-      "news": "success",
+      "news": "failed",
       "scoring": "success"
     }
   },
@@ -54,7 +54,7 @@
     },
     "ownership": {
       "promoter_or_insider_holding_pct": 0.55412996,
-      "institutional_holding_pct": 0.28962,
+      "institutional_holding_pct": 0.28729,
       "promoter_pledge_pct": null
     },
     "red_flags": [],
@@ -77,34 +77,34 @@
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 203.49000549316406,
+      "last_close": 204.61000061035156,
       "emas": {
-        "ema_20": 195.97093861094788,
-        "ema_50": 188.96112982383053,
-        "ema_100": 178.78523604791405,
-        "ema_200": 165.85026488931027
+        "ema_20": 195.17945788650408,
+        "ema_50": 188.36811449038836,
+        "ema_100": 178.28614979649487,
+        "ema_200": 165.47197603902026
       },
       "smas": {
-        "sma_20": 195.07450103759766,
-        "sma_50": 186.24239990234375,
-        "sma_100": 177.84439971923828,
-        "sma_200": 157.9933000564575
+        "sma_20": 195.1260009765625,
+        "sma_50": 186.0997998046875,
+        "sma_100": 177.24489959716797,
+        "sma_200": 157.68135005950927
       },
-      "rsi_14": 59.877310913132554,
+      "rsi_14": 61.24369818954008,
       "macd": {
-        "macd_line": 3.4974379051966764,
-        "signal_line": 2.83457095438311,
-        "histogram": 0.6628669508135663
+        "macd_line": 3.2202094917006434,
+        "signal_line": 2.6688542166797182,
+        "histogram": 0.5513552750209252
       },
-      "adx_14": 19.854618931534244,
-      "atr_14": 8.906248042575102,
+      "adx_14": 18.83517649653035,
+      "atr_14": 9.212882648238931,
       "bollinger": {
-        "middle": 195.07450103759766,
-        "upper": 207.99172823305662,
-        "lower": 182.1572738421387
+        "middle": 195.1260009765625,
+        "upper": 208.19185743516348,
+        "lower": 182.0601445179615
       },
-      "volume_sma_20": 2108817.8,
-      "relative_volume": 0.34296656638615247,
+      "volume_sma_20": 2125221.8,
+      "relative_volume": 2.3394419349547424,
       "support": 182.0500030517578,
       "resistance": 220.0,
       "price_structure": {
@@ -121,18 +121,18 @@
       "momentum_divergence": null,
       "entry_zone": {
         "low": 182.05,
-        "high": 186.5,
+        "high": 186.66,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 164.24,
-      "atr_risk_distance": 8.906248042575102,
-      "provisional_last_bar": true
+      "invalidation_level": 163.62,
+      "atr_risk_distance": 9.212882648238931,
+      "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 59.877310913132554,
-      "macd_histogram": 0.6628669508135663,
+      "rsi_14": 61.24369818954008,
+      "macd_histogram": 0.5513552750209252,
       "breakout": false,
       "breakdown": false
     },
@@ -142,7 +142,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 165.85026488931027,
+      "ema_200_daily": 165.47197603902026,
       "price_vs_ema_200": "above"
     }
   },
@@ -153,7 +153,7 @@
     "evidence": [],
     "sector": "Industrials",
     "industry": "Metal Fabrication",
-    "market_cap": 53382168576,
+    "market_cap": 53820264448,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -168,12 +168,12 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 30.236256,
-      "pe_forward": 19.95,
-      "pb": 4.6428165,
-      "ev_ebitda": 18.702,
-      "ev_sales": 4.067,
-      "peg": 3.53,
+      "pe_trailing": 30.484398,
+      "pe_forward": 20.113726,
+      "pb": 4.680919,
+      "ev_ebitda": 18.755,
+      "ev_sales": 4.078,
+      "peg": 3.61,
       "dividend_yield": 0.0,
       "industry_pe": null
     },
@@ -198,15 +198,11 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -1.1405367518802647,
-    "current_price": 203.49000549316406,
+    "margin_of_safety_vs_base_case": -1.152318120230303,
+    "current_price": 204.61000061035156,
     "_run_id": 1103
   },
   "7_news_intelligence": {
-    "items": [],
-    "stored_new": 0,
-    "duplicates_skipped": 40,
-    "note": "headlines are unverified signals, not confirmed financial evidence",
     "_run_id": 1105
   },
   "8_risk_analysis": {
@@ -218,15 +214,15 @@
         "evidence": "share count +900.0% YoY",
         "source": "yahoo_finance",
         "date": "2026-12-16",
-        "detected_at": "2026-12-16 06:20:36.501860+00:00"
+        "detected_at": "2026-12-16 21:35:58.759261+00:00"
       },
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 4.4% of price (>4%)",
+        "evidence": "ATR 4.5% of price (>4%)",
         "source": "computed",
         "date": "2026-12-16",
-        "detected_at": "2026-12-16 06:20:36.501868+00:00"
+        "detected_at": "2026-12-16 21:35:58.759270+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -238,47 +234,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 9.0,
-    "atr_pct_of_price": 0.043767496202039735,
+    "atr_pct_of_price": 0.045026551100908585,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1104
   },
   "9_fundamental_score": 51.0,
-  "10_technical_score": 60.0,
-  "11_data_confidence": 72.0,
+  "10_technical_score": 75.0,
+  "11_data_confidence": 70.0,
   "12_short_term_assessment": {
-    "score": 57.3,
+    "score": 67.8,
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 59.877310913132554,
-      "macd_histogram": 0.6628669508135663,
+      "rsi_14": 61.24369818954008,
+      "macd_histogram": 0.5513552750209252,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 182.05,
-      "high": 186.5,
+      "high": 186.66,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 164.24
+    "invalidation_level": 163.62
   },
   "13_long_term_assessment": {
-    "score": 53.7,
+    "score": 58.2,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 165.85026488931027,
+      "ema_200_daily": 165.47197603902026,
       "price_vs_ema_200": "above"
     },
     "business_classification": "insufficient_evidence"
   },
-  "14_investment_thesis": "Rolex Rings Limited (ROLEXRINGS) is classified as a 'insufficient_evidence' business with a bullish technical trend. Balanced research score 55.5/100 (fundamental 51.0, technical 60.0, data confidence 72.0, risk 20/100 higher=worse).",
+  "14_investment_thesis": "Rolex Rings Limited (ROLEXRINGS) is classified as a 'insufficient_evidence' business with a bullish technical trend. Balanced research score 63.0/100 (fundamental 51.0, technical 75.0, data confidence 70.0, risk 20/100 higher=worse).",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 164.24 (2x ATR under support)",
+    "Daily close below invalidation level 163.62 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -308,17 +304,17 @@
     "rss_news (headlines, unverified)"
   ],
   "labels": [
-    "neutral"
+    "strong_technical_trend"
   ],
   "combined_scores": {
-    "long_term": 53.7,
-    "short_term": 57.3,
-    "balanced": 55.5,
+    "long_term": 58.2,
+    "short_term": 67.8,
+    "balanced": 63.0,
     "risk_score_higher_is_worse": 20
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-16 11:50 IST",
+    "generated_at": "2026-12-17 03:05 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-12-15 16:03 IST"
   }

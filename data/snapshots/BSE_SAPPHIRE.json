@@ -1,7 +1,7 @@
 {
   "symbol": "SAPPHIRE",
   "exchange": "BSE",
-  "updated_at": "2026-12-16 11:49 IST",
+  "updated_at": "2026-12-17 02:57 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Sapphire Foods India Limited",
   "scores": {
     "fundamental": 14.0,
-    "technical": 42.0,
+    "technical": 45.0,
     "data_confidence": 72.0,
     "risk": 30.0,
-    "long_term": 22.4,
-    "short_term": 33.6,
-    "balanced": 28.0
+    "long_term": 23.3,
+    "short_term": 35.7,
+    "balanced": 29.5
   },
   "classification": "high_risk",
   "explanation": {
@@ -100,10 +100,10 @@
         ]
       },
       "momentum": {
-        "points": 12.0,
+        "points": 15.0,
         "max": 15,
         "detail": [
-          "RSI 51: 4/7 (value 51.2 vs threshold 45)",
+          "RSI 55: 7/7 (value 55.4 vs threshold 55)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.0496 below all bands"
+          "relative volume: value 0.467 below all bands"
         ]
       },
       "price_structure": {
@@ -125,14 +125,14 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (60% of range)"
+          "price mid-range between S/R (66% of range)"
         ]
       },
       "breakout_confirmation": {
         "points": 0,
         "max": 15,
         "detail": [
-          "last bar provisional (intraday): breakout confirmation withheld"
+          "no confirmed breakout"
         ]
       }
     },
@@ -205,11 +205,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 51.213744043076076,
+    "rsi_14": 55.38186602772356,
     "breakout": false,
     "breakdown": false,
     "support": 185.0,
-    "resistance": 221.0,
+    "resistance": 224.0,
     "trend": "sideways"
   }
 }

@@ -5,11 +5,11 @@
     "name": "Filatex India Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 48867786752,
+    "market_cap": 48832217088,
     "website": "https://www.filatex.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-16 06:20:20.853543+00:00",
+    "generated_at": "2026-12-16 21:35:41.116698+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -54,7 +54,7 @@
     },
     "ownership": {
       "promoter_or_insider_holding_pct": 0.70704,
-      "institutional_holding_pct": 0.09633,
+      "institutional_holding_pct": 0.09684,
       "promoter_pledge_pct": null
     },
     "red_flags": [],
@@ -75,38 +75,38 @@
     "_run_id": 1065
   },
   "4_technical_analysis": {
-    "assessment": "sideways",
+    "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 109.91000366210938,
+      "last_close": 112.73999786376953,
       "emas": {
-        "ema_20": 111.48662935192195,
-        "ema_50": 105.1177496971096,
-        "ema_100": 94.76789855187083,
-        "ema_200": 80.80797108530172
+        "ema_20": 111.65258995084959,
+        "ema_50": 104.92214749445655,
+        "ema_100": 94.46199743853268,
+        "ema_200": 80.51548834583632
       },
       "smas": {
-        "sma_20": 113.17850112915039,
-        "sma_50": 105.45120040893555,
-        "sma_100": 94.94550018310547,
-        "sma_200": 71.41540004730224
+        "sma_20": 113.1070011138916,
+        "sma_50": 105.37500030517577,
+        "sma_100": 94.56370018005371,
+        "sma_200": 71.098600025177
       },
-      "rsi_14": 49.87328862148227,
+      "rsi_14": 54.013676657627215,
       "macd": {
-        "macd_line": 2.7018404093561657,
-        "signal_line": 3.6340412763734147,
-        "histogram": -0.932200867017249
+        "macd_line": 3.2236114866861385,
+        "signal_line": 3.8670914931277265,
+        "histogram": -0.643480006441588
       },
-      "adx_14": 34.40919540063591,
-      "atr_14": 5.9980440078390975,
+      "adx_14": 35.179345203054545,
+      "atr_14": 6.103278373563799,
       "bollinger": {
-        "middle": 113.17850112915039,
-        "upper": 119.23300496542568,
-        "lower": 107.1239972928751
+        "middle": 113.1070011138916,
+        "upper": 119.35471884323422,
+        "lower": 106.85928338454897
       },
-      "volume_sma_20": 2937304.85,
-      "relative_volume": 0.2548993169707938,
-      "support": 84.19999694824219,
+      "volume_sma_20": 3914428.25,
+      "relative_volume": 0.38709510130885655,
+      "support": 93.66000366210938,
       "resistance": 123.02999877929688,
       "price_structure": {
         "structure": "consolidation / mixed",
@@ -115,25 +115,25 @@
         "lower_highs": false,
         "lower_lows": true
       },
-      "trend": "sideways",
+      "trend": "bullish",
       "trend_strength": "strong",
       "breakout": false,
       "breakdown": false,
       "momentum_divergence": null,
       "entry_zone": {
-        "low": 84.2,
-        "high": 87.2,
+        "low": 93.66,
+        "high": 96.71,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 72.2,
-      "atr_risk_distance": 5.9980440078390975,
-      "provisional_last_bar": true
+      "invalidation_level": 81.45,
+      "atr_risk_distance": 6.103278373563799,
+      "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
-      "trend": "sideways",
-      "rsi_14": 49.87328862148227,
-      "macd_histogram": -0.932200867017249,
+      "trend": "bullish",
+      "rsi_14": 54.013676657627215,
+      "macd_histogram": -0.643480006441588,
       "breakout": false,
       "breakdown": false
     },
@@ -143,7 +143,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 80.80797108530172,
+      "ema_200_daily": 80.51548834583632,
       "price_vs_ema_200": "above"
     }
   },
@@ -154,7 +154,7 @@
     "evidence": [],
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 48867786752,
+    "market_cap": 48832217088,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -169,12 +169,12 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 24.922905,
-      "pe_forward": 8.270128,
-      "pb": 3.053819,
-      "ev_ebitda": 14.604,
-      "ev_sales": 1.124,
-      "peg": 12.39,
+      "pe_trailing": 24.904762,
+      "pe_forward": 8.264109,
+      "pb": 3.0515962,
+      "ev_ebitda": 14.231,
+      "ev_sales": 1.095,
+      "peg": 12.59,
       "dividend_yield": 0.27,
       "industry_pe": null
     },
@@ -199,12 +199,21 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -4.673066199191564,
-    "current_price": 109.91000366210938,
+    "margin_of_safety_vs_base_case": -4.819137929829502,
+    "current_price": 112.73999786376953,
     "_run_id": 1068
   },
   "7_news_intelligence": {
     "items": [
+      {
+        "headline": "Filatex India shareholders approve \u20b90.30 per share dividend for FY26 - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Tue, 15 Dec 2026 04:27:11 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjROemFwaE5aaTRwR1MzZ3RJV2tCdlZkc3VPOFVRTjhMdUlDUW5mV0ppeTctdXZPVXpFRWs0TlAxa0dkWjI0SFFmSlNkYXVtNF96dWM2MnNpQWxPczFLUDJjaWZjRm9JZFZ4dXBqbTM0UHhpUU5tdjNwUzAyZDZvT0NaaHFPbjhWSE5hVEZyNlR2QTBRRHBsM1dXazNEamN4M1JwOHhtNlBJZE8tdDFGaGx0bGYwbEwtTDNHYw?oc=5",
+        "sentiment": "positive",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
       {
         "headline": "Impressive Earnings May Not Tell The Whole Story For Filatex India (NSE:FILATEX) - Simply Wall St",
         "source": "Simply Wall St",
@@ -215,10 +224,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Filatex India Limited (NSE:FILATEX) Allocates 5,58,025 Equity Shares via Employee Stock Option Scheme 2015 - Kalkine Media",
-        "source": "Kalkine Media",
-        "published": "Mon, 07 Dec 2026 09:38:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQ01UWW1kYVJneHdWWlRoRHFqMlZ4YkVncDI5ZlQzSHdIbEU0Q0FyRU5vVUV2VVJfSkZrYy05MkpLUTNKVDRVTWp0N2FSY1NlWnRUUzU2bFVlT2QxYlVnUnpKYjQ2c050Sk1MeFlWNmNMcGdsU3J6Y0JnQzliMnZ3bWJ3WlZ2Rlh4bmhRWGhIY0FzRVFFSkpSclRKWGE1bjd5YlRaNDliUjd4YUNKUnY2ckxXbzFEOEZocW9oblJSZDJWQzhEMy1YaFBwckU2QW4xVEF1M3lZRXdZQVRheHhISHRB?oc=5",
+        "headline": "Minor Fire Incident Occurred at Filatex India Ltd's Dahej Plant - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Sat, 03 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXJWbEJfb1BJd1JSSFVGazVFa3MtYUhQYXNzdl9OQnlaQkhYX3AyeTNOX0lrWkVrUVN4Q1ZjeS15VTMzWFZSYTk2U2tKdmc0TUFjbG5RcUlNdmFwSWhQOHR2VjUtWUpZdUR4c0JBdWFTenRMWHRVOGNYQUNwM3lMUFpVYmhzeWRIZFl1Mk1Gb1Ruc3hKSERXR211S2FlbjhqdFYwY1ln?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -233,12 +242,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Filatex India shareholders approve \u20b90.30 per share dividend for FY26 - scanx.trade",
+        "headline": "Filatex India incorporates Ecosis Infinite in Spain for polyester yarn business - scanx.trade",
         "source": "scanx.trade",
-        "published": "Tue, 22 Sep 2026 13:23:07 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjROemFwaE5aaTRwR1MzZ3RJV2tCdlZkc3VPOFVRTjhMdUlDUW5mV0ppeTctdXZPVXpFRWs0TlAxa0dkWjI0SFFmSlNkYXVtNF96dWM2MnNpQWxPczFLUDJjaWZjRm9JZFZ4dXBqbTM0UHhpUU5tdjNwUzAyZDZvT0NaaHFPbjhWSE5hVEZyNlR2QTBRRHBsM1dXazNEamN4M1JwOHhtNlBJZE8tdDFGaGx0bGYwbEwtTDNHYw?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
+        "published": "Thu, 30 Jul 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2xyaDlITWpQTXVrVTg3Nmgta25kb2hxZXFwSF9VQkRDSGQzSTZvY01hNmhkN2g2aWJTR3BfcGlBX0hNU2NhQVlLdWJyNTVadlpnX3VlQ0FqQ3VNSWlOaXNPRHpkQ3pvV1pqOHJrTkpOLVdSYjhSQk9qT3l4cWFuVGt4Yy02YVRQRTNvV2xCc2UxS2U3SW1MMWktNTR1d0VwQkk1dmZuczdJTnhFSGZydWY4dUkyWFNITWttY0s2QXZJLTd4Yk5GR09vNzVxOUJfaEE?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -255,15 +264,6 @@
         "source": "Alice Blue",
         "published": "Sat, 05 Sep 2026 06:33:27 GMT",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPajM1M1JjZUZUeW92Tm1Tb3NyNVpRTjhHXzZYZ3dzYWl4TmpUWGFRVHlRbUJiTWU3OWhuWG90WENQeHVQMnRMclR6VGZuR2xIUUNaeVRPZVFGWjVZODRpX2FiY2I1TFhCN2x3MWpkZjg?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Filatex India incorporates Ecosis Infinite in Spain for polyester yarn business - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2xyaDlITWpQTXVrVTg3Nmgta25kb2hxZXFwSF9VQkRDSGQzSTZvY01hNmhkN2g2aWJTR3BfcGlBX0hNU2NhQVlLdWJyNTVadlpnX3VlQ0FqQ3VNSWlOaXNPRHpkQ3pvV1pqOHJrTkpOLVdSYjhSQk9qT3l4cWFuVGt4Yy02YVRQRTNvV2xCc2UxS2U3SW1MMWktNTR1d0VwQkk1dmZuczdJTnhFSGZydWY4dUkyWFNITWttY0s2QXZJLTd4Yk5GR09vNzVxOUJfaEE?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -314,19 +314,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Anurag Choudhary group sells 2.12% stake in Filatex India - scanx.trade",
+        "headline": "Filatex India Invests \u20b910 Crore in Ecosis Rights Issue - scanx.trade",
         "source": "scanx.trade",
-        "published": "Fri, 28 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmFTcHVqVTFHRnF5eGRvbHEzeU16cGZQeDR2N2FsZ2tuYkw4cXRZRC1PTmJkUGY2Uzg0WDUta3NrZHhFS0UxQ1VBRzNhY3p1VXNycjJudE9HXzBGNk5JSzV5aXcwTGpPUHlaQ0VLZk9CbUNreF9WQW9ZMFJ4TjJaQW5vWGJhSUVjZnA0U29OWjZVVzZ3TGpVdVBSMWpQS01DNXpySFFrQjBOYTVRUUgw?oc=5",
+        "published": "Tue, 12 May 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTzJIRmlESVFMd1FnYkQ4QUVDeVFrM3Q3QXF3SzE0YTQ3NkVQLVV6TnBOdklwd3MzUEZJaHdqN0xHdTJKZzI4UmxXamNYRzZBbHYzWmJLR0JYS0hsbHNmUG9oRXhJSnFLRUtpNmUzckh4bVdPRk9PRG96TFdGQktmcGN6ek5PRXJMSjJOdDd4QUZtOW8zekt4OS15LVF2d2Vqbl90V2FIVlhZWU1wVWEycVhQVndhQ0FnU3h4LUF2TERVbjRUMTBYUG9JTzE2YXVqOFRWYk92UzRfdkNJOHFF?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Filatex India Invests \u20b910 Crore in Ecosis Rights Issue - scanx.trade",
+        "headline": "Anurag Choudhary group sells 2.12% stake in Filatex India - scanx.trade",
         "source": "scanx.trade",
-        "published": "Tue, 12 May 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTzJIRmlESVFMd1FnYkQ4QUVDeVFrM3Q3QXF3SzE0YTQ3NkVQLVV6TnBOdklwd3MzUEZJaHdqN0xHdTJKZzI4UmxXamNYRzZBbHYzWmJLR0JYS0hsbHNmUG9oRXhJSnFLRUtpNmUzckh4bVdPRk9PRG96TFdGQktmcGN6ek5PRXJMSjJOdDd4QUZtOW8zekt4OS15LVF2d2Vqbl90V2FIVlhZWU1wVWEycVhQVndhQ0FnU3h4LUF2TERVbjRUMTBYUG9JTzE2YXVqOFRWYk92UzRfdkNJOHFF?oc=5",
+        "published": "Fri, 28 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmFTcHVqVTFHRnF5eGRvbHEzeU16cGZQeDR2N2FsZ2tuYkw4cXRZRC1PTmJkUGY2Uzg0WDUta3NrZHhFS0UxQ1VBRzNhY3p1VXNycjJudE9HXzBGNk5JSzV5aXcwTGpPUHlaQ0VLZk9CbUNreF9WQW9ZMFJ4TjJaQW5vWGJhSUVjZnA0U29OWjZVVzZ3TGpVdVBSMWpQS01DNXpySFFrQjBOYTVRUUgw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -341,21 +341,21 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Filatex India Limited Announces Subsidiary Name Change from Texfil to Ecosis Limited - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Thu, 12 Mar 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOUpic195ajdRd3hIWEpWTHJ1bGUzQ241ZXpxMTFyT0Y2a1RVUVZOdnBDcHhfWEVOakFlVkg2NW4yaWpkMHloNTZ0a1BudEVtMmdLWFF3MkdBeWxFUFVOMERZYmJaZnVPSHZPcktHbDRaQ0Jqekc4TDEzZXRqUWdoMHp5NXd5dEljaVhmRU9DOHhhTnNWa0RQZDBfRG0tV2dWMFFxTVBkRDN3UjlBcHZLNWl3bHVyNzAwcFdqVkpMZlVQVDkwa1BoemVQR2Z4M3JKUWRrXw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Filatex India Q4 FY26 Earnings Call: EBITDA Surges 34.5%, INR 690 Crore CAPEX Underway - scanx.trade",
         "source": "scanx.trade",
         "published": "Thu, 07 May 2026 14:44:56 GMT",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVmtPTHF5WWRFYTk2YjdfMkoyVU9hRHJDRTdUUE9FY21ZR2NBV3lrLW10cjFGcU9VQlk1MXM1LUtKLW5LUjd5eHVGaEVUQ2VCcHVEMzR1ZEFBVExKRGt1dWF4NGItMkY5ZzVJTE13QlBhMGpfRWVVNllqYnpKM2VpSWR4cEdTN3NjUHl6ODZyUkU3c3lSMVFaRjJCZUN5RmozUVI1R2tqX3NTTjVIZDJXR2dDNDVSbk9rWDE5bTRMRktHM21MOHhwUFM2blhhb1B0V1ctS0xYSzlkdlVzWEd1aEZB?oc=5",
         "sentiment": "positive",
         "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Filatex India Limited Announces Subsidiary Name Change from Texfil to Ecosis Limited - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Thu, 12 Mar 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOUpic195ajdRd3hIWEpWTHJ1bGUzQ241ZXpxMTFyT0Y2a1RVUVZOdnBDcHhfWEVOakFlVkg2NW4yaWpkMHloNTZ0a1BudEVtMmdLWFF3MkdBeWxFUFVOMERZYmJaZnVPSHZPcktHbDRaQ0Jqekc4TDEzZXRqUWdoMHp5NXd5dEljaVhmRU9DOHhhTnNWa0RQZDBfRG0tV2dWMFFxTVBkRDN3UjlBcHZLNWl3bHVyNzAwcFdqVkpMZlVQVDkwa1BoemVQR2Z4M3JKUWRrXw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -413,15 +413,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "FILATEX Stock Price and Chart \u2014 NSE:FILATEX - TradingView",
-        "source": "TradingView",
-        "published": "Mon, 31 Jul 2017 01:50:22 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JZ2MyZDJoZ1F2SGw5Mm5TN1FmNHZ5NW5sVk5TTk9BX1hobE14LWxmR0lyZ1Z3WTdxNWNZdDY1QlRveERFZzI1LS1RVUVRNGc4dFV2NHdMZThsamxy?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Filatex India Reports Strong Q2 FY26 Performance with Revenue Growth and Margin Expansion - scanx.trade",
         "source": "scanx.trade",
         "published": "Mon, 10 Nov 2025 08:00:00 GMT",
@@ -431,19 +422,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Filatex India (NSEI:FILATEX) - Stock Analysis - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Sat, 02 Dec 2017 07:19:54 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb0FLNTZBMVFYc2tJaHNZRTFWelo0d0ptRnJaVC1SMTlNVC1MQjJsWUw1RnRwVWRYaXBHUzFRZnVHR3VjdVl2NC1kdTF5S1pKX3AtNlJ0aGhhemgxTGNsQlIyMUlFTWhEVjFBQVZBeVg4MlBqdWMtMUxEZmhhdEd2UlVoejF0SFZnN0E?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Filatex India Expands Yarn Production and Launches Steam Power Project - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Wed, 23 Apr 2025 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbTFoSXg3VHVGeTFvNHRCZmM2RXdnWnNFZlZSdzZjbXhVbXlkQmR3aWQ0SG1uWXFzTnpPRU5laDVNUDEwTXlEZ1R4d3FuYW0xSGhKMXB1emEzbzlZYTRTWjZIT21QZnZYUzRmRnFHdlZGaUVVXzJ3aGx4c1RvNXJzS0hPZ0s0ajRWQkFYSGFMZUZKRnZEb05fNnFfc0R0SEJQLXkyd0ltZjRmVmpfRW1DVWdtVnBUSVJXSHhFbTdXT0F2eFU?oc=5",
+        "headline": "FILATEX Stock Price and Chart \u2014 NSE:FILATEX - TradingView",
+        "source": "TradingView",
+        "published": "Mon, 31 Jul 2017 01:50:22 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JZ2MyZDJoZ1F2SGw5Mm5TN1FmNHZ5NW5sVk5TTk9BX1hobE14LWxmR0lyZ1Z3WTdxNWNZdDY1QlRveERFZzI1LS1RVUVRNGc4dFV2NHdMZThsamxy?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -458,6 +440,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Filatex India Expands Yarn Production and Launches Steam Power Project - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Wed, 23 Apr 2025 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbTFoSXg3VHVGeTFvNHRCZmM2RXdnWnNFZlZSdzZjbXhVbXlkQmR3aWQ0SG1uWXFzTnpPRU5laDVNUDEwTXlEZ1R4d3FuYW0xSGhKMXB1emEzbzlZYTRTWjZIT21QZnZYUzRmRnFHdlZGaUVVXzJ3aGx4c1RvNXJzS0hPZ0s0ajRWQkFYSGFMZUZKRnZEb05fNnFfc0R0SEJQLXkyd0ltZjRmVmpfRW1DVWdtVnBUSVJXSHhFbTdXT0F2eFU?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Filatex India Reports Minor Fire at Dadra Plant, Estimates Rs 4-5 Crore Loss - scanx.trade",
         "source": "scanx.trade",
         "published": "Fri, 17 Oct 2025 07:00:00 GMT",
@@ -467,19 +458,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Filatex India (BSE:526227) - Stock Analysis - Simply Wall St",
+        "headline": "Filatex India (NSEI:FILATEX) - Stock Analysis - Simply Wall St",
         "source": "Simply Wall St",
-        "published": "Fri, 01 Dec 2017 14:43:03 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVdxRl9KT3Z5bV8tZ2hFWmhmanJwdDBZT2hsWXJtclBKbEFMQl9DRG1HNUFOMFlNVmFSWGtLREFxdkd5X0dVaU55OExSbGxiY2lXY0dQQU5XM3piVWNIX0hseW0wTUFLUEZGNkh1aHowWV9WTnk5alFGLWdyU1pLMnhEeDFUaEdE?oc=5",
+        "published": "Sat, 02 Dec 2017 07:19:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb0FLNTZBMVFYc2tJaHNZRTFWelo0d0ptRnJaVC1SMTlNVC1MQjJsWUw1RnRwVWRYaXBHUzFRZnVHR3VjdVl2NC1kdTF5S1pKX3AtNlJ0aGhhemgxTGNsQlIyMUlFTWhEVjFBQVZBeVg4MlBqdWMtMUxEZmhhdEd2UlVoejF0SFZnN0E?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Minor Fire Incident Occurred at Filatex India Ltd's Dahej Plant - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Sat, 03 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXJWbEJfb1BJd1JSSFVGazVFa3MtYUhQYXNzdl9OQnlaQkhYX3AyeTNOX0lrWkVrUVN4Q1ZjeS15VTMzWFZSYTk2U2tKdmc0TUFjbG5RcUlNdmFwSWhQOHR2VjUtWUpZdUR4c0JBdWFTenRMWHRVOGNYQUNwM3lMUFpVYmhzeWRIZFl1Mk1Gb1Ruc3hKSERXR211S2FlbjhqdFYwY1ln?oc=5",
+        "headline": "Filatex India (BSE:526227) - Stock Analysis - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Fri, 01 Dec 2017 14:43:03 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVdxRl9KT3Z5bV8tZ2hFWmhmanJwdDBZT2hsWXJtclBKbEFMQl9DRG1HNUFOMFlNVmFSWGtLREFxdkd5X0dVaU55OExSbGxiY2lXY0dQQU5XM3piVWNIX0hseW0wTUFLUEZGNkh1aHowWV9WTnk5alFGLWdyU1pLMnhEeDFUaEdE?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -494,6 +485,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Cupid and 7 Other Stocks in Which FII, DII, and Promoters Increased their Stake - Trade Brains",
+        "source": "Trade Brains",
+        "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV0tmb0xVeUUwVXBSMDB0X041Q3Z6TlJSZ1ZPSlJHUzdVdzhyS3F5Si1rc2QyWlpVR0szMnltMUg4MTY1LTJlUkJDaVFxUjVTZjA2T1RSYVdKZmd4dmxHRHZuSFkybGhzSGFuVVhSb2xZaUNqYkxnZXZycXRLS3hXM2dZa2h5VDBaNS1BNXczZ2hINVpTdlF6OG43V1dvN2lfLVBLLUxlRVI2LVJ6TkY3QWJyY1NMa2w0VW5zUzVsczNXUQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Textile stock jumps 9% after reporting 251% QoQ net profit growth; Announces expansion plans - Trade Brains",
         "source": "Trade Brains",
         "published": "Wed, 29 Jan 2025 08:00:00 GMT",
@@ -501,18 +501,9 @@
         "sentiment": "positive",
         "relevance": "medium",
         "verification_status": "unverified"
-      },
-      {
-        "headline": "Ecosis\u2122 and Decathlon Sports India sign MoU to expand use of Textile to Textile Recycled Polyester - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Thu, 11 Dec 2025 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeTZsSlV3X3pSd1ZkYnc1VFpBTFZwT2pLcEZFQ1VIeU9jSUhBeFdyNWpWeTBPTmxid3I2UTgyaVBLTUlHeEd4OVRNZUVvNkNvdnAtUVZRejlJRHJsX1g4anNuZVVqb2E0amhicVc3YTJBVTVXOF83cHlOZnRQU3FDdnRkZnNRTnozUl93clV6SFJFWGdnblJZOUNuckw3eUdZbnhEX3pDTi1QT1hsanBkZzd4VGFnMkl6Y2wyMA?oc=5",
-        "sentiment": "neutral",
-        "relevance": "low",
-        "verification_status": "unverified"
       }
     ],
-    "stored_new": 34,
+    "stored_new": 33,
     "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
     "_run_id": 1070
@@ -523,10 +514,10 @@
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 5.5% of price (>4%)",
+        "evidence": "ATR 5.4% of price (>4%)",
         "source": "computed",
         "date": "2026-12-16",
-        "detected_at": "2026-12-16 06:20:20.515847+00:00"
+        "detected_at": "2026-12-16 21:35:40.711605+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -538,47 +529,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0004570744307550543,
-    "atr_pct_of_price": 0.054572321062590204,
+    "atr_pct_of_price": 0.05413587448297413,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1069
   },
   "9_fundamental_score": 58.0,
-  "10_technical_score": 37.0,
+  "10_technical_score": 44.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 43.3,
+    "score": 48.2,
     "technical_view": {
       "timeframe": "daily",
-      "trend": "sideways",
-      "rsi_14": 49.87328862148227,
-      "macd_histogram": -0.932200867017249,
+      "trend": "bullish",
+      "rsi_14": 54.013676657627215,
+      "macd_histogram": -0.643480006441588,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
-      "low": 84.2,
-      "high": 87.2,
+      "low": 93.66,
+      "high": 96.71,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 72.2
+    "invalidation_level": 81.45
   },
   "13_long_term_assessment": {
-    "score": 51.7,
+    "score": 53.8,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 80.80797108530172,
+      "ema_200_daily": 80.51548834583632,
       "price_vs_ema_200": "above"
     },
     "business_classification": "insufficient_evidence"
   },
-  "14_investment_thesis": "Filatex India Limited (FILATEX) is classified as a 'insufficient_evidence' business with a sideways technical trend. Balanced research score 47.5/100 (fundamental 58.0, technical 37.0, data confidence 72.0, risk 10/100 higher=worse).",
+  "14_investment_thesis": "Filatex India Limited (FILATEX) is classified as a 'insufficient_evidence' business with a bullish technical trend. Balanced research score 51.0/100 (fundamental 58.0, technical 44.0, data confidence 72.0, risk 10/100 higher=worse).",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 72.2 (2x ATR under support)",
+    "Daily close below invalidation level 81.45 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -611,14 +602,14 @@
     "neutral"
   ],
   "combined_scores": {
-    "long_term": 51.7,
-    "short_term": 43.3,
-    "balanced": 47.5,
+    "long_term": 53.8,
+    "short_term": 48.2,
+    "balanced": 51.0,
     "risk_score_higher_is_worse": 10
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-16 11:50 IST",
+    "generated_at": "2026-12-17 03:05 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-24 06:02 IST"
   }

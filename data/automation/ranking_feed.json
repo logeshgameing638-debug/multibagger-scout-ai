@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16 11:50 IST",
-  "rotation_last_run_at": "2026-12-16 11:50 IST",
+  "generated_at": "2026-12-17 03:05 IST",
+  "rotation_last_run_at": "2026-12-17 03:05 IST",
   "cycle_started_at": "2026-11-19 09:36 IST",
-  "universe_size": 4968,
-  "ranked_count": 2275,
+  "universe_size": 4979,
+  "ranked_count": 2340,
   "excluded_count": 0,
   "top": [
     {
@@ -349,6 +349,24 @@
       "rank": 21
     },
     {
+      "symbol": "SHARDAMOTR",
+      "exchange": "NSE",
+      "verdict": "neutral - balanced 61.0, stored risk 0.0, partial data",
+      "name": "Sharda Motor Industries Limited",
+      "balanced": 61.0,
+      "long_term": 63.0,
+      "short_term": 59.0,
+      "risk": 0.0,
+      "data_confidence": 72.0,
+      "classification": "neutral",
+      "status": "partial",
+      "data_date": "2026-12-17 03:04 IST",
+      "missing_agents": [
+        "fundamental"
+      ],
+      "rank": 22
+    },
+    {
       "symbol": "JAYBARMARU",
       "exchange": "NSE",
       "verdict": "neutral - balanced 60.7, stored risk 10.0",
@@ -362,7 +380,7 @@
       "status": "complete",
       "data_date": "2026-12-01 08:55 IST",
       "missing_agents": [],
-      "rank": 22
+      "rank": 23
     },
     {
       "symbol": "CUPID",
@@ -378,7 +396,7 @@
       "status": "complete",
       "data_date": "2026-11-20 03:54 IST",
       "missing_agents": [],
-      "rank": 23
+      "rank": 24
     },
     {
       "symbol": "ENDURANCE",
@@ -393,22 +411,6 @@
       "classification": "neutral",
       "status": "complete",
       "data_date": "2026-11-21 02:28 IST",
-      "missing_agents": [],
-      "rank": 24
-    },
-    {
-      "symbol": "LTTS",
-      "exchange": "NSE",
-      "verdict": "neutral - balanced 60.5, stored risk 0.0",
-      "name": "L&T Technology Services Limited",
-      "balanced": 60.5,
-      "long_term": 59.9,
-      "short_term": 61.1,
-      "risk": 0.0,
-      "data_confidence": 72.0,
-      "classification": "neutral",
-      "status": "complete",
-      "data_date": "2026-12-05 02:48 IST",
       "missing_agents": [],
       "rank": 25
     }

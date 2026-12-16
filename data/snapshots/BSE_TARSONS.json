@@ -1,7 +1,7 @@
 {
   "symbol": "TARSONS",
   "exchange": "BSE",
-  "updated_at": "2026-12-16 11:50 IST",
+  "updated_at": "2026-12-17 02:57 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Tarsons Products Limited",
   "scores": {
     "fundamental": 25.0,
-    "technical": 16.0,
+    "technical": 31.0,
     "data_confidence": 72.0,
-    "risk": 10.0,
-    "long_term": 22.3,
-    "short_term": 18.7,
-    "balanced": 20.5
+    "risk": 20.0,
+    "long_term": 26.8,
+    "short_term": 29.2,
+    "balanced": 28.0
   },
   "classification": "neutral",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 188.5 (no industry benchmark): value 189 below all bands"
+          "P/E 191.5 (no industry benchmark): value 192 below all bands"
         ]
       },
       "industry_growth": {
@@ -103,15 +103,15 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 32: 0.0/7 (value 32 below all bands)",
+          "RSI 31: 0.0/7 (value 31.4 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 0.0,
+        "points": 15,
         "max": 15,
         "detail": [
-          "relative volume: value 0.253 below all bands"
+          "relative volume: value 2.57 vs threshold 1.5"
         ]
       },
       "price_structure": {
@@ -132,7 +132,7 @@
         "points": 0,
         "max": 15,
         "detail": [
-          "last bar provisional (intraday): breakout confirmation withheld"
+          "no confirmed breakout"
         ]
       }
     },
@@ -178,10 +178,11 @@
     },
     "risk": {
       "findings_contribution": {
-        "points": 10,
+        "points": 20,
         "max": 100,
         "detail": [
-          "high_valuation (moderate): +10"
+          "high_valuation (moderate): +10",
+          "high_volatility (moderate): +10"
         ]
       },
       "classification": "MODERATE",
@@ -204,10 +205,10 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 32.02242675153916,
+    "rsi_14": 31.366499714699174,
     "breakout": false,
     "breakdown": false,
-    "support": 268.04998779296875,
+    "support": 269.25,
     "resistance": 315.70001220703125,
     "trend": "sideways"
   }

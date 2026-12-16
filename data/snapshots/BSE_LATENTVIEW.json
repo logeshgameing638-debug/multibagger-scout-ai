@@ -1,7 +1,7 @@
 {
   "symbol": "LATENTVIEW",
   "exchange": "BSE",
-  "updated_at": "2026-12-16 11:49 IST",
+  "updated_at": "2026-12-17 02:57 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -73,7 +73,7 @@
         "points": 6,
         "max": 10,
         "detail": [
-          "P/E 19.8 (no industry benchmark): value 19.8 vs threshold 25"
+          "P/E 19.6 (no industry benchmark): value 19.6 vs threshold 25"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 8.0,
         "max": 15,
         "detail": [
-          "RSI 39: 0.0/7 (value 39.1 below all bands)",
+          "RSI 42: 0.0/7 (value 41.7 below all bands)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.129 below all bands"
+          "relative volume: value 0.281 below all bands"
         ]
       },
       "price_structure": {
@@ -132,7 +132,7 @@
         "points": 0,
         "max": 15,
         "detail": [
-          "last bar provisional (intraday): breakout confirmation withheld"
+          "no confirmed breakout"
         ]
       }
     },
@@ -204,7 +204,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 39.14367994675308,
+    "rsi_14": 41.67020548647253,
     "breakout": false,
     "breakdown": false,
     "support": 187.64999389648438,

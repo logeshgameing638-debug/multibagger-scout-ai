@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T06:20:46Z",
+  "as_of": "2026-12-16T21:36:10Z",
   "source": "api.mfapi.in (free mirror of AMFI NAV history)",
   "basis": "Computed on daily NAV history (source: api.mfapi.in, a free mirror of AMFI data), not exchange market price. Informational only - no trade entries, stop-losses or targets are derived from NAV. Market-price technical setups for ETFs remain unavailable on free data. Splits are adjusted only for corporate actions verified against exchange/issuer sources. NAV-change returns exclude dividend/distribution reinvestment and are not investor total returns.",
   "etfs": {
@@ -215,25 +215,25 @@
       "sessions": 2495
     },
     "MON100": {
-      "nav": 233.7512,
-      "nav_date": "2026-12-14",
-      "ema_20": 244.0221,
-      "ema_50": 254.6889,
-      "ema_200": 255.488,
-      "rsi_14": 38.2,
+      "nav": 231.2706,
+      "nav_date": "2026-12-15",
+      "ema_20": 242.8077,
+      "ema_50": 253.7706,
+      "ema_200": 255.247,
+      "rsi_14": 36.6,
       "trend_vs_ema50": "below",
       "trend_vs_ema200": "below",
       "nav_52w_high": 294.7333,
       "nav_52w_low": 211.8539,
-      "pct_from_52w_high": -20.69,
-      "pct_from_52w_low": 10.34,
-      "return_1m_pct": -9.15,
-      "return_6m_pct": -17.19,
-      "return_1y_pct": 5.03,
+      "pct_from_52w_high": -21.53,
+      "pct_from_52w_low": 9.17,
+      "return_1m_pct": -10.12,
+      "return_6m_pct": -16.37,
+      "return_1y_pct": 4.17,
       "status": "ok",
       "scheme_code": 114984,
       "adjustment": "adjusted x10 pre-2021-06-17",
-      "sessions": 3867,
+      "sessions": 3868,
       "adjustment_sources": [
         "NSE circular CML48556, Listing ref 0609/2021, 11 Jun 2021 (fund listed as symbol N100, now MON100): face value 10 -> 1, effective 17 Jun 2021: https://archives.nseindia.com/content/circulars/CML48556.pdf"
       ]

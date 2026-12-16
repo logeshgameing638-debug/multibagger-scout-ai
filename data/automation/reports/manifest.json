@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 11:50 IST",
+  "generated_at": "2026-12-17 03:05 IST",
   "reports": [
     {
       "symbol": "HEROMOTOCO",
@@ -151,7 +151,7 @@
         "business": "success",
         "valuation": "success",
         "risk": "success",
-        "news": "success",
+        "news": "failed",
         "scoring": "success"
       },
       "file": "data/automation/reports/NSE_ROLEXRINGS.json",
@@ -171,7 +171,7 @@
         "business": "success",
         "valuation": "success",
         "risk": "success",
-        "news": "success",
+        "news": "failed",
         "scoring": "success"
       },
       "file": "data/automation/reports/BSE_TPLPLASTEH.json",
