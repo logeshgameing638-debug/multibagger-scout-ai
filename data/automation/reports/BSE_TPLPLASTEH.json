@@ -5,11 +5,11 @@
     "name": "TPL Plastech Limited",
     "sector": "Consumer Cyclical",
     "industry": "Packaging & Containers",
-    "market_cap": 6257400832,
+    "market_cap": 6117775360,
     "website": "https://www.tplplastech.in"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-15 10:34:38.584998+00:00",
+    "generated_at": "2026-12-16 06:20:39.482896+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -74,38 +74,38 @@
     "_run_id": 1107
   },
   "4_technical_analysis": {
-    "assessment": "bullish",
+    "assessment": "sideways",
     "daily": {
       "timeframe": "1d",
-      "last_close": 80.22000122070312,
+      "last_close": 78.43000030517578,
       "emas": {
-        "ema_20": 78.75346645099752,
-        "ema_50": 74.62484437968568,
-        "ema_100": 72.80537789413384,
-        "ema_200": 71.96228594396088
+        "ema_20": 78.58299017332826,
+        "ema_50": 74.55464826535128,
+        "ema_100": 72.76993233144282,
+        "ema_200": 71.94447336743504
       },
       "smas": {
-        "sma_20": 78.46949996948243,
-        "sma_50": 71.91959983825683,
-        "sma_100": 72.75939968109131,
-        "sma_200": 70.2888497543335
+        "sma_20": 78.37999992370605,
+        "sma_50": 71.88379981994629,
+        "sma_100": 72.74149967193604,
+        "sma_200": 70.27989974975586
       },
-      "rsi_14": 54.617421948120466,
+      "rsi_14": 51.9027399594698,
       "macd": {
-        "macd_line": 3.1035817229625877,
-        "signal_line": 3.3986177802644324,
-        "histogram": -0.2950360573018447
+        "macd_line": 2.9607896271370464,
+        "signal_line": 3.370059361099324,
+        "histogram": -0.4092697339622777
       },
-      "adx_14": 33.15592604076839,
-      "atr_14": 5.062112934233624,
+      "adx_14": 32.98463903875606,
+      "atr_14": 5.059970164283847,
       "bollinger": {
-        "middle": 78.46949996948243,
-        "upper": 89.10975951377199,
-        "lower": 67.82924042519286
+        "middle": 78.37999992370605,
+        "upper": 88.98832768999509,
+        "lower": 67.77167215741702
       },
-      "volume_sma_20": 47097.3,
-      "relative_volume": 0.29273440303371956,
-      "support": 69.5,
+      "volume_sma_20": 46505.2,
+      "relative_volume": 0.04182327997729286,
+      "support": 65.2300033569336,
       "resistance": 94.58000183105469,
       "price_structure": {
         "structure": "consolidation / mixed",
@@ -114,25 +114,25 @@
         "lower_highs": false,
         "lower_lows": true
       },
-      "trend": "bullish",
+      "trend": "sideways",
       "trend_strength": "strong",
       "breakout": false,
       "breakdown": false,
       "momentum_divergence": null,
       "entry_zone": {
-        "low": 69.5,
-        "high": 72.03,
+        "low": 65.23,
+        "high": 67.76,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 59.38,
-      "atr_risk_distance": 5.062112934233624,
+      "invalidation_level": 55.11,
+      "atr_risk_distance": 5.059970164283847,
       "provisional_last_bar": true
     },
     "short_term_report": {
       "timeframe": "daily",
-      "trend": "bullish",
-      "rsi_14": 54.617421948120466,
-      "macd_histogram": -0.2950360573018447,
+      "trend": "sideways",
+      "rsi_14": 51.9027399594698,
+      "macd_histogram": -0.4092697339622777,
       "breakout": false,
       "breakdown": false
     },
@@ -142,7 +142,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 71.96228594396088,
+      "ema_200_daily": 71.94447336743504,
       "price_vs_ema_200": "above"
     }
   },
@@ -155,7 +155,7 @@
     ],
     "sector": "Consumer Cyclical",
     "industry": "Packaging & Containers",
-    "market_cap": 6257400832,
+    "market_cap": 6117775360,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -170,13 +170,13 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 19.807407,
-      "pe_forward": 4.386003,
-      "pb": 3.6169348,
-      "ev_ebitda": 12.902,
-      "ev_sales": 1.314,
+      "pe_trailing": 19.36543,
+      "pe_forward": 4.2881355,
+      "pb": 3.536228,
+      "ev_ebitda": 12.943,
+      "ev_sales": 1.319,
       "peg": 0.97,
-      "dividend_yield": 1.63,
+      "dividend_yield": 1.62,
       "industry_pe": null
     },
     "valuation_view_vs_industry": null,
@@ -200,8 +200,8 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -0.05958075339093859,
-    "current_price": 80.22000122070312,
+    "margin_of_safety_vs_base_case": -0.03593764082818975,
+    "current_price": 78.43000030517578,
     "_run_id": 1110
   },
   "7_news_intelligence": {
@@ -270,21 +270,21 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TPL Plastech Q2 EBITDA up 15% to \u20b9137M; margins contract to 9.24% - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Wed, 04 Nov 2026 16:31:46 GMT",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQy13dUxGSVJHUks2MS1NalVnMk9iUjFMSEZ2Y2JKUHNnQjlqVGJQaF9TUmVYaEsybFRtaEJETnhPaXVIS1dNSjk2M3UxcU9ORG5yTFQ5MkJpZl85R3ZGX2lkSkJyeDF0c25RVDJQTG05WGlvUmEtcjFQUW53THJHdmVnaHAwV0R6TGswMkdZM1g4LTkyajh5T1lCeTN0ZXVVTDZPLXlIT0FQUG05UXREUmVn?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "TPL Plastech (NSEI:TPLPLASTEH) - Stock Analysis - Simply Wall St",
         "source": "Simply Wall St",
         "published": "Tue, 08 Nov 2022 16:15:54 GMT",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVnRTb2NFY1BHQi1rNXpPcEJtRC02WUNzdXdfQ1B0NldRQTFJRVhEM2VjVmdMbEtMRXhON3JVcXM0U1c3Z1J3cUxKa1g3dnRkdmNfSExydVQ0M3hmOVMtS0hLQTg4R3ZZZlpYU1Z3RmpwS0QxNkRQWTNsVlZSVnFLcDdB?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "TPL Plastech Q2 EBITDA up 15% to \u20b9137M; margins contract to 9.24% - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Wed, 04 Nov 2026 16:31:46 GMT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQy13dUxGSVJHUks2MS1NalVnMk9iUjFMSEZ2Y2JKUHNnQjlqVGJQaF9TUmVYaEsybFRtaEJETnhPaXVIS1dNSjk2M3UxcU9ORG5yTFQ5MkJpZl85R3ZGX2lkSkJyeDF0c25RVDJQTG05WGlvUmEtcjFQUW53THJHdmVnaHAwV0R6TGswMkdZM1g4LTkyajh5T1lCeTN0ZXVVTDZPLXlIT0FQUG05UXREUmVn?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -335,10 +335,10 @@
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 6.3% of price (>4%)",
+        "evidence": "ATR 6.5% of price (>4%)",
         "source": "computed",
-        "date": "2026-12-15",
-        "detected_at": "2026-12-15 10:34:38.337907+00:00"
+        "date": "2026-12-16",
+        "detected_at": "2026-12-16 06:20:39.197374+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -350,47 +350,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.06310287780109379,
+    "atr_pct_of_price": 0.06451574836918529,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1111
   },
   "9_fundamental_score": 64.0,
-  "10_technical_score": 44.0,
+  "10_technical_score": 37.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 50.0,
+    "score": 45.1,
     "technical_view": {
       "timeframe": "daily",
-      "trend": "bullish",
-      "rsi_14": 54.617421948120466,
-      "macd_histogram": -0.2950360573018447,
+      "trend": "sideways",
+      "rsi_14": 51.9027399594698,
+      "macd_histogram": -0.4092697339622777,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
-      "low": 69.5,
-      "high": 72.03,
+      "low": 65.23,
+      "high": 67.76,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 59.38
+    "invalidation_level": 55.11
   },
   "13_long_term_assessment": {
-    "score": 58.0,
+    "score": 55.9,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 71.96228594396088,
+      "ema_200_daily": 71.94447336743504,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "TPL Plastech Limited (TPLPLASTEH) is classified as a 'average' business with a bullish technical trend. Balanced research score 54.0/100 (fundamental 64.0, technical 44.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 17.2% (>15%): capital allocated effectively.",
+  "14_investment_thesis": "TPL Plastech Limited (TPLPLASTEH) is classified as a 'average' business with a sideways technical trend. Balanced research score 50.5/100 (fundamental 64.0, technical 37.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 17.2% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 59.38 (2x ATR under support)",
+    "Daily close below invalidation level 55.11 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -423,14 +423,14 @@
     "neutral"
   ],
   "combined_scores": {
-    "long_term": 58.0,
-    "short_term": 50.0,
-    "balanced": 54.0,
+    "long_term": 55.9,
+    "short_term": 45.1,
+    "balanced": 50.5,
     "risk_score_higher_is_worse": 10
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-15 16:04 IST",
+    "generated_at": "2026-12-16 11:50 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-25 04:24 IST"
   }
