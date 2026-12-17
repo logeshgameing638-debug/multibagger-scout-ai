@@ -1,7 +1,7 @@
 {
   "symbol": "KSOLVES",
   "exchange": "BSE",
-  "updated_at": "2026-12-17 03:05 IST",
+  "updated_at": "2026-12-18 00:44 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Ksolves India Limited",
   "scores": {
     "fundamental": 64.0,
-    "technical": 27.0,
+    "technical": 42.0,
     "data_confidence": 72.0,
     "risk": 0.0,
-    "long_term": 52.9,
-    "short_term": 38.1,
-    "balanced": 45.5
+    "long_term": 57.4,
+    "short_term": 48.6,
+    "balanced": 53.0
   },
   "classification": "neutral",
   "explanation": {
@@ -103,15 +103,15 @@
         "points": 8.0,
         "max": 15,
         "detail": [
-          "RSI 42: 0.0/7 (value 42.2 below all bands)",
+          "RSI 39: 0.0/7 (value 38.9 below all bands)",
           "MACD histogram positive: 8.0/8"
         ]
       },
       "volume": {
-        "points": 0.0,
+        "points": 15,
         "max": 15,
         "detail": [
-          "relative volume: value 0.601 below all bands"
+          "relative volume: value 1.61 vs threshold 1.5"
         ]
       },
       "price_structure": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1040 validated daily bars (value 1.04e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1041 validated daily bars (value 1.04e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -204,7 +204,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 42.24706908534279,
+    "rsi_14": 38.89311776158073,
     "breakout": false,
     "breakdown": false,
     "support": 198.0,

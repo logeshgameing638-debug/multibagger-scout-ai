@@ -97,7 +97,7 @@
   "AAATECH": {
     "balanced": 30.0,
     "classification": "neutral",
-    "updated_at": "2026-11-19 09:36 IST"
+    "updated_at": "2026-12-18 00:47 IST"
   },
   "AADHARHFC": {
     "balanced": 24.0,
@@ -140,9 +140,9 @@
     "updated_at": "2026-11-24 06:03 IST"
   },
   "AARTIPHARM": {
-    "balanced": 43.5,
-    "classification": "neutral",
-    "updated_at": "2026-11-19 09:37 IST"
+    "balanced": 46.5,
+    "classification": "strong_technical_trend",
+    "updated_at": "2026-12-18 00:48 IST"
   },
   "AARTISURF": {
     "balanced": 38.5,
@@ -270,9 +270,9 @@
     "updated_at": "2026-12-17 03:01 IST"
   },
   "ACI": {
-    "balanced": 28.5,
+    "balanced": 41.0,
     "classification": "neutral",
-    "updated_at": "2026-11-19 09:38 IST"
+    "updated_at": "2026-12-18 00:46 IST"
   },
   "ACL": {
     "balanced": 24.5,
@@ -405,9 +405,9 @@
     "updated_at": "2026-11-19 09:39 IST"
   },
   "AERONEU": {
-    "balanced": 42.0,
+    "balanced": 42.5,
     "classification": "neutral",
-    "updated_at": "2026-11-19 09:39 IST"
+    "updated_at": "2026-12-18 00:48 IST"
   },
   "AEROPLANE": {
     "balanced": 36.5,
@@ -435,9 +435,9 @@
     "updated_at": "2026-11-19 09:39 IST"
   },
   "AFSL": {
-    "balanced": 34.5,
+    "balanced": 41.0,
     "classification": "neutral",
-    "updated_at": "2026-11-19 09:39 IST"
+    "updated_at": "2026-12-18 00:48 IST"
   },
   "AGARIND": {
     "balanced": 38.0,
@@ -505,9 +505,9 @@
     "updated_at": "2026-12-09 05:27 IST"
   },
   "AIRAN": {
-    "balanced": 39.5,
+    "balanced": 38.2,
     "classification": "neutral",
-    "updated_at": "2026-11-19 09:57 IST"
+    "updated_at": "2026-12-18 00:49 IST"
   },
   "AIROLAM": {
     "balanced": 29.8,
@@ -1035,9 +1035,9 @@
     "updated_at": "2026-11-24 06:02 IST"
   },
   "ASHIKAG": {
-    "balanced": 19.5,
+    "balanced": 35.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 09:32 IST"
+    "updated_at": "2026-12-18 00:48 IST"
   },
   "ASHIMASYN": {
     "balanced": 25.5,
@@ -1140,9 +1140,9 @@
     "updated_at": "2026-11-19 20:36 IST"
   },
   "ATALREAL": {
-    "balanced": 35.0,
+    "balanced": 37.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 09:33 IST"
+    "updated_at": "2026-12-18 00:50 IST"
   },
   "ATAM": {
     "balanced": 25.5,
@@ -1245,9 +1245,9 @@
     "updated_at": "2026-12-11 11:49 IST"
   },
   "AVALON": {
-    "balanced": 38.0,
+    "balanced": 49.5,
     "classification": "neutral",
-    "updated_at": "2026-11-19 14:08 IST"
+    "updated_at": "2026-12-18 00:49 IST"
   },
   "AVANCE": {
     "balanced": 29.5,
@@ -1265,9 +1265,9 @@
     "updated_at": "2026-11-20 02:50 IST"
   },
   "AVG": {
-    "balanced": 40.0,
+    "balanced": 31.0,
     "classification": "neutral",
-    "updated_at": "2026-11-19 14:08 IST"
+    "updated_at": "2026-12-18 00:50 IST"
   },
   "AVL": {
     "balanced": 40.0,
@@ -1489,6 +1489,11 @@
     "classification": "high_risk",
     "updated_at": "2026-12-03 20:58 IST"
   },
+  "BANKADD": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:48 IST"
+  },
   "BANKBARODA": {
     "balanced": 22.0,
     "classification": "neutral",
@@ -1560,9 +1565,9 @@
     "updated_at": "2026-11-19 14:11 IST"
   },
   "BBTCL": {
-    "balanced": 46.8,
+    "balanced": 37.8,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 14:12 IST"
+    "updated_at": "2026-12-18 00:47 IST"
   },
   "BCG": {
     "balanced": 25.5,
@@ -1755,9 +1760,9 @@
     "updated_at": "2026-12-10 09:24 IST"
   },
   "BIKAJI": {
-    "balanced": 43.5,
+    "balanced": 42.5,
     "classification": "neutral",
-    "updated_at": "2026-11-19 14:14 IST"
+    "updated_at": "2026-12-18 00:46 IST"
   },
   "BIL": {
     "balanced": 35.5,
@@ -1810,9 +1815,9 @@
     "updated_at": "2026-11-20 03:55 IST"
   },
   "BLAL": {
-    "balanced": 39.5,
+    "balanced": 35.0,
     "classification": "neutral",
-    "updated_at": "2026-11-19 14:14 IST"
+    "updated_at": "2026-12-18 00:50 IST"
   },
   "BLBLIMITED": {
     "balanced": 41.5,
@@ -1990,9 +1995,9 @@
     "updated_at": "2026-11-19 20:39 IST"
   },
   "BRIGHTOUTD": {
-    "balanced": 25.5,
+    "balanced": 42.5,
     "classification": "neutral",
-    "updated_at": "2026-11-19 20:39 IST"
+    "updated_at": "2026-12-18 00:49 IST"
   },
   "BRITANNIA": {
     "balanced": 57.5,
@@ -2463,6 +2468,11 @@
     "balanced": 47.8,
     "classification": "neutral",
     "updated_at": "2026-11-20 02:50 IST"
+  },
+  "COMMOIETF": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:47 IST"
   },
   "COMPEAU": {
     "balanced": 33.5,
@@ -3629,6 +3639,11 @@
     "classification": "neutral",
     "updated_at": "2026-11-24 06:02 IST"
   },
+  "FINIETF": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:47 IST"
+  },
   "FINKURVE": {
     "balanced": 24.5,
     "classification": "high_risk",
@@ -4539,10 +4554,35 @@
     "classification": "neutral",
     "updated_at": "2026-11-26 03:40 IST"
   },
+  "HDFCBSE500": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:49 IST"
+  },
+  "HDFCGROWTH": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:45 IST"
+  },
   "HDFCLIFE": {
     "balanced": 40.0,
     "classification": "neutral",
     "updated_at": "2026-11-26 03:40 IST"
+  },
+  "HDFCLOWVOL": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:45 IST"
+  },
+  "HDFCMID150": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:49 IST"
+  },
+  "HDFCMOMENT": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:45 IST"
   },
   "HDFCNEXT50": {
     "balanced": 1.0,
@@ -4559,15 +4599,40 @@
     "classification": "insufficient_evidence",
     "updated_at": "2026-12-15 16:03 IST"
   },
+  "HDFCNIFIT": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:46 IST"
+  },
   "HDFCNIFTY": {
     "balanced": 1.0,
     "classification": "insufficient_evidence",
     "updated_at": "2026-12-10 09:20 IST"
   },
+  "HDFCPVTBAN": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:46 IST"
+  },
+  "HDFCQUAL": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:44 IST"
+  },
   "HDFCSENSEX": {
     "balanced": 1.0,
     "classification": "insufficient_evidence",
     "updated_at": "2026-12-10 09:20 IST"
+  },
+  "HDFCSML250": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:49 IST"
+  },
+  "HDFCVALUE": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:45 IST"
   },
   "HDFIRE": {
     "balanced": 24.0,
@@ -7327,7 +7392,7 @@
   "MOMENTUM": {
     "balanced": 1.0,
     "classification": "insufficient_evidence",
-    "updated_at": "2026-12-17 03:04 IST"
+    "updated_at": "2026-12-18 00:44 IST"
   },
   "MOMOMENTUM": {
     "balanced": 1.0,
@@ -7372,7 +7437,7 @@
   "MOQUALITY": {
     "balanced": 1.0,
     "classification": "insufficient_evidence",
-    "updated_at": "2026-12-17 03:04 IST"
+    "updated_at": "2026-12-18 00:44 IST"
   },
   "MOSCHIP": {
     "balanced": 36.5,
@@ -7402,7 +7467,7 @@
   "MOVALUE": {
     "balanced": 1.0,
     "classification": "insufficient_evidence",
-    "updated_at": "2026-12-17 03:04 IST"
+    "updated_at": "2026-12-18 00:44 IST"
   },
   "MPHASIS": {
     "balanced": 43.8,
@@ -7852,7 +7917,7 @@
   "NIFTYQLITY": {
     "balanced": 1.0,
     "classification": "insufficient_evidence",
-    "updated_at": "2026-12-17 03:04 IST"
+    "updated_at": "2026-12-18 00:43 IST"
   },
   "NIITLTD": {
     "balanced": 38.0,
@@ -8923,6 +8988,11 @@
     "balanced": 29.5,
     "classification": "neutral",
     "updated_at": "2026-12-12 11:52 IST"
+  },
+  "PSUBNKIETF": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-18 00:49 IST"
   },
   "PTC": {
     "balanced": 43.0,
@@ -10214,170 +10284,295 @@
     "classification": "attractive_valuation",
     "updated_at": "2026-12-17 03:05 IST"
   },
-  "SHK": {
-    "balanced": 43.2,
+  "SHIVAUM": {
+    "balanced": 34.5,
     "classification": "neutral",
-    "updated_at": "2026-12-10 09:19 IST"
+    "updated_at": "2026-12-18 00:43 IST"
+  },
+  "SHK": {
+    "balanced": 31.8,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:44 IST"
   },
   "SHOPERSTOP": {
-    "balanced": 34.0,
+    "balanced": 39.0,
     "classification": "high_risk,attractive_valuation",
-    "updated_at": "2026-12-01 08:56 IST"
+    "updated_at": "2026-12-18 00:44 IST"
   },
   "SHRADDHA": {
-    "balanced": 40.5,
+    "balanced": 33.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-27 03:32 IST"
+    "updated_at": "2026-12-18 00:44 IST"
+  },
+  "SHRADHA": {
+    "balanced": 28.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:44 IST"
+  },
+  "SHREDIGCEM": {
+    "balanced": 30.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:44 IST"
+  },
+  "SHREECEM": {
+    "balanced": 39.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:44 IST"
+  },
+  "SHREEJISPG": {
+    "balanced": 51.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:44 IST"
   },
   "SHREEPUSHK": {
-    "balanced": 40.5,
+    "balanced": 43.5,
     "classification": "neutral",
-    "updated_at": "2026-12-09 05:30 IST"
+    "updated_at": "2026-12-18 00:44 IST"
   },
   "SHREYANIND": {
-    "balanced": 17.0,
+    "balanced": 24.0,
     "classification": "neutral",
-    "updated_at": "2026-11-20 03:57 IST"
+    "updated_at": "2026-12-18 00:44 IST"
   },
   "SHRIKRISH": {
-    "balanced": 24.0,
+    "balanced": 30.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-26 03:37 IST"
+    "updated_at": "2026-12-18 00:44 IST"
+  },
+  "SHRINGARMS": {
+    "balanced": 48.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:44 IST"
+  },
+  "SHRIPISTON": {
+    "balanced": 60.5,
+    "classification": "strong_technical_trend",
+    "updated_at": "2026-12-18 00:44 IST"
   },
   "SHRIRAMFIN": {
-    "balanced": 34.5,
+    "balanced": 29.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-20 02:36 IST"
+    "updated_at": "2026-12-18 00:45 IST"
   },
   "SHRIRAMPPS": {
     "balanced": 29.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-17 02:58 IST"
+    "updated_at": "2026-12-18 00:45 IST"
   },
   "SHRJAGP": {
-    "balanced": 52.2,
+    "balanced": 41.2,
     "classification": "neutral",
-    "updated_at": "2026-11-20 02:48 IST"
+    "updated_at": "2026-12-18 00:45 IST"
   },
   "SHUKRAMED": {
     "balanced": 1.0,
     "classification": "insufficient_evidence",
     "updated_at": "2026-11-25 04:20 IST"
   },
+  "SHUKRAPHAR": {
+    "balanced": 45.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:45 IST"
+  },
   "SHYAMCENT": {
-    "balanced": 37.5,
+    "balanced": 25.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-09 05:28 IST"
+    "updated_at": "2026-12-18 00:45 IST"
   },
   "SHYAMMETL": {
     "balanced": 40.8,
     "classification": "neutral",
-    "updated_at": "2026-12-16 11:45 IST"
+    "updated_at": "2026-12-18 00:45 IST"
   },
   "SHYAMTEL": {
-    "balanced": 39.0,
+    "balanced": 27.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-20 04:00 IST"
+    "updated_at": "2026-12-18 00:45 IST"
   },
   "SICAGEN": {
-    "balanced": 40.0,
+    "balanced": 39.2,
     "classification": "attractive_valuation",
-    "updated_at": "2026-12-03 21:00 IST"
+    "updated_at": "2026-12-18 00:45 IST"
   },
   "SICALLOG": {
-    "balanced": 23.5,
+    "balanced": 51.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-21 02:23 IST"
+    "updated_at": "2026-12-18 00:45 IST"
+  },
+  "SIEL": {
+    "balanced": 30.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:45 IST"
+  },
+  "SIEMENS": {
+    "balanced": 53.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:45 IST"
   },
   "SIGACHI": {
-    "balanced": 24.0,
+    "balanced": 20.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-16 11:49 IST"
+    "updated_at": "2026-12-18 00:46 IST"
+  },
+  "SIGMA": {
+    "balanced": 44.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:46 IST"
+  },
+  "SIGNATURE": {
+    "balanced": 45.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:46 IST"
+  },
+  "SIGNPOST": {
+    "balanced": 40.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:46 IST"
   },
   "SIKA": {
-    "balanced": 49.5,
+    "balanced": 46.5,
     "classification": "neutral",
-    "updated_at": "2026-11-24 06:01 IST"
+    "updated_at": "2026-12-18 00:46 IST"
   },
   "SIL": {
-    "balanced": 27.5,
+    "balanced": 32.5,
     "classification": "neutral",
-    "updated_at": "2026-11-25 04:28 IST"
+    "updated_at": "2026-12-18 00:46 IST"
+  },
+  "SILGO": {
+    "balanced": 22.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:46 IST"
   },
   "SILVERTUC": {
-    "balanced": 49.0,
+    "balanced": 49.5,
     "classification": "neutral",
-    "updated_at": "2026-12-17 03:02 IST"
+    "updated_at": "2026-12-18 00:46 IST"
   },
   "SIMPLEXINF": {
-    "balanced": 18.5,
+    "balanced": 39.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-24 06:02 IST"
+    "updated_at": "2026-12-18 00:46 IST"
+  },
+  "SIMPLXREA": {
+    "balanced": 22.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:46 IST"
   },
   "SINCLAIR": {
-    "balanced": 28.7,
+    "balanced": 34.5,
     "classification": "neutral",
-    "updated_at": "2026-11-21 02:28 IST"
+    "updated_at": "2026-12-18 00:46 IST"
   },
   "SINDHUTRAD": {
-    "balanced": 21.0,
+    "balanced": 44.5,
     "classification": "neutral",
-    "updated_at": "2026-11-27 03:34 IST"
+    "updated_at": "2026-12-18 00:47 IST"
+  },
+  "SINGERIND": {
+    "balanced": 17.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:47 IST"
+  },
+  "SINTERCOM": {
+    "balanced": 31.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:47 IST"
+  },
+  "SIRCA": {
+    "balanced": 45.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:47 IST"
   },
   "SIS": {
-    "balanced": 24.5,
+    "balanced": 34.0,
     "classification": "attractive_valuation",
-    "updated_at": "2026-12-11 11:49 IST"
+    "updated_at": "2026-12-18 00:47 IST"
+  },
+  "SIYSIL": {
+    "balanced": 56.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:47 IST"
   },
   "SJS": {
     "balanced": 51.5,
     "classification": "neutral",
-    "updated_at": "2026-12-16 11:49 IST"
+    "updated_at": "2026-12-18 00:47 IST"
   },
   "SJVN": {
-    "balanced": 26.0,
+    "balanced": 30.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-05 02:49 IST"
+    "updated_at": "2026-12-18 00:47 IST"
   },
-  "SKIPPER": {
+  "SKFINDIA": {
     "balanced": 42.0,
     "classification": "neutral",
-    "updated_at": "2026-12-09 05:22 IST"
+    "updated_at": "2026-12-18 00:47 IST"
+  },
+  "SKFINDUS": {
+    "balanced": 46.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:47 IST"
+  },
+  "SKIPPER": {
+    "balanced": 35.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:48 IST"
   },
   "SKMEGGPROD": {
-    "balanced": 46.2,
+    "balanced": 56.5,
     "classification": "neutral",
-    "updated_at": "2026-11-27 03:35 IST"
+    "updated_at": "2026-12-18 00:48 IST"
   },
   "SKYGOLD": {
-    "balanced": 46.5,
+    "balanced": 36.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-12 11:47 IST"
+    "updated_at": "2026-12-18 00:48 IST"
+  },
+  "SKYWAYS": {
+    "balanced": 37.8,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:48 IST"
   },
   "SMARTLINK": {
-    "balanced": 44.5,
+    "balanced": 43.0,
     "classification": "neutral",
-    "updated_at": "2026-11-28 03:19 IST"
+    "updated_at": "2026-12-18 00:48 IST"
+  },
+  "SMARTWORKS": {
+    "balanced": 37.0,
+    "classification": "high_risk,attractive_valuation",
+    "updated_at": "2026-12-18 00:48 IST"
   },
   "SMCGLOBAL": {
     "balanced": 27.0,
     "classification": "high_risk",
-    "updated_at": "2026-12-16 11:43 IST"
+    "updated_at": "2026-12-18 00:48 IST"
   },
   "SMGOLD": {
     "balanced": 37.5,
     "classification": "high_risk",
     "updated_at": "2026-12-12 11:48 IST"
   },
-  "SMSPHARMA": {
-    "balanced": 47.0,
+  "SMLMAH": {
+    "balanced": 38.0,
     "classification": "neutral",
-    "updated_at": "2026-12-02 17:02 IST"
+    "updated_at": "2026-12-18 00:48 IST"
+  },
+  "SMSPHARMA": {
+    "balanced": 44.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:48 IST"
+  },
+  "SMT": {
+    "balanced": 21.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:48 IST"
   },
   "SNOWMAN": {
-    "balanced": 44.0,
+    "balanced": 26.0,
     "classification": "attractive_valuation",
-    "updated_at": "2026-12-09 05:22 IST"
+    "updated_at": "2026-12-18 00:48 IST"
   },
   "SNXT50BEES": {
     "balanced": 28.5,
@@ -10390,69 +10585,99 @@
     "updated_at": "2026-12-15 15:55 IST"
   },
   "SOBHA": {
-    "balanced": 47.5,
-    "classification": "neutral",
-    "updated_at": "2026-12-02 17:00 IST"
-  },
-  "SOFTTECH": {
-    "balanced": 37.8,
-    "classification": "neutral",
-    "updated_at": "2026-12-17 03:00 IST"
-  },
-  "SOLARA": {
     "balanced": 41.5,
     "classification": "neutral",
-    "updated_at": "2026-12-12 11:46 IST"
+    "updated_at": "2026-12-18 00:49 IST"
+  },
+  "SOFTTECH": {
+    "balanced": 33.8,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:49 IST"
+  },
+  "SOLARA": {
+    "balanced": 44.5,
+    "classification": "strong_technical_trend",
+    "updated_at": "2026-12-18 00:49 IST"
+  },
+  "SOLARINDS": {
+    "balanced": 53.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:49 IST"
+  },
+  "SOLARWORLD": {
+    "balanced": 35.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:49 IST"
+  },
+  "SOLEX": {
+    "balanced": 41.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:49 IST"
   },
   "SOMANYCERA": {
-    "balanced": 42.5,
+    "balanced": 30.2,
     "classification": "attractive_valuation",
-    "updated_at": "2026-11-27 03:31 IST"
+    "updated_at": "2026-12-18 00:49 IST"
   },
   "SOMATEX": {
-    "balanced": 26.0,
+    "balanced": 34.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-21 02:23 IST"
+    "updated_at": "2026-12-18 00:49 IST"
   },
   "SOMICONVEY": {
-    "balanced": 32.8,
+    "balanced": 32.0,
     "classification": "attractive_valuation",
-    "updated_at": "2026-12-03 21:00 IST"
+    "updated_at": "2026-12-18 00:49 IST"
+  },
+  "SONA": {
+    "balanced": 41.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:49 IST"
   },
   "SONACOMS": {
-    "balanced": 50.5,
+    "balanced": 53.0,
     "classification": "neutral",
-    "updated_at": "2026-12-16 11:45 IST"
+    "updated_at": "2026-12-18 00:49 IST"
   },
   "SONAL": {
-    "balanced": 27.5,
+    "balanced": 25.5,
     "classification": "neutral",
-    "updated_at": "2026-12-09 05:24 IST"
+    "updated_at": "2026-12-18 00:50 IST"
+  },
+  "SONAMLTD": {
+    "balanced": 39.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:50 IST"
   },
   "SONATSOFTW": {
-    "balanced": 41.2,
+    "balanced": 37.2,
     "classification": "neutral",
-    "updated_at": "2026-11-27 03:37 IST"
+    "updated_at": "2026-12-18 00:50 IST"
   },
   "SOTL": {
-    "balanced": 42.2,
+    "balanced": 38.0,
     "classification": "neutral",
-    "updated_at": "2026-11-25 04:20 IST"
+    "updated_at": "2026-12-18 00:50 IST"
   },
   "SOUTHBANK": {
-    "balanced": 48.0,
+    "balanced": 36.5,
     "classification": "neutral",
-    "updated_at": "2026-11-27 03:37 IST"
+    "updated_at": "2026-12-18 00:50 IST"
+  },
+  "SOUTHWEST": {
+    "balanced": 33.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:50 IST"
   },
   "SPAL": {
-    "balanced": 55.8,
-    "classification": "attractive_valuation",
-    "updated_at": "2026-12-10 09:24 IST"
+    "balanced": 58.2,
+    "classification": "strong_technical_trend",
+    "updated_at": "2026-12-18 00:50 IST"
   },
   "SPANDANA": {
     "balanced": 22.0,
     "classification": "neutral",
-    "updated_at": "2026-12-15 15:58 IST"
+    "updated_at": "2026-12-18 00:50 IST"
   },
   "SPARC": {
     "balanced": 35.5,
@@ -10589,10 +10814,20 @@
     "classification": "neutral",
     "updated_at": "2026-11-19 20:36 IST"
   },
+  "SUDARSHAN": {
+    "balanced": 37.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:49 IST"
+  },
   "SUKHJITS": {
     "balanced": 37.5,
     "classification": "neutral",
     "updated_at": "2026-11-24 06:05 IST"
+  },
+  "SULA": {
+    "balanced": 24.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:47 IST"
   },
   "SUMEDHA": {
     "balanced": 37.5,
@@ -10772,7 +11007,7 @@
   "SYRMA": {
     "balanced": 50.5,
     "classification": "neutral",
-    "updated_at": "2026-12-17 03:04 IST"
+    "updated_at": "2026-12-18 00:43 IST"
   },
   "SYSTMTXC": {
     "balanced": 38.5,
@@ -11004,6 +11239,11 @@
     "classification": "neutral",
     "updated_at": "2026-11-26 03:35 IST"
   },
+  "TIPSFILMS": {
+    "balanced": 29.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:45 IST"
+  },
   "TIPSMUSIC": {
     "balanced": 52.5,
     "classification": "neutral",
@@ -11020,9 +11260,9 @@
     "updated_at": "2026-11-25 04:21 IST"
   },
   "TMB": {
-    "balanced": 24.5,
+    "balanced": 22.0,
     "classification": "high_risk",
-    "updated_at": "2026-12-17 03:05 IST"
+    "updated_at": "2026-12-18 00:44 IST"
   },
   "TNPL": {
     "balanced": 36.0,
@@ -11048,6 +11288,11 @@
     "balanced": 63.0,
     "classification": "neutral",
     "updated_at": "2026-11-25 04:24 IST"
+  },
+  "TRACXN": {
+    "balanced": 25.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-18 00:45 IST"
   },
   "TRANSCOR": {
     "balanced": 39.0,
@@ -11224,6 +11469,11 @@
     "classification": "high_risk",
     "updated_at": "2026-11-28 03:20 IST"
   },
+  "UNIPARTS": {
+    "balanced": 46.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:47 IST"
+  },
   "UNITDSPR": {
     "balanced": 53.7,
     "classification": "neutral",
@@ -11258,6 +11508,11 @@
     "balanced": 37.2,
     "classification": "neutral",
     "updated_at": "2026-11-20 03:58 IST"
+  },
+  "USK": {
+    "balanced": 22.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:49 IST"
   },
   "UTTAMSUGAR": {
     "balanced": 55.2,
@@ -11424,6 +11679,11 @@
     "classification": "high_risk",
     "updated_at": "2026-12-16 11:45 IST"
   },
+  "VINNY": {
+    "balanced": 38.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-18 00:47 IST"
+  },
   "VINYLINDIA": {
     "balanced": 39.5,
     "classification": "high_risk",
@@ -11495,9 +11755,9 @@
     "updated_at": "2026-12-08 08:16 IST"
   },
   "VOEPL": {
-    "balanced": 31.5,
+    "balanced": 27.0,
     "classification": "neutral",
-    "updated_at": "2026-12-17 03:05 IST"
+    "updated_at": "2026-12-18 00:44 IST"
   },
   "VOITHPAPR": {
     "balanced": 49.5,

@@ -1,7 +1,7 @@
 {
   "symbol": "VOEPL",
   "exchange": "BSE",
-  "updated_at": "2026-12-17 03:05 IST",
+  "updated_at": "2026-12-18 00:44 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Virtuoso Optoelectronics Limited",
   "scores": {
     "fundamental": 30.0,
-    "technical": 33.0,
+    "technical": 24.0,
     "data_confidence": 72.0,
     "risk": 20.0,
-    "long_term": 30.9,
-    "short_term": 32.1,
-    "balanced": 31.5
+    "long_term": 28.2,
+    "short_term": 25.8,
+    "balanced": 27.0
   },
   "classification": "neutral",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 62.9 (no industry benchmark): value 62.9 below all bands"
+          "P/E 62.5 (no industry benchmark): value 62.5 below all bands"
         ]
       },
       "industry_growth": {
@@ -100,18 +100,18 @@
         ]
       },
       "momentum": {
-        "points": 4.0,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 46: 4/7 (value 45.7 vs threshold 45)",
+          "RSI 43: 0.0/7 (value 42.6 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 5,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.768 vs threshold 0.7"
+          "relative volume: value 0.486 below all bands"
         ]
       },
       "price_structure": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1046 validated daily bars (value 1.05e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1047 validated daily bars (value 1.05e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -205,11 +205,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 45.74080213575876,
+    "rsi_14": 42.57979773811156,
     "breakout": false,
     "breakdown": false,
     "support": 452.1499938964844,
-    "resistance": 564.1500244140625,
+    "resistance": 537.9500122070312,
     "trend": "sideways"
   }
 }

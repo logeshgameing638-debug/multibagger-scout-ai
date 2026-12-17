@@ -1,7 +1,7 @@
 {
   "symbol": "SYRMA",
   "exchange": "BSE",
-  "updated_at": "2026-12-17 03:04 IST",
+  "updated_at": "2026-12-18 00:43 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 71.9 (no industry benchmark): value 71.9 below all bands"
+          "P/E 76.6 (no industry benchmark): value 76.6 below all bands"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 12.0,
         "max": 15,
         "detail": [
-          "RSI 53: 4/7 (value 53.4 vs threshold 45)",
+          "RSI 54: 4/7 (value 54.5 vs threshold 45)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.633 below all bands"
+          "relative volume: value 0.657 below all bands"
         ]
       },
       "price_structure": {
@@ -125,7 +125,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (57% of range)"
+          "price mid-range between S/R (60% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1059 validated daily bars (value 1.06e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1060 validated daily bars (value 1.06e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -204,7 +204,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 53.40940370525328,
+    "rsi_14": 54.47224776195351,
     "breakout": false,
     "breakdown": false,
     "support": 1425.3499755859375,

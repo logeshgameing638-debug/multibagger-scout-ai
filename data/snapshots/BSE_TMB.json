@@ -1,7 +1,7 @@
 {
   "symbol": "TMB",
   "exchange": "BSE",
-  "updated_at": "2026-12-17 03:05 IST",
+  "updated_at": "2026-12-18 00:44 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Tamilnad Mercantile Bank Limited",
   "scores": {
     "fundamental": 18.0,
-    "technical": 31.0,
+    "technical": 26.0,
     "data_confidence": 72.0,
     "risk": 30.0,
-    "long_term": 21.9,
-    "short_term": 27.1,
-    "balanced": 24.5
+    "long_term": 20.4,
+    "short_term": 23.6,
+    "balanced": 22.0
   },
   "classification": "high_risk",
   "explanation": {
@@ -71,7 +71,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 7.0 (no industry benchmark): value 6.95 vs threshold 15"
+          "P/E 6.9 (no industry benchmark): value 6.88 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -101,15 +101,15 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 23: 0.0/7 (value 22.5 below all bands)",
+          "RSI 21: 0.0/7 (value 21.3 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 15,
+        "points": 10,
         "max": 15,
         "detail": [
-          "relative volume: value 1.69 vs threshold 1.5"
+          "relative volume: value 1.02 vs threshold 1"
         ]
       },
       "price_structure": {
@@ -163,7 +163,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1046 validated daily bars (value 1.05e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1047 validated daily bars (value 1.05e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -203,11 +203,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 22.52907740050844,
+    "rsi_14": 21.25763302091063,
     "breakout": false,
     "breakdown": false,
-    "support": 700.9000244140625,
-    "resistance": 907.4500122070312,
+    "support": 686.25,
+    "resistance": 904.25,
     "trend": "sideways"
   }
 }

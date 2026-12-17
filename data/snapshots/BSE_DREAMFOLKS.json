@@ -1,7 +1,7 @@
 {
   "symbol": "DREAMFOLKS",
   "exchange": "BSE",
-  "updated_at": "2026-12-17 03:04 IST",
+  "updated_at": "2026-12-18 00:44 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Dreamfolks Services Limited",
   "scores": {
     "fundamental": 37.0,
-    "technical": 24.0,
+    "technical": 29.0,
     "data_confidence": 72.0,
     "risk": 10.0,
-    "long_term": 33.1,
-    "short_term": 27.9,
-    "balanced": 30.5
+    "long_term": 34.6,
+    "short_term": 31.4,
+    "balanced": 33.0
   },
   "classification": "neutral",
   "explanation": {
@@ -103,15 +103,15 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 44: 0.0/7 (value 43.8 below all bands)",
+          "RSI 42: 0.0/7 (value 42 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 0.0,
+        "points": 5,
         "max": 15,
         "detail": [
-          "relative volume: value 0.371 below all bands"
+          "relative volume: value 0.752 vs threshold 0.7"
         ]
       },
       "price_structure": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1052 validated daily bars (value 1.05e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1053 validated daily bars (value 1.05e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -204,7 +204,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 43.82736104728554,
+    "rsi_14": 41.966332470871066,
     "breakout": false,
     "breakdown": false,
     "support": 55.119998931884766,

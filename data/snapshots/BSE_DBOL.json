@@ -1,7 +1,7 @@
 {
   "symbol": "DBOL",
   "exchange": "BSE",
-  "updated_at": "2026-12-17 03:04 IST",
+  "updated_at": "2026-12-18 00:44 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,14 +15,14 @@
   "name": "Dhampur Bio Organics Limited",
   "scores": {
     "fundamental": 35.0,
-    "technical": 67.0,
+    "technical": 57.0,
     "data_confidence": 72.0,
     "risk": 30.0,
-    "long_term": 44.6,
-    "short_term": 57.4,
-    "balanced": 51.0
+    "long_term": 41.6,
+    "short_term": 50.4,
+    "balanced": 46.0
   },
-  "classification": "high_risk,attractive_valuation,strong_technical_trend",
+  "classification": "high_risk,attractive_valuation",
   "explanation": {
     "fundamental": {
       "growth": {
@@ -73,7 +73,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 12.7 (no industry benchmark): value 12.7 vs threshold 15"
+          "P/E 13.3 (no industry benchmark): value 13.3 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -103,15 +103,15 @@
         "points": 7.0,
         "max": 15,
         "detail": [
-          "RSI 60: 7/7 (value 60 vs threshold 55)",
+          "RSI 57: 7/7 (value 57.4 vs threshold 55)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 15,
+        "points": 5,
         "max": 15,
         "detail": [
-          "relative volume: value 2.25 vs threshold 1.5"
+          "relative volume: value 0.976 vs threshold 0.7"
         ]
       },
       "price_structure": {
@@ -125,7 +125,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (79% of range)"
+          "price mid-range between S/R (74% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "1051 validated daily bars (value 1.05e+03 vs threshold 200); providers may delay quotes ~15 min"
+          "1052 validated daily bars (value 1.05e+03 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -197,8 +197,7 @@
     },
     "labels": [
       "high_risk",
-      "attractive_valuation",
-      "strong_technical_trend"
+      "attractive_valuation"
     ],
     "weights": {
       "long_term": "0.7F+0.3T",
@@ -207,7 +206,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 59.966808979600074,
+    "rsi_14": 57.36911940663764,
     "breakout": false,
     "breakdown": false,
     "support": 126.25,
