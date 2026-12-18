@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 00:50 IST",
+  "generated_at": "2026-12-19 00:49 IST",
   "reports": [
     {
       "symbol": "HEROMOTOCO",
@@ -111,7 +111,7 @@
         "business": "success",
         "valuation": "success",
         "risk": "success",
-        "news": "failed",
+        "news": "success",
         "scoring": "success"
       },
       "file": "data/automation/reports/NSE_ROTO.json",

@@ -5,11 +5,11 @@
     "name": "Tata Consultancy Services Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 9027127869440,
+    "market_cap": 9189942362112,
     "website": "https://www.tcs.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-17 19:21:05.902521+00:00",
+    "generated_at": "2026-12-18 19:19:43.656382+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -54,7 +54,7 @@
     },
     "ownership": {
       "promoter_or_insider_holding_pct": 0.71795,
-      "institutional_holding_pct": 0.18259001,
+      "institutional_holding_pct": 0.18279,
       "promoter_pledge_pct": null
     },
     "red_flags": [],
@@ -77,34 +77,34 @@
     "assessment": "sideways",
     "daily": {
       "timeframe": "1d",
-      "last_close": 2566.199951171875,
+      "last_close": 2495.0,
       "emas": {
-        "ema_20": 2573.1745271398077,
-        "ema_50": 2478.199432114193,
-        "ema_100": 2417.1395785581017,
-        "ema_200": 2483.083761671762
+        "ema_20": 2565.7293340788738,
+        "ema_50": 2478.8582779136364,
+        "ema_100": 2418.6813690811045,
+        "ema_200": 2483.2021969272273
       },
       "smas": {
-        "sma_20": 2561.422497558594,
-        "sma_50": 2456.131005859375,
-        "sma_100": 2365.578498535156,
-        "sma_200": 2353.067001953125
+        "sma_20": 2567.1625,
+        "sma_50": 2463.86400390625,
+        "sma_100": 2368.1059985351562,
+        "sma_200": 2352.162751464844
       },
-      "rsi_14": 51.78276685537782,
+      "rsi_14": 45.66513696675722,
       "macd": {
-        "macd_line": 51.740353578559734,
-        "signal_line": 56.97119458901792,
-        "histogram": -5.230841010458185
+        "macd_line": 39.324035499259935,
+        "signal_line": 53.44176277106632,
+        "histogram": -14.117727271806388
       },
-      "adx_14": 25.592333569042534,
-      "atr_14": 74.95198140892876,
+      "adx_14": 23.894787373404107,
+      "atr_14": 75.59826845114813,
       "bollinger": {
-        "middle": 2561.422497558594,
-        "upper": 2770.754471476065,
-        "lower": 2352.0905236411227
+        "middle": 2567.1625,
+        "upper": 2761.3169648211087,
+        "lower": 2373.008035178891
       },
-      "volume_sma_20": 265603.7,
-      "relative_volume": 0.6686879738497619,
+      "volume_sma_20": 292708.7,
+      "relative_volume": 2.2175083965731117,
       "support": 2318.0,
       "resistance": 2742.949951171875,
       "price_structure": {
@@ -115,24 +115,24 @@
         "lower_lows": false
       },
       "trend": "sideways",
-      "trend_strength": "strong",
+      "trend_strength": "weak",
       "breakout": false,
       "breakdown": false,
       "momentum_divergence": null,
       "entry_zone": {
         "low": 2318.0,
-        "high": 2355.48,
+        "high": 2355.8,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 2168.1,
-      "atr_risk_distance": 74.95198140892876,
+      "invalidation_level": 2166.8,
+      "atr_risk_distance": 75.59826845114813,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 51.78276685537782,
-      "macd_histogram": -5.230841010458185,
+      "rsi_14": 45.66513696675722,
+      "macd_histogram": -14.117727271806388,
       "breakout": false,
       "breakdown": false
     },
@@ -142,7 +142,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 2483.083761671762,
+      "ema_200_daily": 2483.2021969272273,
       "price_vs_ema_200": "above"
     }
   },
@@ -155,7 +155,7 @@
     ],
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 9027127869440,
+    "market_cap": 9189942362112,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -170,13 +170,13 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 17.489134,
-      "pe_forward": 15.536554,
-      "pb": 7.5867224,
-      "ev_ebitda": 11.868,
-      "ev_sales": 3.053,
-      "peg": 2.4,
-      "dividend_yield": 1.87,
+      "pe_trailing": 17.80457,
+      "pe_forward": 15.816772,
+      "pb": 7.723557,
+      "ev_ebitda": 12.092,
+      "ev_sales": 3.11,
+      "peg": 2.27,
+      "dividend_yield": 1.92,
       "industry_pe": null
     },
     "valuation_view_vs_industry": null,
@@ -200,44 +200,26 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -0.19458594099513707,
-    "current_price": 2566.199951171875,
+    "margin_of_safety_vs_base_case": -0.16144181259991153,
+    "current_price": 2495.0,
     "_run_id": 1096
   },
   "7_news_intelligence": {
     "items": [
       {
-        "headline": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-        "source": "Yahoo Finance Singapore",
-        "published": "Wed, 16 Dec 2026 15:34:36 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yZG1MMUJWTjQzeUxZdV9QMF90azdyZlhNOTctMFZTMTYyRVhVWlZKbDFRenlSZXN2aEpLWTRkVHlROVpBNmpZYWZ5V3EwZ2FQU2loLQ?oc=5",
+        "headline": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance UK",
+        "source": "Yahoo Finance UK",
+        "published": "Fri, 18 Dec 2026 09:35:40 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZM0ZGSE1yV0ZoNjVJTXJQbGt6NzJmQ2ZndVJJcEItdEZ5cGpOTWx4WVNyZlpqNGQ2cmNfNkhldHNrSWduZ1AtdEVvcEZ2SU9xbnlocQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Tata Consultancy Services (NSEI:TCS) - Stock Analysis - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Tue, 15 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdURVTVFFYVdOREE4V3lFMlFNRUQ2SF95TDNpekozUFo1NnZ2SE1WYkZEV1B2cHhNQW9LM2lPeXhydDRzYjdpbVFlQ0dCOEpXVjJkOVBmWkRfcUY4Y1NURVRlYnVUT0hSZ0dfemxKRUpBdGRpUVlmVGJ0SjRKc2ZDZ1JjUldQTVBL?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Six Stocks To Buy Today, November 25: Ather Energy, TCS, M&M, Coal India, And More - NDTV Profit",
-        "source": "NDTV Profit",
-        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPYU5EcEYydkJyLTF4eUp0NUJUTmZOQXZuOHc4LVFRai1iLUozejE2ME5uNEY2bV9aaDBFc0lvcnotOHU2Y2I5VVJiSlphWXlaYXp0SFdXNk41eEg2c2hPV1RELVNoMmIwZXdPVmlrd2FuQ1labVFWT3hIeG9oMHZBbzR2VmdPTi1LUmg5MjFZUVZWWDZCT1h3dDhwNnJHbF9ndG0zZ0FrS2xSV2V6VlVpY0FRX2xHNER0Z05IdFFLWTFPOUpRdEZWa0FQOUNyYk05b1ZKWW4yV2l6c1RjX0xuY1QwYUtmeGxETmcxUmcxd3VBNEdRWmlFZFJBdWpJVS1yNGlVRUxQM1JYcWJLdFhydGlfMTNZeE9MdHfSAaICQVVfeXFMTnYwRzRhbF92dHBDQlFiT0F4SlpheFZ3OWpHR1h2YlhHaTF1b0VFU0xyUGx3V3NpdlRlWFE5RW5yYjZGLWh5dHRqZTVDakhiUFNPSVlTbkFpVnMxWXNBWk1IeU1hRTE0ZnplYVdMLVZBc2Q0eHJQM1BVQUdSZ0RLbGtlcjBfei1qdzVQa3NKMzFNVnFGdHlvVlBIOFZLU2RiTzNXZXRmME9BYUpIUTlmd0IxaDQ4V2c2OWhQWENBYlNfbndlVF9nLU05c3MtVUFMdXJVWXpzbDhvNEtjNXZSMWtPNkFnUFJia2h5bzVXNzI4LUUyTkNHamkwQWhnckxDRDFmb3otOFpkLWpHNTZPa2c0V1o3Q1dWeDFZWUNLZE5LbWc?oc=5",
-        "sentiment": "neutral",
-        "relevance": "low",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "TCS Study Finds 86% of AI-Using Manufacturers Report Margin Gains; Shares Fall 1.71% - HDFC Sky",
-        "source": "HDFC Sky",
-        "published": "Wed, 16 Dec 2026 06:52:15 GMT",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15MTlGc0hQTlNGM1ZHUXRORF9EQ21MbGliRkpQNEMyUDFPNFE4ZDJXVVBBVFdGcXhqdnl3cWN3ZHlDb1F2UlkwTnBSZkN1WGxMM055QkIxakZLbWNWMUZrS2RqM2RzMmRZWWo4NVJWaVlXdHczek1Z?oc=5",
+        "headline": "MHADA and TCS to shape Maharashtra\u2019s rental housing future with AI and digital technology | EquityBulls - Howl.Link",
+        "source": "Howl.Link",
+        "published": "Fri, 18 Dec 2026 09:03:07 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA1WHFna0d6ZHQxczFhU1BWSVRhdU1hUDYtMHpfUXhEZDNzM1hNeHRLRXlfeWc0bFVLZkdj?oc=5",
         "sentiment": "neutral",
         "relevance": "low",
         "verification_status": "unverified"
@@ -249,6 +231,24 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnV6ajlIQV9tZmRhblEwR0NvUkZ5emFFbnk4SlZDdzAwRVdtX1hmcDV6ZV9YaHZGMGhPSUxNaWpsR0RXYUZSaWhZLUlaMWVTb1dyWUdFS2ZrVFFnbkJaaUNOWVM1bmhvVkQ1YXRxSnpPdnpDaHJWWkZLUGlEdlI4ekZRaU93TTVIQU5pVlV4Uzh3dw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "TCS Partners With MHADA to Develop AI-Powered Rental Housing Platform; Shares Rise 0.68% - HDFC Sky",
+        "source": "HDFC Sky",
+        "published": "Fri, 18 Dec 2026 08:11:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF85TUxvMmhrdnNfX253bF9kdVpYdFRia2xKcmhtcldVczFzMngzejNVczg1UGoxV2ZtanVabG1EUEdjbjNqYW9haFNYa1ZiSDRiVy04QnhWV3dMNWFPanp1RFBvbi1QT0VMZ2J6RVF2RGhmcDVVS2JpZjM1Vy1STmVmR3RlTjVQc3RzYkw0SUE?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Six Stocks To Buy Today, November 25: Ather Energy, TCS, M&M, Coal India, And More - NDTV Profit",
+        "source": "NDTV Profit",
+        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPYU5EcEYydkJyLTF4eUp0NUJUTmZOQXZuOHc4LVFRai1iLUozejE2ME5uNEY2bV9aaDBFc0lvcnotOHU2Y2I5VVJiSlphWXlaYXp0SFdXNk41eEg2c2hPV1RELVNoMmIwZXdPVmlrd2FuQ1labVFWT3hIeG9oMHZBbzR2VmdPTi1LUmg5MjFZUVZWWDZCT1h3dDhwNnJHbF9ndG0zZ0FrS2xSV2V6VlVpY0FRX2xHNER0Z05IdFFLWTFPOUpRdEZWa0FQOUNyYk05b1ZKWW4yV2l6c1RjX0xuY1QwYUtmeGxETmcxUmcxd3VBNEdRWmlFZFJBdWpJVS1yNGlVRUxQM1JYcWJLdFhydGlfMTNZeE9MdHfSAaICQVVfeXFMTnYwRzRhbF92dHBDQlFiT0F4SlpheFZ3OWpHR1h2YlhHaTF1b0VFU0xyUGx3V3NpdlRlWFE5RW5yYjZGLWh5dHRqZTVDakhiUFNPSVlTbkFpVnMxWXNBWk1IeU1hRTE0ZnplYVdMLVZBc2Q0eHJQM1BVQUdSZ0RLbGtlcjBfei1qdzVQa3NKMzFNVnFGdHlvVlBIOFZLU2RiTzNXZXRmME9BYUpIUTlmd0IxaDQ4V2c2OWhQWENBYlNfbndlVF9nLU05c3MtVUFMdXJVWXpzbDhvNEtjNXZSMWtPNkFnUFJia2h5bzVXNzI4LUUyTkNHamkwQWhnckxDRDFmb3otOFpkLWpHNTZPa2c0V1o3Q1dWeDFZWUNLZE5LbWc?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
         "verification_status": "unverified"
       },
       {
@@ -279,12 +279,30 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TCS Launches 10th Gemini Experience Center With Google Cloud; Shares Fall 1.14% - HDFC Sky",
+        "headline": "TCS shareholders approve financial statements and dividends at 31st AGM - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Tue, 09 Jun 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTIyR2xQRkFrdTlHbTFhLV9kS1VOMnNLZHB4WmhuTmEwYkdjeEV6bU11aE9yek0tWkpDZVdETjNRaVdOQ2YydlNsRVg5QlhuM0RpUTRhTWRyZC03aWNtMHptclVuM1h0NldpdkxfNE1mV0RwMXBTX0lGc0NWR1NRZXFDanlnQWplTEhxMkY2ZDI5VERKbW1rWmxWa1pvTXVXdXBGd1VsYkpFU2FDdzczdmtyVHRWMUh2R2lFSjdVWUlRSmM0OTNn?oc=5",
+        "sentiment": "positive",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "TCS Study Finds 86% of AI-Using Manufacturers Report Margin Gains; Shares Fall 1.71% - HDFC Sky",
         "source": "HDFC Sky",
-        "published": "Mon, 14 Dec 2026 07:25:04 GMT",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zWWw0Y09MRTZnMEZwaGNaRFBFdHdCOTFvWjg3dmlUREJRY3ZoZ2dOUEdKMzlETHQ4RTVPT29aaUxyTVdPWFVNZDFZUllGeTFLbjZIVEV6M1dIUDNfZ1RqSTVrRTQxRm1jeVB0SjRaNEhlQkFsckFWdjVOOXphQQ?oc=5",
+        "published": "Wed, 16 Dec 2026 06:52:15 GMT",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15MTlGc0hQTlNGM1ZHUXRORF9EQ21MbGliRkpQNEMyUDFPNFE4ZDJXVVBBVFdGcXhqdnl3cWN3ZHlDb1F2UlkwTnBSZkN1WGxMM055QkIxakZLbWNWMUZrS2RqM2RzMmRZWWo4NVJWaVlXdHczek1Z?oc=5",
         "sentiment": "neutral",
         "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Analysts Have Made A Financial Statement On Tata Consultancy Services Limited's (NSE:TCS) Second-Quarter Report - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Sun, 11 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa1U2UVhlSXM2WG5QeE45Y19zM2NuNDF4RFZGTnJheHV1dnVzTW9WVWc4YzM3dWhoY3dVdFZoalppQ2VoSDN0YVRCRnF4NzJIdXFsbE1VbHRnTjB1SThBU3RQeExNWEp1WjZRZi1uVnNEclMtdVVFOE1MM1A1eHJCaGRGVjBzbjFUb3VYVTBsQ3BZRnJiTlJkSnVuWG9KM0FPblpBcUxQNHFLVWRFTTdaZUdXWnhmUXp0cVZCajM1Y290bmx6TXFFWEhjRG5nbXdMSmQyUjVvWDloY082MnJOUm1vTdIB6AFBVV95cUxOLUp4NFdyLXIweF83Z1dEMGdwZzM0T21rNWtmVU40SWNZaU1XZF9KVFZHcjZDRXdiMTFodGEta20xc3c5a1pvRkc1NnBkSklDb053elJfa2E2cVBzalBmdlNWZUFoOHBGYkZ4SnF4aFVGdFdub244cEFyeVZIS1pZOXBVT0o0TGhOLWtOeFhmVFJfbXJRWHZfVlRNb3J0Sk9ZQnJyMDAyUUNNS2VPd1ZIa2hsOVlUNlVGU1hGS0UtUGtXVWNLb2l1Rl8wa3Q5MmlEbm1YazhiWUhJSGowRFVfdnlrNWdXbWV5?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -306,12 +324,21 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Analysts Have Made A Financial Statement On Tata Consultancy Services Limited's (NSE:TCS) Second-Quarter Report - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Sun, 11 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa1U2UVhlSXM2WG5QeE45Y19zM2NuNDF4RFZGTnJheHV1dnVzTW9WVWc4YzM3dWhoY3dVdFZoalppQ2VoSDN0YVRCRnF4NzJIdXFsbE1VbHRnTjB1SThBU3RQeExNWEp1WjZRZi1uVnNEclMtdVVFOE1MM1A1eHJCaGRGVjBzbjFUb3VYVTBsQ3BZRnJiTlJkSnVuWG9KM0FPblpBcUxQNHFLVWRFTTdaZUdXWnhmUXp0cVZCajM1Y290bmx6TXFFWEhjRG5nbXdMSmQyUjVvWDloY082MnJOUm1vTdIB6AFBVV95cUxOLUp4NFdyLXIweF83Z1dEMGdwZzM0T21rNWtmVU40SWNZaU1XZF9KVFZHcjZDRXdiMTFodGEta20xc3c5a1pvRkc1NnBkSklDb053elJfa2E2cVBzalBmdlNWZUFoOHBGYkZ4SnF4aFVGdFdub244cEFyeVZIS1pZOXBVT0o0TGhOLWtOeFhmVFJfbXJRWHZfVlRNb3J0Sk9ZQnJyMDAyUUNNS2VPd1ZIa2hsOVlUNlVGU1hGS0UtUGtXVWNLb2l1Rl8wa3Q5MmlEbm1YazhiWUhJSGowRFVfdnlrNWdXbWV5?oc=5",
+        "headline": "Tata Consultancy Services Limited (TCS.NS) interactive stock chart \u2013 Yahoo Finance - Yahoo Finance Singapore",
+        "source": "Yahoo Finance Singapore",
+        "published": "Wed, 16 Dec 2026 15:27:48 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1laEctZEl2S3BiWEV3eTZlbWlDd3N1a3pKS1Frc3gzX2hCb0Z6a3NKTVN0V3d0OFJjYmJ3WWRlVHBvTU9uSkJMcTh4Y3UtUjV2c0dqTmttVWk2N25m?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "TCS Launches 10th Gemini Experience Center With Google Cloud; Shares Fall 1.14% - HDFC Sky",
+        "source": "HDFC Sky",
+        "published": "Mon, 14 Dec 2026 07:25:04 GMT",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zWWw0Y09MRTZnMEZwaGNaRFBFdHdCOTFvWjg3dmlUREJRY3ZoZ2dOUEdKMzlETHQ4RTVPT29aaUxyTVdPWFVNZDFZUllGeTFLbjZIVEV6M1dIUDNfZ1RqSTVrRTQxRm1jeVB0SjRaNEhlQkFsckFWdjVOOXphQQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
         "verification_status": "unverified"
       },
       {
@@ -324,21 +351,21 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Tata Consultancy Services Limited (TCS.NS) interactive stock chart \u2013 Yahoo Finance - Yahoo Finance Singapore",
-        "source": "Yahoo Finance Singapore",
-        "published": "Wed, 16 Dec 2026 15:27:48 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1laEctZEl2S3BiWEV3eTZlbWlDd3N1a3pKS1Frc3gzX2hCb0Z6a3NKTVN0V3d0OFJjYmJ3WWRlVHBvTU9uSkJMcTh4Y3UtUjV2c0dqTmttVWk2N25m?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "TCS Secures Multi-Year AI-Led IT Deal With Agfa; Shares Fall 0.19% - HDFC Sky",
         "source": "HDFC Sky",
-        "published": "Thu, 10 Dec 2026 07:43:03 GMT",
+        "published": "Thu, 10 Dec 2026 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51WmtScTdqbkh3Ym0xLUVGTnlXSDlMWUdtcE5DcWtoYk9wdGNlaGJZNFQ2bkFYVTNCYklxbXo1bUNxYzVhdDFBZ1U2aFpaNWVJWjhhYmFaa3hUV3NWNGxDOUd2RGFnZU5iNy1UeGptWUE?oc=5",
         "sentiment": "neutral",
         "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Tata Consultancy Services Limited: 29 of 48 analysts buy | Market News & Analysis - Multibagg AI",
+        "source": "Multibagg AI",
+        "published": "Sat, 07 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVVxUFZ5Y0JrdXJONGRlQlZlMzBTZ0lEWU84SDVRajBEbldJdncya3FYWWk0V2pCM2hTUHVGNzk1TXpsTG4zQWNHWURIVnlvTWFaWHdybGlLOUs4T0gydkhWb0w2TUNhYTBXc2poajBncTNUNzNpYXljbWNZMjhZa2dNRVhkVzJ3RlVDaEhrdTNaRE4xSzNpWV9fZw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -346,6 +373,15 @@
         "source": "Livemint",
         "published": "Thu, 08 Oct 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQlNwUDZESWVRT09EOW9UU0pONnhONnMzZ0dzQk9aYUJfdkJ5LVdVYnhhX1NqdkhsVGJBTjVnaTZLYm1kaHU2bEJ2cFczNENySmstZXNhaUJndlFQOXZxbUYzQ0V3QWd1cGs4aDNiWnRBQU1OMW5oYklKSVVCNXVLVTJ6d2kyazRwLUd4YlhCZTJ1YmpaQjZFNTNucURfQ3R0WVFYSzJVUzBpbEMwb01wRVJUSXdpLXBaVWxsbV9CRkJOdjQ5T3FkZjlGWkFkYXFjN29LVEtZVkdfWlBIMHJnTDBCWEp6Mi03cndpRU1EOGJya1Z5ZDFycGJpQkk3c0Y1TWEtNm9VUVFkZkhPSnl5NUdJNVjSAZoCQVVfeXFMTkFZYmdudDVrdUUwek1PVnZmb1ExRWk5bTVyQ2pDQTV1MDdsaWFoNTVaN1hrMXRPRTM3V1BISDNNdll4b0UxMzlPbWFJWGJRUzhPTW9rUWoydlkzVGpCR2NmLURMLTZKSnJsZEw2eUFJU0xmNUtuTWRVUUhwTU54ekJBbWI3MzZGYWd4WERzaW41dEdMZlRrOXhLMnlrMnVGX004QlNtN0NWcTJyQllOX0N3VmMxY1hLRHhFeWVfTjMyXzBBWHhGYUtFc2lTWnpHSWljUTFFMU1BWkJ6ZEg2Y2xUaWJqTmZSUFdOdmxnV1haSWRLRmsxV0VqNzlJT1A2X0I0T2luZkFXb1ZVeHNNUnBudk0wZVB5QW1R?oc=5",
+        "sentiment": "positive",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Dividend, bonus, split, buyback, spin off in October: TCS, NMDC, PTC India, JSW Dulux among key corporate actions | List - Livemint",
+        "source": "Livemint",
+        "published": "Fri, 02 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUU9idElubWxpMkNLUnhiazVZREozX09sdDUtcXpYR2ExcWVxN3I1UzI2enVTc3JaaVJFREh1RC04ZENHSklmLUoyWjZmRkpoZVp5S0lXS0FYMk1vQnYtbXlsdGtKaEJlMnVreC1NWDQteWU2UjJnUGxRT1hLOU1TamV3N3owSEtJbk1jV3BSbk9yX2NnU1RXcFkxVkJFdmNvSnU2aHlPRUQ5UXZIMXV4NW5sNDNxeFZjOElaR2EyekdBT1JYTjM1eXg3QkdNNmN1ejlUdm5zcmV6ZUNaZWZDSEJ1MFZVUDRKWUNodk84SUNsNEFmMEJlWl9lMmhVYUxKLWxaZklfVHZPWExv0gGSAkFVX3lxTE9hX0k5YXllMnhacDloWm9zY0tyRU1GY2t2cUhSVTZWNnBzVV9sNGNYanlMdjJWMng5VEZNd1N5akNuNWFKUzlneXh0RUo2ZHhsR3lpTURXeFh3ZnZHakI5cmJOTGxXcVd4ckJoR3RqWWZIUXJXV0dETkczb0NJbzlTYkZUb2NsQmRwTGRBOHdHQU8zanhyZjZHalRpWkU4cmdPUXRvU2MyUG9FTE42dDQ5N3FhRmFCTGZwdExDb0NMTFZoa2ZWbkhWZmJwM08wUlRFektNb1RSR0tEcG1pNmpzSXRqUmtnVWJNQnhBRjUtVlpsNEZOS3MxVFRGUEU2SlVVb2hDUnFYYTk4SU1JVG9XY3c?oc=5",
         "sentiment": "positive",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -360,6 +396,33 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Tejas Networks wins Rs 1537 crore order from Tata Consultancy Services for BSNL 4G - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Thu, 27 Aug 2026 14:02:23 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1FHeG9jVmRMOE5JOHFNeFhmWUhkenFCUlQxbGVWNDVsNmJDZ0ZIUlo1WXVybjhpSEwxQWNiZDk3cm15S2g4dFBBcUJ6c3NBWDdPbXh5bENWekhOZXktOXp3Q0xvd1pKT0c0WEc0MjlYRDFfZmZ5UXFOUTFjZWdudV9Iay1Gd3lQeWJnc1ZVUkZjaDdhQnFXeDZ0aTc3YjdwUmJRSXpHU0M0dnRiVWJHTms4NndWU3poa09EZjZBcw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "TCS declares interim dividend of Rs. 12 - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYnF6d21adUtQUVlFQ3BoNFpqanlVeURfOGUtcmoxcF9xMWpqX3VyRXdweG9UT0xpazNBUjV2R1Y3T1hDOVJ6OFJjTjNmbTBrWWtQMHBiVW1LalJndmZadFdsVVYtbksyaTFmN0pocXF6TGJpSkRoOXJmdDFpYThQaENMSGw?oc=5",
+        "sentiment": "positive",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Weekly Recap: Rs110 FY26 dividends and Q3 variable pay withheld - TradingView",
+        "source": "TradingView",
+        "published": "Sun, 18 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRFpBZnozNWFmZVZ5ZU9yZkdtdU9RT2lEMWFtNW5RMEg3dldJdURORDJnVW1SU202SXB1RjZyUlZrZ1FpeTctcTg5WFJMckRDU3IwYlBwSUtvbXdVY2RFaHBKbXpfdHhCaEs4YU1rcUJUbkJQNl9jZXVrZWpCWmFkVVpJcWhtUmxZU25zWHpPZXc1SXlWUkpocEE2RjlreFpZbTdsZ0hBZEpSR29BbkNwUWNZMzgzRXBWbS1xb1dMY1V2UQ?oc=5",
+        "sentiment": "positive",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "TCS dividend explainer: 2026 interim amount, record date, payment date, yield, history; share performance, returns - Livemint",
         "source": "Livemint",
         "published": "Fri, 09 Oct 2026 07:00:00 GMT",
@@ -369,20 +432,11 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TCS shareholders approve financial statements and dividends at 31st AGM - scanx.trade",
+        "headline": "Tata Consultancy Services Submits Business Responsibility and Sustainability Report for FY 2025-26 - scanx.trade",
         "source": "scanx.trade",
-        "published": "Tue, 09 Jun 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTIyR2xQRkFrdTlHbTFhLV9kS1VOMnNLZHB4WmhuTmEwYkdjeEV6bU11aE9yek0tWkpDZVdETjNRaVdOQ2YydlNsRVg5QlhuM0RpUTRhTWRyZC03aWNtMHptclVuM1h0NldpdkxfNE1mV0RwMXBTX0lGc0NWR1NRZXFDanlnQWplTEhxMkY2ZDI5VERKbW1rWmxWa1pvTXVXdXBGd1VsYkpFU2FDdzczdmtyVHRWMUh2R2lFSjdVWUlRSmM0OTNn?oc=5",
-        "sentiment": "positive",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "TCS declares interim dividend of Rs. 12 - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Thu, 08 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYnF6d21adUtQUVlFQ3BoNFpqanlVeURfOGUtcmoxcF9xMWpqX3VyRXdweG9UT0xpazNBUjV2R1Y3T1hDOVJ6OFJjTjNmbTBrWWtQMHBiVW1LalJndmZadFdsVVYtbksyaTFmN0pocXF6TGJpSkRoOXJmdDFpYThQaENMSGw?oc=5",
-        "sentiment": "positive",
+        "published": "Fri, 15 May 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd1dzS0xsWjl4T0pVOVp2QmtHSjhYS2NPdksyWTF6dC01LURZV1FlWUg1VXpfUnNvMXA4UnN6S1B2dXdqaTZfX1dFVmNSTzktYjJybWR6MHpfbmJHeGVfMFNtdXQzemZOVEdaZ05jM1JKYTJna1hkRVhIY1QtYVpjXzQ2Z09hTjdNcWV3LVQ1VXp3TjJWb2VoTkRERHVpdG9ZLTUzQXpwWjBLRDFLXy1uSjBtSHFEbnh4aWhZNm1wUzkwWXc4MHBUeE0yaWplY1lYUzg4d2Y3MEd3VGYxcTJfUnZlMlNZMUI0bGlF?oc=5",
+        "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
@@ -405,15 +459,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TCS Partners With Mistral for AI-Powered Crash Engineering; Shares Rise 0.62% - HDFC Sky",
-        "source": "HDFC Sky",
-        "published": "Tue, 08 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85bUs1OUtpMDdibHoxb0ZHMkJOOWNWRUh5OWt3RWpJMUxBOWppcTdmOW1QaXFtMVhYdkdMc29NY1I0NDFnR3Z3SmUzalF6NTBEZTA1Z2hmd1ZzOUJ3UmZVdFZKYWtiV09hTGhEM1l4RmVlNms?oc=5",
-        "sentiment": "neutral",
-        "relevance": "low",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "HCL Tech vs TCS Q2 results dividend: Which IT stock offers more? Amount, record date, yield, earnings compared - Livemint",
         "source": "Livemint",
         "published": "Mon, 12 Oct 2026 07:00:00 GMT",
@@ -423,30 +468,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Tejas Networks wins Rs 1537 crore order from Tata Consultancy Services for BSNL 4G - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Thu, 27 Aug 2026 14:02:23 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1FHeG9jVmRMOE5JOHFNeFhmWUhkenFCUlQxbGVWNDVsNmJDZ0ZIUlo1WXVybjhpSEwxQWNiZDk3cm15S2g4dFBBcUJ6c3NBWDdPbXh5bENWekhOZXktOXp3Q0xvd1pKT0c0WEc0MjlYRDFfZmZ5UXFOUTFjZWdudV9Iay1Gd3lQeWJnc1ZVUkZjaDdhQnFXeDZ0aTc3YjdwUmJRSXpHU0M0dnRiVWJHTms4NndWU3poa09EZjZBcw?oc=5",
+        "headline": "TCS Partners With Mistral for AI-Powered Crash Engineering; Shares Rise 0.62% - HDFC Sky",
+        "source": "HDFC Sky",
+        "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85bUs1OUtpMDdibHoxb0ZHMkJOOWNWRUh5OWt3RWpJMUxBOWppcTdmOW1QaXFtMVhYdkdMc29NY1I0NDFnR3Z3SmUzalF6NTBEZTA1Z2hmd1ZzOUJ3UmZVdFZKYWtiV09hTGhEM1l4RmVlNms?oc=5",
         "sentiment": "neutral",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Tata Consultancy Services Limited: 29 of 48 analysts buy - Multibagg AI",
-        "source": "Multibagg AI",
-        "published": "Sat, 07 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVVxUFZ5Y0JrdXJONGRlQlZlMzBTZ0lEWU84SDVRajBEbldJdncya3FYWWk0V2pCM2hTUHVGNzk1TXpsTG4zQWNHWURIVnlvTWFaWHdybGlLOUs4T0gydkhWb0w2TUNhYTBXc2poajBncTNUNzNpYXljbWNZMjhZa2dNRVhkVzJ3RlVDaEhrdTNaRE4xSzNpWV9fZw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Tata Consultancy Services Submits Business Responsibility and Sustainability Report for FY 2025-26 - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Fri, 15 May 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd1dzS0xsWjl4T0pVOVp2QmtHSjhYS2NPdksyWTF6dC01LURZV1FlWUg1VXpfUnNvMXA4UnN6S1B2dXdqaTZfX1dFVmNSTzktYjJybWR6MHpfbmJHeGVfMFNtdXQzemZOVEdaZ05jM1JKYTJna1hkRVhIY1QtYVpjXzQ2Z09hTjdNcWV3LVQ1VXp3TjJWb2VoTkRERHVpdG9ZLTUzQXpwWjBLRDFLXy1uSjBtSHFEbnh4aWhZNm1wUzkwWXc4MHBUeE0yaWplY1lYUzg4d2Y3MEd3VGYxcTJfUnZlMlNZMUI0bGlF?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
+        "relevance": "low",
         "verification_status": "unverified"
       },
       {
@@ -454,6 +481,15 @@
         "source": "NDTV Profit",
         "published": "Mon, 23 Mar 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUS1sbkpKY185bTBSdVRnNHYtOGdYTE1KQi1mc2lhSlZtTmpUM3BXREJ5UHVJMUp4Q0ZuRlBMblJ6c0pEd0h1NHYtZUdtYnhzNDFYMkRDSnVHRXY4RVlmOUM5OTZ6N0NSMTBCYmtiUmNrc1FJOWlEN2JrZUxFcjBrbjhMbncxbWpGUjNZU1FubkpXTWphWmVBWFdUOTBPUWVk0gGoAUFVX3lxTE1YaVcxT3JrcGF6ZWUzMGMxQVdwUmFrdjBaNTVmOGFKR0NjU1JmYnNycFlFSnZmdzJmNkt0MjM1WnlOeFo3NEdvWXRvX3FoTXRQczdWNWdPWTM2bTlDVHl6c05UMnJ2c0k1RXlFTWZsdjUxOEVMcGRRUHgtcE1pd1NVSUJYSFZfdVU0blRpeS1lSVNxNnVaN1RQYXRoM3VKU2drYlAwTm82Zw?oc=5",
+        "sentiment": "positive",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "TCS Reminds Shareholders to Claim First Interim Dividend 2019-20 Before August 8, 2026 - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Fri, 08 May 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSzhheVdCenRiUV9pMWFtUjlueS0yX2lfSTkwMS1LNjN1YXBxUlFCOTE0Nmw0d1NoeWJmNHVWdjM0SnBjMTNMWlBjSTMzUjRDeHVfckFJUkV4V0JfR0FuSUFxdHJyVk1teGp4RDlUcmpBQjRUWEFOeWN2bG5YemxnM3FZZk04U3R5TDhXSWtkZXNDN2RQNHVTWHJUdjQxUkFYVTUzeUhHOElWMG8wVUt5MUtYc3hZNlBDVEJwemVtUWMzTnJkd2dyUEpudlc3UFNpQk1nUDI3Q0FucjhGZGQzVm05MTk1UQ?oc=5",
         "sentiment": "positive",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -468,19 +504,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TCS Shares Enterprise Cyber Resilience Perspective - TipRanks",
-        "source": "TipRanks",
-        "published": "Mon, 14 Dec 2026 22:14:19 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMmVNR1RKakkzRTdzaG9xYWowNkZCVVdwZDRqYTBYelBYV1FjNEw1MU5MMU5TTlZVbzdiWU1QRGtPNkN6aE80ZjNNd3VXZlBGVzUwWURjZTgxbEhGZDRqWVBiNjZTNDl5QlNOdE9SYjEyWlAtRkdGcGd0QmowTjM5RGFvbW03czNfVnkwRkxnRnFWdDBuaXZXenVXZE92WnN1WFpDQw?oc=5",
+        "headline": "TCS Named Leader in Agentic AMS by HFS Research; Shares Rise 1.7% - HDFC Sky",
+        "source": "HDFC Sky",
+        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEFyMnBUVExobE5OY2NjNUZpRkJ4UXRkNUlZck1fbFBKN25lTjkzejZTUlo5MWNuTS0xM080X19taGVuRWYyZGg4X21WVnBOcVR5RUhyUUZHRDRDcXQ0b25EOGhZdV9jWS1YVE5hZnNaUmZrZ2JyOEIwLUVDT1M1ZVJhSXNlTjZqT2xJMU5UMEFUZHNhOG5ILVBSVkxZNVNwaW1HY2lMV3lyVUdZU3JyNllxbUZpYXZLZWRWbWs3enFJenByRDBZOUNn?oc=5",
         "sentiment": "neutral",
         "relevance": "low",
         "verification_status": "unverified"
       },
       {
-        "headline": "TCS Named Leader in Agentic AMS by HFS Research; Shares Rise 1.7% - HDFC Sky",
-        "source": "HDFC Sky",
-        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEFyMnBUVExobE5OY2NjNUZpRkJ4UXRkNUlZck1fbFBKN25lTjkzejZTUlo5MWNuTS0xM080X19taGVuRWYyZGg4X21WVnBOcVR5RUhyUUZHRDRDcXQ0b25EOGhZdV9jWS1YVE5hZnNaUmZrZ2JyOEIwLUVDT1M1ZVJhSXNlTjZqT2xJMU5UMEFUZHNhOG5ILVBSVkxZNVNwaW1HY2lMV3lyVUdZU3JyNllxbUZpYXZLZWRWbWs3enFJenByRDBZOUNn?oc=5",
+        "headline": "TCS Shares Enterprise Cyber Resilience Perspective - TipRanks",
+        "source": "TipRanks",
+        "published": "Mon, 14 Dec 2026 22:14:19 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMmVNR1RKakkzRTdzaG9xYWowNkZCVVdwZDRqYTBYelBYV1FjNEw1MU5MMU5TTlZVbzdiWU1QRGtPNkN6aE80ZjNNd3VXZlBGVzUwWURjZTgxbEhGZDRqWVBiNjZTNDl5QlNOdE9SYjEyWlAtRkdGcGd0QmowTjM5RGFvbW03czNfVnkwRkxnRnFWdDBuaXZXenVXZE92WnN1WFpDQw?oc=5",
         "sentiment": "neutral",
         "relevance": "low",
         "verification_status": "unverified"
@@ -504,24 +540,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TCS Reminds Shareholders to Claim First Interim Dividend 2019-20 Before August 8, 2026 - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Fri, 08 May 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSzhheVdCenRiUV9pMWFtUjlueS0yX2lfSTkwMS1LNjN1YXBxUlFCOTE0Nmw0d1NoeWJmNHVWdjM0SnBjMTNMWlBjSTMzUjRDeHVfckFJUkV4V0JfR0FuSUFxdHJyVk1teGp4RDlUcmpBQjRUWEFOeWN2bG5YemxnM3FZZk04U3R5TDhXSWtkZXNDN2RQNHVTWHJUdjQxUkFYVTUzeUhHOElWMG8wVUt5MUtYc3hZNlBDVEJwemVtUWMzTnJkd2dyUEpudlc3UFNpQk1nUDI3Q0FucjhGZGQzVm05MTk1UQ?oc=5",
-        "sentiment": "positive",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Best Dividend Stocks in India (December 2026) - Investing.com",
-        "source": "Investing.com",
-        "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbldBSkZhZG1zOHMwTHJodkhpaFdUS0VWVTJXdzZyTmYwWG9LTGlCWWljTmpqVDMzeE9pZnhrZVVsV3B3ZmxkemY3bHlZbjJYSk90cHVRZjRNTllVaVF3aXNERTJYSXYzSzhqU1kydGxiS1ExSjZoYVRjZUk5X2N0Wg?oc=5",
-        "sentiment": "positive",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Tata Consultancy Services Ltd Share Price Today NSE/BSE Charts - Alice Blue",
         "source": "Alice Blue",
         "published": "Tue, 25 Aug 2026 00:49:27 GMT",
@@ -540,30 +558,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "TCS sets board meeting date for Q4 results 2026, to consider final dividend. Details here - Livemint",
-        "source": "Livemint",
-        "published": "Wed, 25 Mar 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR3gwdzJRMVB0Z2dJNjRYV1ZPTG5UZ0J2d1RZN1J2NEdXam1zRG54cUVTdXY2WmxYR0ZsdDFpMnZWOUJVTUtsS19WTnYtRWlWQS1wZThVdnZXUzlxQUVQOVRJS1JrbDA3UFUxY19JWS1kVU9WTHEwSFN2bXF2YXFYY1BlLWQ4QUgzbFZYMThOamQ5RWpRZkJZelFoRUd4TXMyYVpQNXBsUGo5X3JqWGRPVFhZOE9WVS13RElUd1NRYjNTS2NIMFlONXdTQ2pOU3dHd3pMVXgtNmhmVGZaSmZYNTVWQTdMMVk4eDVucEx30gHzAUFVX3lxTE1iSWlyTG1YOGN2Y2JkdDBNUkhVaTF5cHl6TUNuZ2xtSDFLRlJ1MlZMRFlQMlF6SndZMkF1TFpFdW9MdjZJU19CNGpfQXdKbjh3R3lqY3Fpa3NETnhrQUNpTHZnRDRhYTRFNktBWmFSRmttMXNwZ0k4NURVaXFfR1lyUmZyT2dQcm1vQ0dSQ0tWTlMyQ0k1UmE1VDV2NTZTTGlsa2ZxSjRNb1FvVmNqaHNZYTNMbkplbnl6bEVqMzFaRUZIRERuX0JGRzc0MzltTUFLd200NGVBQW5LcUhPOUtFeUhlYUxZem1IWVN0N21oSjdtNA?oc=5",
-        "sentiment": "positive",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Tata Group Major IT Company Acquires 100% Stake in Porsche's IT Arm MHP for EUR 320 Million; Signs EUR 1.25 Billion Strategic Deal - Dalal Street Investment Journal",
-        "source": "Dalal Street Investment Journal",
-        "published": "Mon, 24 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOE12TDJlMC1SeF9HXzhUTU9OTkprSFBIYmE5bVZaaVNHZWpJbnJEN3pOZkFjeUZ6dHJlQUM1alQ3ekM0dEg1UjZieVE0UEc4QmJEdDc3aGNjcjYxWFJieEZmbm8xTVdnR0d2N0VyQ1BWczF4a1VIeGZZMGdMdTQ1VHJpVHc4UUpab2lEbmdTNUNmSTBkYk9keTZRcXY3OEsxNFRkNWZ5djMtUGkteFFFTWlGQkNxUHg5Y0VoTDNXdkwwamRPY0ZzU0NOcVRpNmdSWmFiZkQ0dEdCR2doSTV2VW1KRGpRaUpTaFlyU1lnOFd3M2RjME92S1BJQ1JCSzZKTUg3NWN3?oc=5",
+        "headline": "TCS Share Price Rises 2.59% on AI Launch - HDFC Sky",
+        "source": "HDFC Sky",
+        "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSzQ3ODVMMjB6RldQYTJFXzRtemdacVlYbWFjQU96YS0yb3prZERmUDFkMXdaVkd4Q3JIOWdVQ2lXWlZiSVRJWHdwQk1rU045d01oUXRscUV0ajFIOS1FcFZQLWJrd3FfM2tMWEFZTFQ4eTJqWUFVc2IxbkkzZk04bUNXQVl3dmswLVR5a2lTWXZMcG9TNzBLOXdR?oc=5",
         "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Tata Consultancy Services Limited Share Price and Fundamentals (TCS) - thebull.com.au",
-        "source": "thebull.com.au",
-        "published": "Mon, 11 May 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUMjR3ajhrSmlldlY5YXJkNnU2cmhWajM4YVRPdU1BWWYyekRLSU8zSWE3TVhyU1A4WE16cnlUY0FReUhYT1lVRmNuZ3FEQzg?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
+        "relevance": "low",
         "verification_status": "unverified"
       }
     ],
@@ -584,47 +584,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.02920738166747348,
+    "atr_pct_of_price": 0.03029990719484895,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1097
   },
   "9_fundamental_score": 62.5,
-  "10_technical_score": 42.0,
+  "10_technical_score": 57.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 48.1,
+    "score": 58.6,
     "technical_view": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 51.78276685537782,
-      "macd_histogram": -5.230841010458185,
+      "rsi_14": 45.66513696675722,
+      "macd_histogram": -14.117727271806388,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 2318.0,
-      "high": 2355.48,
+      "high": 2355.8,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 2168.1
+    "invalidation_level": 2166.8
   },
   "13_long_term_assessment": {
-    "score": 56.4,
+    "score": 60.8,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 2483.083761671762,
+      "ema_200_daily": 2483.2021969272273,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "Tata Consultancy Services Limited (TCS) is classified as a 'average' business with a sideways technical trend. Balanced research score 52.2/100 (fundamental 62.5, technical 42.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 45.9% (>15%): capital allocated effectively.",
+  "14_investment_thesis": "Tata Consultancy Services Limited (TCS) is classified as a 'average' business with a sideways technical trend. Balanced research score 59.8/100 (fundamental 62.5, technical 57.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 45.9% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 2168.1 (2x ATR under support)",
+    "Daily close below invalidation level 2166.8 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -657,14 +657,14 @@
     "neutral"
   ],
   "combined_scores": {
-    "long_term": 56.4,
-    "short_term": 48.1,
-    "balanced": 52.2,
+    "long_term": 60.8,
+    "short_term": 58.6,
+    "balanced": 59.8,
     "risk_score_higher_is_worse": 0
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-18 00:51 IST",
+    "generated_at": "2026-12-19 00:49 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-12-01 08:54 IST"
   }
