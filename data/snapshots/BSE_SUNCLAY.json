@@ -1,7 +1,7 @@
 {
   "symbol": "SUNCLAY",
   "exchange": "BSE",
-  "updated_at": "2026-12-19 00:49 IST",
+  "updated_at": "2026-12-22 02:53 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -9,14 +9,14 @@
     "business": "success",
     "valuation": "partial",
     "risk": "success",
-    "news": "success",
+    "news": "failed",
     "scoring": "success"
   },
   "name": "Sundaram-Clayton Limited",
   "scores": {
     "fundamental": 32.0,
     "technical": 16.0,
-    "data_confidence": 72.0,
+    "data_confidence": 70.0,
     "risk": 50.0,
     "long_term": 27.2,
     "short_term": 20.8,
@@ -73,7 +73,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 8.0 (no industry benchmark): value 7.95 vs threshold 15"
+          "P/E 7.9 (no industry benchmark): value 7.88 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 26: 0.0/7 (value 25.6 below all bands)",
+          "RSI 28: 0.0/7 (value 27.9 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.0792 below all bands"
+          "relative volume: value 0.0488 below all bands"
         ]
       },
       "price_structure": {
@@ -138,13 +138,13 @@
     },
     "data_confidence": {
       "source_reliability": {
-        "points": 12,
+        "points": 10,
         "max": 25,
         "detail": [
           "yahoo_finance: ok",
           "nse_archives: failed/unused",
           "bse_site: failed/unused",
-          "rss_news: ok"
+          "rss_news: failed/unused"
         ]
       },
       "completeness": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "730 validated daily bars (value 730 vs threshold 200); providers may delay quotes ~15 min"
+          "731 validated daily bars (value 731 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -206,11 +206,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 25.615214043030747,
+    "rsi_14": 27.94306603198615,
     "breakout": false,
     "breakdown": false,
     "support": 935.0,
-    "resistance": 1100.0,
+    "resistance": 1091.0,
     "trend": "bearish"
   }
 }

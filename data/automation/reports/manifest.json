@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 00:49 IST",
+  "generated_at": "2026-12-22 02:59 IST",
   "reports": [
     {
       "symbol": "HEROMOTOCO",
@@ -19,26 +19,6 @@
         "json": "data/automation/reports/NSE_HEROMOTOCO.json",
         "html": "data/automation/reports/NSE_HEROMOTOCO.html",
         "csv": "data/automation/reports/NSE_HEROMOTOCO.csv"
-      }
-    },
-    {
-      "symbol": "SYNCOMF",
-      "exchange": "BSE",
-      "status": "partial",
-      "agent_statuses": {
-        "fundamental": "partial",
-        "technical": "success",
-        "business": "success",
-        "valuation": "success",
-        "risk": "success",
-        "news": "success",
-        "scoring": "success"
-      },
-      "file": "data/automation/reports/BSE_SYNCOMF.json",
-      "exports": {
-        "json": "data/automation/reports/BSE_SYNCOMF.json",
-        "html": "data/automation/reports/BSE_SYNCOMF.html",
-        "csv": "data/automation/reports/BSE_SYNCOMF.csv"
       }
     },
     {
@@ -122,26 +102,6 @@
       }
     },
     {
-      "symbol": "TCS",
-      "exchange": "BSE",
-      "status": "partial",
-      "agent_statuses": {
-        "fundamental": "partial",
-        "technical": "success",
-        "business": "success",
-        "valuation": "success",
-        "risk": "success",
-        "news": "success",
-        "scoring": "success"
-      },
-      "file": "data/automation/reports/BSE_TCS.json",
-      "exports": {
-        "json": "data/automation/reports/BSE_TCS.json",
-        "html": "data/automation/reports/BSE_TCS.html",
-        "csv": "data/automation/reports/BSE_TCS.csv"
-      }
-    },
-    {
       "symbol": "ROLEXRINGS",
       "exchange": "NSE",
       "status": "partial",
@@ -199,6 +159,46 @@
         "json": "data/automation/reports/NSE_LUPIN.json",
         "html": "data/automation/reports/NSE_LUPIN.html",
         "csv": "data/automation/reports/NSE_LUPIN.csv"
+      }
+    },
+    {
+      "symbol": "KMSUGAR",
+      "exchange": "NSE",
+      "status": "partial",
+      "agent_statuses": {
+        "fundamental": "partial",
+        "technical": "success",
+        "business": "success",
+        "valuation": "success",
+        "risk": "success",
+        "news": "success",
+        "scoring": "success"
+      },
+      "file": "data/automation/reports/NSE_KMSUGAR.json",
+      "exports": {
+        "json": "data/automation/reports/NSE_KMSUGAR.json",
+        "html": "data/automation/reports/NSE_KMSUGAR.html",
+        "csv": "data/automation/reports/NSE_KMSUGAR.csv"
+      }
+    },
+    {
+      "symbol": "HMVL",
+      "exchange": "NSE",
+      "status": "partial",
+      "agent_statuses": {
+        "fundamental": "partial",
+        "technical": "success",
+        "business": "success",
+        "valuation": "success",
+        "risk": "success",
+        "news": "success",
+        "scoring": "success"
+      },
+      "file": "data/automation/reports/NSE_HMVL.json",
+      "exports": {
+        "json": "data/automation/reports/NSE_HMVL.json",
+        "html": "data/automation/reports/NSE_HMVL.html",
+        "csv": "data/automation/reports/NSE_HMVL.csv"
       }
     }
   ]

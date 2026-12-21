@@ -1,7 +1,7 @@
 {
   "symbol": "DOMS",
   "exchange": "BSE",
-  "updated_at": "2026-12-19 00:48 IST",
+  "updated_at": "2026-12-22 02:52 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "DOMS Industries Limited",
   "scores": {
     "fundamental": 53.0,
-    "technical": 49.0,
+    "technical": 64.0,
     "data_confidence": 72.0,
     "risk": 10.0,
-    "long_term": 51.8,
-    "short_term": 50.2,
-    "balanced": 51.0
+    "long_term": 56.3,
+    "short_term": 60.7,
+    "balanced": 58.5
   },
   "classification": "neutral",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 77.7 (no industry benchmark): value 77.7 below all bands"
+          "P/E 77.0 (no industry benchmark): value 77 below all bands"
         ]
       },
       "industry_growth": {
@@ -103,15 +103,15 @@
         "points": 15.0,
         "max": 15,
         "detail": [
-          "RSI 65: 7/7 (value 65 vs threshold 55)",
+          "RSI 72: 7/7 (value 72.4 vs threshold 55)",
           "MACD histogram positive: 8.0/8"
         ]
       },
       "volume": {
-        "points": 0.0,
+        "points": 15,
         "max": 15,
         "detail": [
-          "relative volume: value 0.224 below all bands"
+          "relative volume: value 9.68 vs threshold 1.5"
         ]
       },
       "price_structure": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "736 validated daily bars (value 736 vs threshold 200); providers may delay quotes ~15 min"
+          "737 validated daily bars (value 737 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -204,11 +204,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 65.02013112989184,
+    "rsi_14": 72.3822620694291,
     "breakout": false,
     "breakdown": false,
-    "support": 2039.0,
-    "resistance": 2404.0,
+    "support": 2072.949951171875,
+    "resistance": 2563.0,
     "trend": "sideways"
   }
 }

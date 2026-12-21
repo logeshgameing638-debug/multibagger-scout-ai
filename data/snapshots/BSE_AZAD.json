@@ -1,7 +1,7 @@
 {
   "symbol": "AZAD",
   "exchange": "BSE",
-  "updated_at": "2026-12-19 00:49 IST",
+  "updated_at": "2026-12-22 02:52 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 127.9 (no industry benchmark): value 128 below all bands"
+          "P/E 135.4 (no industry benchmark): value 135 below all bands"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 15.0,
         "max": 15,
         "detail": [
-          "RSI 62: 7/7 (value 62.3 vs threshold 55)",
+          "RSI 61: 7/7 (value 61.4 vs threshold 55)",
           "MACD histogram positive: 8.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.459 below all bands"
+          "relative volume: value 0.479 below all bands"
         ]
       },
       "price_structure": {
@@ -125,7 +125,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (54% of range)"
+          "price mid-range between S/R (55% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "731 validated daily bars (value 731 vs threshold 200); providers may delay quotes ~15 min"
+          "732 validated daily bars (value 732 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -206,11 +206,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 62.27976607319979,
+    "rsi_14": 61.39866424588933,
     "breakout": false,
     "breakdown": false,
     "support": 2255.0,
-    "resistance": 3126.0,
+    "resistance": 3091.85009765625,
     "trend": "bullish"
   }
 }

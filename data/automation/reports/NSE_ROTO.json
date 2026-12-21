@@ -5,11 +5,11 @@
     "name": "Roto Pumps Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 14857863168,
+    "market_cap": 14829527040,
     "website": "https://www.rotopumps.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-18 19:19:40.444111+00:00",
+    "generated_at": "2026-12-21 21:29:26.743980+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -72,40 +72,40 @@
       "2026-06-30",
       "2026-09-30"
     ],
-    "_run_id": 1086
+    "_run_id": 1079
   },
   "4_technical_analysis": {
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 79.33999633789062,
+      "last_close": 78.6500015258789,
       "emas": {
-        "ema_20": 73.93181320988201,
-        "ema_50": 69.53499908317262,
-        "ema_100": 67.07831136639349,
-        "ema_200": 66.3449105139234
+        "ema_20": 74.3811644780722,
+        "ema_50": 69.89245015935718,
+        "ema_100": 67.30745374578925,
+        "ema_200": 66.46734923046027
       },
       "smas": {
-        "sma_20": 72.99500007629395,
-        "sma_50": 66.92240013122559,
-        "sma_100": 66.06180011749268,
-        "sma_200": 63.28885005950928
+        "sma_20": 73.34850006103515,
+        "sma_50": 67.25060012817383,
+        "sma_100": 66.16750011444091,
+        "sma_200": 63.38220006942749
       },
-      "rsi_14": 63.42297573821736,
+      "rsi_14": 61.76060386553462,
       "macd": {
-        "macd_line": 3.532465614537273,
-        "signal_line": 2.777609093179231,
-        "histogram": 0.7548565213580418
+        "macd_line": 3.4679128513477195,
+        "signal_line": 2.9156698448129292,
+        "histogram": 0.5522430065347903
       },
-      "adx_14": 39.80704139962019,
-      "atr_14": 3.9867459803732586,
+      "adx_14": 40.164194994729755,
+      "atr_14": 3.9405495773387846,
       "bollinger": {
-        "middle": 72.99500007629395,
-        "upper": 82.19158766839551,
-        "lower": 63.798412484192376
+        "middle": 73.34850006103515,
+        "upper": 82.85439172371878,
+        "lower": 63.84260839835153
       },
-      "volume_sma_20": 4584852.75,
-      "relative_volume": 0.27458264608389005,
+      "volume_sma_20": 4608341.2,
+      "relative_volume": 0.2576527970628564,
       "support": 67.75,
       "resistance": 85.4800033569336,
       "price_structure": {
@@ -122,18 +122,18 @@
       "momentum_divergence": null,
       "entry_zone": {
         "low": 67.75,
-        "high": 69.74,
+        "high": 69.72,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 59.78,
-      "atr_risk_distance": 3.9867459803732586,
+      "invalidation_level": 59.87,
+      "atr_risk_distance": 3.9405495773387846,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 63.42297573821736,
-      "macd_histogram": 0.7548565213580418,
+      "rsi_14": 61.76060386553462,
+      "macd_histogram": 0.5522430065347903,
       "breakout": false,
       "breakdown": false
     },
@@ -143,7 +143,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 66.3449105139234,
+      "ema_200_daily": 66.46734923046027,
       "price_vs_ema_200": "above"
     }
   },
@@ -154,7 +154,7 @@
     "evidence": [],
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 14857863168,
+    "market_cap": 14829527040,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -165,15 +165,15 @@
       "expansion projects / order book",
       "management quality and corporate governance depth"
     ],
-    "_run_id": 1088
+    "_run_id": 1081
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 21.786705,
+      "pe_trailing": 21.927374,
       "pe_forward": null,
-      "pb": 5.580389,
-      "ev_ebitda": 21.307,
-      "ev_sales": 4.531,
+      "pb": 5.569746,
+      "ev_ebitda": 21.267,
+      "ev_sales": 4.522,
       "peg": 1.07,
       "dividend_yield": 0.24,
       "industry_pe": null
@@ -199,9 +199,9 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -5.6009583522026265,
-    "current_price": 79.33999633789062,
-    "_run_id": 1089
+    "margin_of_safety_vs_base_case": -5.543551908699301,
+    "current_price": 78.6500015258789,
+    "_run_id": 1082
   },
   "7_news_intelligence": {
     "items": [
@@ -242,19 +242,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Roto Pumps Ltd. Share Price Today | Roto Pumps Live NSE/BSE - Value Research",
-        "source": "Value Research",
-        "published": "Thu, 24 Mar 2022 04:42:36 GMT",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zenhBdmJHOXgxYUNZeWRfRzlwN2lEM0ZYUlRZVnAtOC02TU5hRHkzTTk4ajNJNkZncENlZG8tVnhqa1I2OXBNd3VGV0pndFZwdWZPQ053N0FnaC1sUEExMnVfNTEwYmdzWGoydG1ObExkQQ?oc=5",
+        "headline": "ROTO Stock Price and Chart \u2014 NSE:ROTO - TradingView",
+        "source": "TradingView",
+        "published": "Thu, 21 Apr 2022 14:14:42 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aRHJxYkx1TWw5RGZuMFJ0QlFMbmE2NEZoSDNZSW9vTlU1cFBIRWlmNDhJOVQ2RE1vWFlweURWekYyaXpGTUNHSW04WnUxdEhsTjJLWkZHbnQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "ROTO Stock Price and Chart \u2014 NSE:ROTO - TradingView",
-        "source": "TradingView",
-        "published": "Thu, 21 Apr 2022 14:14:42 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aRHJxYkx1TWw5RGZuMFJ0QlFMbmE2NEZoSDNZSW9vTlU1cFBIRWlmNDhJOVQ2RE1vWFlweURWekYyaXpGTUNHSW04WnUxdEhsTjJLWkZHbnQ?oc=5",
+        "headline": "Roto Pumps Ltd. Share Price Today | Roto Pumps Live NSE/BSE - Value Research",
+        "source": "Value Research",
+        "published": "Thu, 24 Mar 2022 04:42:36 GMT",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zenhBdmJHOXgxYUNZeWRfRzlwN2lEM0ZYUlRZVnAtOC02TU5hRHkzTTk4ajNJNkZncENlZG8tVnhqa1I2OXBNd3VGV0pndFZwdWZPQ053N0FnaC1sUEExMnVfNTEwYmdzWGoydG1ObExkQQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -278,12 +278,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Roto Pumps promoter Shalini Gupta sells 4,900 shares in open market - scanx.trade",
+        "headline": "NCLT allows first motion for merger of Roto Energy Systems with Roto Pumps - scanx.trade",
         "source": "scanx.trade",
-        "published": "Thu, 27 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0J2QjVSZjdWOTVOeF8yNE0tZHExVjY1QVdzZW14UjlWT1NsWG9xY2RieFJEelhNZk5GODBZYnVsRVc5cDloRUZNTFozZ3dMSDdkZDRxME5vM28tSFhGNjBiWjJPSThHZlJzYWs1cjlkdTR5OEVWa3RNeFdEeVJsQmJ2OUhGRUNWblRFa1JrQXl0ZW0yU1c4X3BHamRzWVVVN2RwWF84V2RYcnQyRTJfYmhjSW9QY01hbXVHRGdR?oc=5",
+        "published": "Thu, 17 Sep 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkU1VDFGWlhndmppTGdvcE9VbWFTYmRKeWFYdkhXS3ZuN2d5Rk1CWHE1OHpGcV9DQ0JzWVhZLWFNUjNfS2d4bFFaVWc3aElDSGppSmRoZ0pDNlFKVVdsWWswcXMyWXJBcG5CbTc2YjIyTFRaZHBlQzZYalRiTUhZV2gwbFFTRUF1Q1ZTYVJiRTNReGtHWkowQlVsRVQtLUY2SVVPZ0tGYXhpTzJJZGpVRUZNNm9LZFBRdEpR?oc=5",
         "sentiment": "neutral",
-        "relevance": "medium",
+        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -296,12 +296,30 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Roto Pumps promoter Shalini Gupta sells 4,900 shares in open market - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Thu, 27 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0J2QjVSZjdWOTVOeF8yNE0tZHExVjY1QVdzZW14UjlWT1NsWG9xY2RieFJEelhNZk5GODBZYnVsRVc5cDloRUZNTFozZ3dMSDdkZDRxME5vM28tSFhGNjBiWjJPSThHZlJzYWs1cjlkdTR5OEVWa3RNeFdEeVJsQmJ2OUhGRUNWblRFa1JrQXl0ZW0yU1c4X3BHamRzWVVVN2RwWF84V2RYcnQyRTJfYmhjSW9QY01hbXVHRGdR?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Roto Pumps FY26 profit falls 26%, board recommends dividend - scanx.trade",
         "source": "scanx.trade",
         "published": "Wed, 27 May 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRVE5cEVwY1IxQzN0aFN0Qml0WDFnVUVyRjBLbXZoQmhoLVVzTmQ4MTh2aW50dlJXWkdkTVMxTUpyVzhrNXdOUjliMUlzOWoxWk80WGR6MkVvSGFOYnRTcTdYOVE1bEozOGhscEhmb1Z4S2UxenZYTkZjZEVyd1A2aHZvSjRQZ1JidVhJNVV6b1RZWTRlUk1sN2tzV1pYeEdTSnhnY2dQSncxYURO?oc=5",
         "sentiment": "neutral",
         "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Here's Why Roto Pumps (NSE:ROTO) Can Manage Its Debt Responsibly - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Thu, 18 Dec 2025 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT0g0ZHJRTHpLRER1UnZiYk1RSGZDc3ZyQTN5UVF2S0NWOW05Skp2UXpod3lkY3FHc09mc0RrSUtZcGlxMUNxX09GV3NfZXZERVVVa3k0S1VGT3k5SGpOTTlld0taaVJ6djBjZmE5NGVtMU43aTUycjU0Z3FFMnQ3dG1EUVJ1am5IczBINTdIaWdTWlc1ZU1NazAxc1AtLWwtdUhxeGZDTFpURGNpTVZEQV9jWXlnaEY1WnpvM2Vpa09pakZ2WVI2YnNOajJkSUktMGduY9IB2gFBVV95cUxNc2RQSTB0SUV4NmpHYjJTUHhYa1hFd0NVQUtXRlpxbFZjbWlEU0FucUpDQVFoUURGTDFTV3Y4RTVZRzBCTVRZMElNSlJfOW11Qkx0X0liXzV1M1dpV015RUVDZ2FtcnNPd3lManBWaGVIVHN3QTJ1YzlqR0g4dGlwVWh3Zlg5LXU5dFprcXdjb0Ruek9hbC16TlktQV9qLUhWYnYyVlhpVm9obC1tc08zUGw0SDhaS0hyczhnVEhrRlZYaFFKRTZBLV9UYlQ5aHJ4ZGFvWWVjMjBNdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -314,10 +332,10 @@
         "verification_status": "unverified"
       }
     ],
-    "stored_new": 12,
+    "stored_new": 14,
     "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
-    "_run_id": 1091
+    "_run_id": 1084
   },
   "8_risk_analysis": {
     "classification": "MODERATE",
@@ -327,8 +345,8 @@
         "severity": "moderate",
         "evidence": "ATR 5.0% of price (>4%)",
         "source": "computed",
-        "date": "2026-12-18",
-        "detected_at": "2026-12-18 19:19:40.179863+00:00"
+        "date": "2026-12-21",
+        "detected_at": "2026-12-21 21:29:26.340895+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -340,10 +358,10 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.050248880317496275,
+    "atr_pct_of_price": 0.05010234584728127,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
-    "_run_id": 1090
+    "_run_id": 1083
   },
   "9_fundamental_score": 52.0,
   "10_technical_score": 60.0,
@@ -353,17 +371,17 @@
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 63.42297573821736,
-      "macd_histogram": 0.7548565213580418,
+      "rsi_14": 61.76060386553462,
+      "macd_histogram": 0.5522430065347903,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 67.75,
-      "high": 69.74,
+      "high": 69.72,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 59.78
+    "invalidation_level": 59.87
   },
   "13_long_term_assessment": {
     "score": 54.4,
@@ -373,14 +391,14 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 66.3449105139234,
+      "ema_200_daily": 66.46734923046027,
       "price_vs_ema_200": "above"
     },
     "business_classification": "insufficient_evidence"
   },
   "14_investment_thesis": "Roto Pumps Limited (ROTO) is classified as a 'insufficient_evidence' business with a bullish technical trend. Balanced research score 56.0/100 (fundamental 52.0, technical 60.0, data confidence 72.0, risk 10/100 higher=worse).",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 59.78 (2x ATR under support)",
+    "Daily close below invalidation level 59.87 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -420,7 +438,7 @@
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-19 00:49 IST",
+    "generated_at": "2026-12-22 02:59 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-12-15 16:03 IST"
   }

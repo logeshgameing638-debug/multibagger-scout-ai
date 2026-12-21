@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19 00:49 IST",
-  "rotation_last_run_at": "2026-12-19 00:49 IST",
+  "generated_at": "2026-12-22 02:59 IST",
+  "rotation_last_run_at": "2026-12-22 02:59 IST",
   "cycle_started_at": "2026-11-19 09:36 IST",
-  "universe_size": 4987,
-  "ranked_count": 2448,
+  "universe_size": 4998,
+  "ranked_count": 2496,
   "excluded_count": 0,
   "top": [
     {
@@ -23,22 +23,6 @@
       "rank": 1
     },
     {
-      "symbol": "SYNCOMF",
-      "exchange": "BSE",
-      "verdict": "strong_technical_trend - balanced 66.0, stored risk 10.0",
-      "name": "Syncom Formulations (India) Limited",
-      "balanced": 66.0,
-      "long_term": 66.4,
-      "short_term": 65.6,
-      "risk": 10.0,
-      "data_confidence": 72.0,
-      "classification": "strong_technical_trend",
-      "status": "complete",
-      "data_date": "2026-11-24 06:05 IST",
-      "missing_agents": [],
-      "rank": 2
-    },
-    {
       "symbol": "FILATEX",
       "exchange": "NSE",
       "verdict": "strong_technical_trend - balanced 65.0, stored risk 10.0",
@@ -52,7 +36,7 @@
       "status": "complete",
       "data_date": "2026-11-24 06:02 IST",
       "missing_agents": [],
-      "rank": 3
+      "rank": 2
     },
     {
       "symbol": "EICHERMOT",
@@ -68,7 +52,7 @@
       "status": "complete",
       "data_date": "2026-11-21 02:24 IST",
       "missing_agents": [],
-      "rank": 4
+      "rank": 3
     },
     {
       "symbol": "EIHOTEL",
@@ -84,7 +68,7 @@
       "status": "complete",
       "data_date": "2026-11-21 02:25 IST",
       "missing_agents": [],
-      "rank": 5
+      "rank": 4
     },
     {
       "symbol": "ROTO",
@@ -102,23 +86,7 @@
       "missing_agents": [
         "fundamental"
       ],
-      "rank": 6
-    },
-    {
-      "symbol": "TCS",
-      "exchange": "BSE",
-      "verdict": "neutral - balanced 63.5, stored risk 0.0",
-      "name": "Tata Consultancy Services Limited",
-      "balanced": 63.5,
-      "long_term": 63.7,
-      "short_term": 63.3,
-      "risk": 0.0,
-      "data_confidence": 72.0,
-      "classification": "neutral",
-      "status": "complete",
-      "data_date": "2026-12-01 08:54 IST",
-      "missing_agents": [],
-      "rank": 7
+      "rank": 5
     },
     {
       "symbol": "ROLEXRINGS",
@@ -136,7 +104,7 @@
       "missing_agents": [
         "fundamental"
       ],
-      "rank": 8
+      "rank": 6
     },
     {
       "symbol": "TPLPLASTEH",
@@ -152,7 +120,7 @@
       "status": "complete",
       "data_date": "2026-11-25 04:24 IST",
       "missing_agents": [],
-      "rank": 9
+      "rank": 7
     },
     {
       "symbol": "LUPIN",
@@ -168,7 +136,7 @@
       "status": "complete",
       "data_date": "2026-12-05 02:48 IST",
       "missing_agents": [],
-      "rank": 10
+      "rank": 8
     },
     {
       "symbol": "KMSUGAR",
@@ -184,7 +152,7 @@
       "status": "complete",
       "data_date": "2026-12-02 17:04 IST",
       "missing_agents": [],
-      "rank": 11
+      "rank": 9
     },
     {
       "symbol": "HMVL",
@@ -200,7 +168,7 @@
       "status": "complete",
       "data_date": "2026-11-27 03:35 IST",
       "missing_agents": [],
-      "rank": 12
+      "rank": 10
     },
     {
       "symbol": "BANCOINDIA",
@@ -216,7 +184,7 @@
       "status": "complete",
       "data_date": "2026-11-19 14:11 IST",
       "missing_agents": [],
-      "rank": 13
+      "rank": 11
     },
     {
       "symbol": "CEMPRO",
@@ -232,7 +200,7 @@
       "status": "complete",
       "data_date": "2026-11-19 20:44 IST",
       "missing_agents": [],
-      "rank": 14
+      "rank": 12
     },
     {
       "symbol": "GABRIEL",
@@ -248,23 +216,7 @@
       "status": "complete",
       "data_date": "2026-11-24 06:05 IST",
       "missing_agents": [],
-      "rank": 15
-    },
-    {
-      "symbol": "TANLA",
-      "exchange": "BSE",
-      "verdict": "neutral - balanced 61.2, stored risk 10.0",
-      "name": "Tanla Platforms Limited",
-      "balanced": 61.2,
-      "long_term": 62.9,
-      "short_term": 59.5,
-      "risk": 10.0,
-      "data_confidence": 72.0,
-      "classification": "neutral",
-      "status": "complete",
-      "data_date": "2026-12-02 17:00 IST",
-      "missing_agents": [],
-      "rank": 16
+      "rank": 13
     },
     {
       "symbol": "TITANBIO",
@@ -280,7 +232,7 @@
       "status": "complete",
       "data_date": "2026-11-25 04:21 IST",
       "missing_agents": [],
-      "rank": 17
+      "rank": 14
     },
     {
       "symbol": "AJAXENGG",
@@ -296,7 +248,25 @@
       "status": "complete",
       "data_date": "2026-11-19 09:57 IST",
       "missing_agents": [],
-      "rank": 18
+      "rank": 15
+    },
+    {
+      "symbol": "BLSE",
+      "exchange": "BSE",
+      "verdict": "strong_technical_trend - balanced 61.0, stored risk 10.0, partial data",
+      "name": "BLS E-Services Limited",
+      "balanced": 61.0,
+      "long_term": 57.0,
+      "short_term": 65.0,
+      "risk": 10.0,
+      "data_confidence": 72.0,
+      "classification": "strong_technical_trend",
+      "status": "partial",
+      "data_date": "2026-12-22 02:53 IST",
+      "missing_agents": [
+        "fundamental"
+      ],
+      "rank": 16
     },
     {
       "symbol": "JINDRILL",
@@ -312,7 +282,7 @@
       "status": "complete",
       "data_date": "2026-12-01 08:56 IST",
       "missing_agents": [],
-      "rank": 19
+      "rank": 17
     },
     {
       "symbol": "LALPATHLAB",
@@ -328,7 +298,7 @@
       "status": "complete",
       "data_date": "2026-12-03 20:59 IST",
       "missing_agents": [],
-      "rank": 20
+      "rank": 18
     },
     {
       "symbol": "QUESS",
@@ -346,7 +316,7 @@
       "missing_agents": [
         "fundamental"
       ],
-      "rank": 21
+      "rank": 19
     },
     {
       "symbol": "SHARDAMOTR",
@@ -364,7 +334,7 @@
       "missing_agents": [
         "fundamental"
       ],
-      "rank": 22
+      "rank": 20
     },
     {
       "symbol": "JAYBARMARU",
@@ -380,7 +350,25 @@
       "status": "complete",
       "data_date": "2026-12-01 08:55 IST",
       "missing_agents": [],
-      "rank": 23
+      "rank": 21
+    },
+    {
+      "symbol": "AKUMS",
+      "exchange": "BSE",
+      "verdict": "strong_technical_trend - balanced 60.5, stored risk 10.0, partial data",
+      "name": "Akums Drugs and Pharmaceuticals Limited",
+      "balanced": 60.5,
+      "long_term": 56.3,
+      "short_term": 64.7,
+      "risk": 10.0,
+      "data_confidence": 72.0,
+      "classification": "strong_technical_trend",
+      "status": "partial",
+      "data_date": "2026-12-22 02:58 IST",
+      "missing_agents": [
+        "fundamental"
+      ],
+      "rank": 22
     },
     {
       "symbol": "CUPID",
@@ -396,7 +384,7 @@
       "status": "complete",
       "data_date": "2026-11-20 03:54 IST",
       "missing_agents": [],
-      "rank": 24
+      "rank": 23
     },
     {
       "symbol": "ENDURANCE",
@@ -411,6 +399,22 @@
       "classification": "neutral",
       "status": "complete",
       "data_date": "2026-11-21 02:28 IST",
+      "missing_agents": [],
+      "rank": 24
+    },
+    {
+      "symbol": "LTTS",
+      "exchange": "NSE",
+      "verdict": "neutral - balanced 60.5, stored risk 0.0",
+      "name": "L&T Technology Services Limited",
+      "balanced": 60.5,
+      "long_term": 59.9,
+      "short_term": 61.1,
+      "risk": 0.0,
+      "data_confidence": 72.0,
+      "classification": "neutral",
+      "status": "complete",
+      "data_date": "2026-12-05 02:48 IST",
       "missing_agents": [],
       "rank": 25
     }

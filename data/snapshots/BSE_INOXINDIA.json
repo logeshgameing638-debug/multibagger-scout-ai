@@ -1,7 +1,7 @@
 {
   "symbol": "INOXINDIA",
   "exchange": "BSE",
-  "updated_at": "2026-12-19 00:48 IST",
+  "updated_at": "2026-12-22 02:52 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,14 +15,14 @@
   "name": "INOX India Limited",
   "scores": {
     "fundamental": 56.0,
-    "technical": 66.0,
+    "technical": 61.0,
     "data_confidence": 72.0,
     "risk": 30.0,
-    "long_term": 59.0,
-    "short_term": 63.0,
-    "balanced": 61.0
+    "long_term": 57.5,
+    "short_term": 59.5,
+    "balanced": 58.5
   },
-  "classification": "strong_technical_trend",
+  "classification": "neutral",
   "explanation": {
     "fundamental": {
       "growth": {
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 93.4 (no industry benchmark): value 93.4 below all bands"
+          "P/E 93.8 (no industry benchmark): value 93.8 below all bands"
         ]
       },
       "industry_growth": {
@@ -103,22 +103,22 @@
         "points": 15.0,
         "max": 15,
         "detail": [
-          "RSI 80: 7/7 (value 80 vs threshold 55)",
+          "RSI 79: 7/7 (value 79.1 vs threshold 55)",
           "MACD histogram positive: 8.0/8"
         ]
       },
       "volume": {
-        "points": 15,
+        "points": 5,
         "max": 15,
         "detail": [
-          "relative volume: value 8.18 vs threshold 1.5"
+          "relative volume: value 0.794 vs threshold 0.7"
         ]
       },
       "price_structure": {
-        "points": 5,
+        "points": 10,
         "max": 10,
         "detail": [
-          "consolidation / mixed"
+          "uptrend (higher highs, higher lows)"
         ]
       },
       "support_resistance": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "735 validated daily bars (value 735 vs threshold 200); providers may delay quotes ~15 min"
+          "736 validated daily bars (value 736 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -197,7 +197,7 @@
       ]
     },
     "labels": [
-      "strong_technical_trend"
+      "neutral"
     ],
     "weights": {
       "long_term": "0.7F+0.3T",
@@ -206,7 +206,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 79.9937276278744,
+    "rsi_14": 79.09570264519922,
     "breakout": false,
     "breakdown": false,
     "support": 2068.14990234375,

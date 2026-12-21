@@ -1,7 +1,7 @@
 {
   "symbol": "INDIASHLTR",
   "exchange": "BSE",
-  "updated_at": "2026-12-19 00:48 IST",
+  "updated_at": "2026-12-22 02:52 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "India Shelter Finance Corporation Limited",
   "scores": {
     "fundamental": 23.0,
-    "technical": 26.0,
+    "technical": 31.0,
     "data_confidence": 72.0,
     "risk": 30.0,
-    "long_term": 23.9,
-    "short_term": 25.1,
-    "balanced": 24.5
+    "long_term": 25.4,
+    "short_term": 28.6,
+    "balanced": 27.0
   },
   "classification": "high_risk",
   "explanation": {
@@ -71,7 +71,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 11.6 (no industry benchmark): value 11.6 vs threshold 15"
+          "P/E 11.7 (no industry benchmark): value 11.7 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -101,15 +101,15 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 30: 0.0/7 (value 30.1 below all bands)",
+          "RSI 35: 0.0/7 (value 34.9 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 10,
+        "points": 15,
         "max": 15,
         "detail": [
-          "relative volume: value 1.02 vs threshold 1"
+          "relative volume: value 1.94 vs threshold 1.5"
         ]
       },
       "price_structure": {
@@ -163,7 +163,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "734 validated daily bars (value 734 vs threshold 200); providers may delay quotes ~15 min"
+          "735 validated daily bars (value 735 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -203,10 +203,10 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 30.08316603717107,
+    "rsi_14": 34.863014666651694,
     "breakout": false,
     "breakdown": false,
-    "support": 567.25,
+    "support": 565.0,
     "resistance": 659.5499877929688,
     "trend": "bearish"
   }

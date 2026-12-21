@@ -1,7 +1,7 @@
 {
   "symbol": "MUFTI",
   "exchange": "BSE",
-  "updated_at": "2026-12-19 00:48 IST",
+  "updated_at": "2026-12-22 02:52 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Credo Brands Marketing Limited",
   "scores": {
     "fundamental": 46.0,
-    "technical": 49.0,
+    "technical": 44.0,
     "data_confidence": 72.0,
     "risk": 0.0,
-    "long_term": 46.9,
-    "short_term": 48.1,
-    "balanced": 47.5
+    "long_term": 45.4,
+    "short_term": 44.6,
+    "balanced": 45.0
   },
   "classification": "attractive_valuation",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 8,
         "max": 10,
         "detail": [
-          "P/E 9.2 (no industry benchmark): value 9.25 vs threshold 15"
+          "P/E 9.1 (no industry benchmark): value 9.06 vs threshold 15"
         ]
       },
       "industry_growth": {
@@ -103,15 +103,15 @@
         "points": 4.0,
         "max": 15,
         "detail": [
-          "RSI 49: 4/7 (value 49.2 vs threshold 45)",
+          "RSI 48: 4/7 (value 48.4 vs threshold 45)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 15,
+        "points": 10,
         "max": 15,
         "detail": [
-          "relative volume: value 2.54 vs threshold 1.5"
+          "relative volume: value 1.39 vs threshold 1"
         ]
       },
       "price_structure": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "732 validated daily bars (value 732 vs threshold 200); providers may delay quotes ~15 min"
+          "733 validated daily bars (value 733 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -204,11 +204,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 49.24990379010181,
+    "rsi_14": 48.44471490752415,
     "breakout": false,
     "breakdown": false,
     "support": 62.5,
-    "resistance": 77.20999908447266,
+    "resistance": 77.0,
     "trend": "bearish"
   }
 }

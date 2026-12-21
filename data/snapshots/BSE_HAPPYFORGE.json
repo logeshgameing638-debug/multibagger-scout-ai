@@ -1,7 +1,7 @@
 {
   "symbol": "HAPPYFORGE",
   "exchange": "BSE",
-  "updated_at": "2026-12-19 00:48 IST",
+  "updated_at": "2026-12-22 02:52 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Happy Forgings Limited",
   "scores": {
     "fundamental": 40.0,
-    "technical": 35.0,
+    "technical": 39.0,
     "data_confidence": 72.0,
-    "risk": 10.0,
-    "long_term": 38.5,
-    "short_term": 36.5,
-    "balanced": 37.5
+    "risk": 0.0,
+    "long_term": 39.7,
+    "short_term": 39.3,
+    "balanced": 39.5
   },
   "classification": "neutral",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 49.8 (no industry benchmark): value 49.8 below all bands"
+          "P/E 47.2 (no industry benchmark): value 47.2 below all bands"
         ]
       },
       "industry_growth": {
@@ -100,10 +100,10 @@
         ]
       },
       "momentum": {
-        "points": 0.0,
+        "points": 4.0,
         "max": 15,
         "detail": [
-          "RSI 43: 0.0/7 (value 43.4 below all bands)",
+          "RSI 49: 4/7 (value 49.4 vs threshold 45)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 5,
         "max": 15,
         "detail": [
-          "relative volume: value 0.752 vs threshold 0.7"
+          "relative volume: value 0.868 vs threshold 0.7"
         ]
       },
       "price_structure": {
@@ -125,7 +125,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (40% of range)"
+          "price mid-range between S/R (46% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "732 validated daily bars (value 732 vs threshold 200); providers may delay quotes ~15 min"
+          "733 validated daily bars (value 733 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -178,13 +178,13 @@
     },
     "risk": {
       "findings_contribution": {
-        "points": 10,
+        "points": 0,
         "max": 100,
         "detail": [
-          "high_volatility (moderate): +10"
+          "no findings"
         ]
       },
-      "classification": "MODERATE",
+      "classification": "LOW",
       "unassessed_items": [
         "auditor resignation history",
         "qualified audit opinions",
@@ -204,11 +204,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 43.433565000082744,
+    "rsi_14": 49.401293214921765,
     "breakout": false,
     "breakdown": false,
-    "support": 1684.300048828125,
-    "resistance": 1988.949951171875,
+    "support": 1731.0,
+    "resistance": 1990.449951171875,
     "trend": "sideways"
   }
 }

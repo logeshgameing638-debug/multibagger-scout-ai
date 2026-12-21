@@ -5,11 +5,11 @@
     "name": "Eicher Motors Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 2309219942400,
+    "market_cap": 2296041701376,
     "website": "https://eicher.in"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-18 19:19:35.034218+00:00",
+    "generated_at": "2026-12-21 21:29:20.475400+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -54,7 +54,7 @@
     },
     "ownership": {
       "promoter_or_insider_holding_pct": 0.51465,
-      "institutional_holding_pct": 0.27785,
+      "institutional_holding_pct": 0.27825,
       "promoter_pledge_pct": null
     },
     "red_flags": [],
@@ -73,41 +73,41 @@
       "2026-06-30",
       "2026-09-30"
     ],
-    "_run_id": 1072
+    "_run_id": 1065
   },
   "4_technical_analysis": {
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 8356.0,
+      "last_close": 8411.0,
       "emas": {
-        "ema_20": 8156.56613819946,
-        "ema_50": 7874.844512758726,
-        "ema_100": 7701.82984287336,
-        "ema_200": 7475.249225463259
+        "ema_20": 8180.797934561416,
+        "ema_50": 7895.870218140737,
+        "ema_100": 7715.872816281999,
+        "ema_200": 7484.5602226024575
       },
       "smas": {
-        "sma_20": 8204.375,
-        "sma_50": 7669.7,
-        "sma_100": 7706.905,
-        "sma_200": 7478.8
+        "sma_20": 8222.0,
+        "sma_50": 7696.9,
+        "sma_100": 7714.735,
+        "sma_200": 7481.21
       },
-      "rsi_14": 64.4206493418771,
+      "rsi_14": 66.27011027586445,
       "macd": {
-        "macd_line": 190.32073438888528,
-        "signal_line": 190.46984730619255,
-        "histogram": -0.14911291730726361
+        "macd_line": 187.55430616360718,
+        "signal_line": 189.8867390776755,
+        "histogram": -2.332432914068306
       },
-      "adx_14": 43.14270501664827,
-      "atr_14": 181.87319412255707,
+      "adx_14": 43.276490877914675,
+      "atr_14": 178.45368025666016,
       "bollinger": {
-        "middle": 8204.375,
-        "upper": 8466.045317888105,
-        "lower": 7942.704682111895
+        "middle": 8222.0,
+        "upper": 8489.715677932827,
+        "lower": 7954.284322067173
       },
-      "volume_sma_20": 541138.65,
-      "relative_volume": 0.41256894143487993,
-      "support": 7670.0,
+      "volume_sma_20": 518288.0,
+      "relative_volume": 0.8227143981724446,
+      "support": 7890.5,
       "resistance": 8525.0,
       "price_structure": {
         "structure": "uptrend (higher highs, higher lows)",
@@ -122,19 +122,19 @@
       "breakdown": false,
       "momentum_divergence": null,
       "entry_zone": {
-        "low": 7670.0,
-        "high": 7760.94,
+        "low": 7890.5,
+        "high": 7979.73,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 7306.25,
-      "atr_risk_distance": 181.87319412255707,
+      "invalidation_level": 7533.59,
+      "atr_risk_distance": 178.45368025666016,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 64.4206493418771,
-      "macd_histogram": -0.14911291730726361,
+      "rsi_14": 66.27011027586445,
+      "macd_histogram": -2.332432914068306,
       "breakout": false,
       "breakdown": false
     },
@@ -144,7 +144,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 7475.249225463259,
+      "ema_200_daily": 7484.5602226024575,
       "price_vs_ema_200": "above"
     }
   },
@@ -157,7 +157,7 @@
     ],
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 2309219942400,
+    "market_cap": 2296041701376,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -168,15 +168,15 @@
       "expansion projects / order book",
       "management quality and corporate governance depth"
     ],
-    "_run_id": 1074
+    "_run_id": 1067
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 38.680157,
-      "pe_forward": 30.485188,
-      "pb": 8.901415,
-      "ev_ebitda": 36.541,
-      "ev_sales": 8.498,
+      "pe_trailing": 38.20815,
+      "pe_forward": 30.311214,
+      "pb": 8.8506155,
+      "ev_ebitda": 36.324,
+      "ev_sales": 8.447,
       "peg": 1.33,
       "dividend_yield": 0.98,
       "industry_pe": null
@@ -202,19 +202,46 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -3.009695693207131,
-    "current_price": 8356.0,
-    "_run_id": 1075
+    "margin_of_safety_vs_base_case": -3.0360878979853014,
+    "current_price": 8411.0,
+    "_run_id": 1068
   },
   "7_news_intelligence": {
     "items": [
       {
-        "headline": "Eicher Motors (NSEI:EICHERMOT) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbE1RWXRZWlQxX0pkVUtHUDRubXRCRnJFanJ1cG1GQUpxLWNMaFZZdWVRd0RsNk0tX1ZnMkIwYUo3Y0x6ZmZnelR5b3FySFhUb0p5YXltRG85ek1EQ0dJVTB3X3Z3bV9HMjJGSV83TGN1VDFDamxtaEtOQUZ0UkF1U2dfQmtwRFBKd3A2VXBn?oc=5",
+        "headline": "Eicher Motors Share Price - Live NSE: EICHERMOT Stock Price & Chart - Upstox",
+        "source": "Upstox",
+        "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pOTR6MUtLaU9iZ3l6QVAxNVpGYUdyaWI5TVFnRGVUQ1V4TVl5VGtsWklwV3JONHFqOW5fMlNsR2pEczQxaGVibnp0Z0xQYk9IeVVwNjBSQkc4YlNieFFLSktoR2Qwb2M?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Eicher Motors (NSEI:EICHERMOT) - Stock Analysis - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV2dnNlhYSlhKbFV2aU9YNFg4OWgxOXFyY2lPSUd4R0lkcEhHa2drWG5ya3VBUGp6RzlwaHFEUWtaNXd6RFlmalB1b0Rfdll1TGlpcUZvRDBJaUxwS0JwUTgwTXJNM09VT0h5NEtydS1IRWtjLTEyVnBmOHBFekVxSTItbUI?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Royal Enfield and HPCL partner for a closed-loop recycling programme | EquityBulls - Howl.link",
+        "source": "Howl.link",
+        "published": "Mon, 21 Dec 2026 17:10:10 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBUQUlnekN6WEQ2eGdiUVNBaDBRc3Fod1NoWXlZa2QxcGQzSS1Id0EwTkJMMHNaNnVKOWZR?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "VECV to Acquire 23% Stake in VE Connected Solutions for INR 11.01 Million - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Sat, 19 Dec 2026 06:38:14 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUFIVEw5R0FBdU96ZlZwUUNDeWJhc3AtM2xRWkdNLVJJSm0yN2dRQThBekNKRWpvNHpUei1yUWhYQzlDY1FmNEJVUG9hYk1tamZfMHJlWXFZUmwyMnhkTWM5SDlzSVFxRy1MNUhiVXRkendndGxwUDUwdkNOTHpEWW93ZW93MXZqRWFYN2ttQ24wWWlQdThCYWlLajRIR0dNcmxza0I5ZFp4a2l0Smo3NFh2MlhnWWZkRzhpMXUtRVByLW1kUUJJTHVVdjh2RU1IX2ZyNF9aaw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
         "verification_status": "unverified"
       },
       {
@@ -227,21 +254,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Eicher, 2 other stocks flashing bullish signals on tech charts: Ajit Mishra - Business Standard",
+        "headline": "Eicher Motors posts 15% rise in Q2 profit as Royal Enfield sales hit record - Business Standard",
         "source": "Business Standard",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS2ktY3diaDZhSzFUTkFnUFBPbERWanlVbEwyR3FXT05pdGpuN3p4WmZ6RDUyZjFkODlyYWFRcWU5QzN6TlViTDRKcU0tQjhfTG9XVHp2X1RLRHRlWWh4Z2NqWmdZTEpzUGlodHkzODdpOE9fSFFLUEt1Q1pfX2s5SlIxbVZJN0pSUWdCckZaVE52V3d5WFNQSUJ1NHBDbUMwUGJHRWtPcGNHczNtMS1DekZqRHFpNzBSUnZoSjZJVWpjX0d1bWJ1WVNkVVhTb3h1ZDFPTThEb9IB3AFBVV95cUxQUWJmdFVqZVIwWWNVOTVZRGhvbnVGVHpuZ1NPYklLUnpWb1JuTUo2WU5oS2VnSmE0SDNLeWY3TVhSV252VGJFQlVrRTZVUGNXQXJEYzZOeXBDZjMyYkdIakZTb01jYXJ1aDhNOUVPa3ZEYWpwQ2dSeHF2Y3gyNFFVSjZzbV9FRkNadDltcndmVXJpUUxTdTdhTHRzbmo5X3lZYkRDcTBuMnh1RGQ3RkRNdDhkT25oNjR2N3liSVFkT3NKbUk5YXZTZUE3c0ZoQWVRc0dxSk83UGtjNDBl?oc=5",
+        "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVXZsZ0lxbUZabVg3S3V1WDRyUlJKYks0c2xBUzVFQ3FqeVl0Y1JVY3FROTRDWnVPTGZkSldHNzdFV0wwX1M1ZlgxZjh5QjhYV3NmejJ4dFNCU19VYjExbWpQMmgxdnRBWG5qV2hBeFhDUTRHMVI3V0Q2aFN5WHMtZzdsWGEyWjhWRmxFVVNsMk13SWNYVXJ4WU05am40M2pHdEdVUTJmc1VMUExIbUdPZE44SW1BWnFxSzQ5cENaWFZTckliREVLZFpZd3FzR29LNFBpOWRfNUNDeldnUDFnM1dOdk1uSGNrRXJjMtIB8gFBVV95cUxOWUtRQURZel9aTUk0bWpIcVFNa0F0VHA5dzR2UUZTQXQydXo1Ti1QLUlIVU04QlZ6eG1ZWnViNktncXpvLXEzTWdaMndXZzlWMXZBTWsxbDEyM3dKVDROTDgxS05ZRTNvYnBPazNpQ3hvWVIydXV5bzl6RnhHc2l0ZzNicjgyTFliR2JRcmV5V3NjSE1manVEeG52ZWJaRGxZaWZjRzZfYTktMzRtQUJkakxIUkZlMGxXeVByWkZMNGttajF6S0hCQ0FfYmpobzgxVlRBMUdqcmZOYU84X2VSa2VZNU9lbDFoLUZLLVVPTVhzZw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Eicher Motors to discuss Q1FY27 results on July 29 - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Thu, 23 Jul 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaTh5SU5zSExXajBXeVRQdWZiVVhiZXNUWFd6QldTZ2MyYWxFamZwWEJTWU9NMXhRZVBsTHZ3LWx3enhoUkZqU2NTWkdSWVdERi14OEo3bk1LdVJMZldVS3RPZ3FDZG9uaXJBOWJQaFdfWDJSLXNqSFd6SmRuY3ZxV1JaeXptRTRMR2JkTWxpVG1VWGNad0FqNUkyTXZZQ3dCb082VlFRejV5N2c?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -249,15 +267,6 @@
         "source": "TradingView",
         "published": "Thu, 25 Jun 2026 15:03:30 GMT",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FMHVqVkRvMlZ1SWJmd1RBZW5ReW9TQ0l2d3FReWhjVTYycVJWVk9WS0dvQUVJTHVxTDhnUkZvZFFpcjlVTk1ydkFLenBidFRQTl93ZHZkb0habmJvc3JLUGZOX0tEb0hkY05aSXRvNkd3NTZsN3pidy1xYVU?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Eicher Motors Publishes Notice on Special Window for Physical Securities Transfers - TipRanks",
-        "source": "TipRanks",
-        "published": "Wed, 16 Dec 2026 15:59:05 GMT",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZzVlUHZ1Vm9KRTRDaVlwU1hsaERPWU1DQXA0R0JMRjFVaDZ0MTdFSWpUbFhvUjRLc3c2UzItcmN3R2Vmdk9TUF9KUm1DRWEyVFBmRk5hal9fRm1OWEVmOFozbm9UdWpvdmJuN0c3eXhkRHlSUkJDZkRiYkpiMDZTa3lZQmZXTnZyenBHN3FpRllVYk1GYTZrVTVvaHZaM0c0NkpITEtjWlJzdnBrS2RKUjRGcTY4LUtRRERYdldvMlBCOUxrMEdTa2JsMkhRblE?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -272,10 +281,28 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Eicher Motors Ltd reports best ever FY26 annual financial performance with Revenues at \u20b923,408 crores - EquityBulls",
+        "headline": "Badho Befikar: Eicher Launches Pro 7000 Series Heavy Duty Trucks custom developed for India's transforming logistics needs - EquityBulls",
         "source": "EquityBulls",
-        "published": "Fri, 22 May 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTFFTVXZDVVhENjUycEtuNjNaT09SNDRaS0R6dk5NMjk0N2JnM1BNb3lFbDNGbmtnOFZyVVdTSFI3TlRuVXJTU2lza1BYVjM0WTNlcW85aERRM3RUdlRXemFIWVJZTkd4a3FENXBram9CZVRSYjROZk5KNjUwR0w5TEFidE5JempvbDIwMEd5Z3ptWWxBd29EWXprdFZ6bURZbjVEVTZ3VUlKcmZUVVJkVlBiVWhMYjlNVkdzVw?oc=5",
+        "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmRPSGFBZ3ZpX1ZtOHFoYk8xcVhTNFA3SmRFTWpUUU16S2hVNm0xdDZhQy1Sb3ZQbDZlN1BmcDV6MklTakVyOVlsU2lrYnhUeFdWR1h1TUhvZ0tBS1c1RWgyUUNKb3p4NTRKSjJRTGFWQ0hVZzJXYUhBcTJxaGozZy1idVQyMGNjaUJiOWlJUWZwR0xMUGc?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Volvo Financial Services and Eicher Motors Limited announce joint venture for financial services in India - Yahoo Finance",
+        "source": "Yahoo Finance",
+        "published": "Thu, 21 May 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbHVzZTZKMFY5WV9VbExhSHVucWNRZEkwcVdlZGR2N1dnX0s2MHdWVlFyeDRoRDlhZzRNdXBEeVRRLXoyeGF5ZkVqOU5MdG1LdVVndDNZWGdoVHZDb2poZGJlRWNhZ3dwU2p1YlRCdDkyTG5PZmp0aVRMeHQ2cERSNl8xZWhLUE1ETlJ6R1Q3QUxvS3BwWFBBaXFpajVpRFQ2ZjBuRHZn?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Eicher Motors (NSEI:EICHERMOT) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbE1RWXRZWlQxX0pkVUtHUDRubXRCRnJFanJ1cG1GQUpxLWNMaFZZdWVRd0RsNk0tX1ZnMkIwYUo3Y0x6ZmZnelR5b3FySFhUb0p5YXltRG85ek1EQ0dJVTB3X3Z3bV9HMjJGSV83TGN1VDFDamxtaEtOQUZ0UkF1U2dfQmtwRFBKd3A2VXBn?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -290,28 +317,28 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Eicher Motors appoints Walker Chandiok & Co LLP as statutory auditors - scanx.trade",
-        "source": "scanx.trade",
+        "headline": "Eicher Motors Limited Appoints Frederic Petit Titelion as Chief Technology Officer (Electric Vehicles) and A Senior Management Personnel , Effective December 7, 2026 - www.marketscreener.com",
+        "source": "www.marketscreener.com",
         "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR040NW96ekk3NDNSNTNSM180a0NrMGtTRXVFZTNpNjh3RTdnN2V4TTFIN2otWEJjVzFlM2xVRDc2WEpTS0ZTN016dUlLR2xzV2NQY0c3OUllRTRBa0xvbDBZWHdLR01YTkFkNkl6NDlKdzNlRlQ2bkQ5eWNhS3BUSGRETVY2emxLRWtYTGpDVFNhNmFBNmpjYWotQWxkMnBpSWNRM0lzSXNTNVpjMW4zMGdlSFFkT1BtUEFZZEd3?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "We Think You Should Be Aware Of Some Concerning Factors In Eicher Motors' (NSE:EICHERMOT) Earnings - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaXJNRGNUT21RZ3ZVLVh5UmszbEctaWtzSEVRV1FZX3IybXYzd2pfbm5XUFhTSFpwNEpDemZVTDg0NEFGRnhkRGxvUjB5ZmhHcHR2ZkFUSGgzTlZJS2pCZ0drdmZEOVNleHJFeHlZNU84T0V6U1dVcUJLWnFwbUhlRkJ6ZkszUURLdEtrWnUtdjNRUTA0V1FoWU1XZGpFamNCSER1cHBYZUZfYkR1M3BPQkVzVk9WUVJUdFVhYnVrNHhidTR4cDVWNkx6eE1FLTB0dk5XcG5WYU9jeVM2OHpxc9IB5gFBVV95cUxPZzdHRkR2WGpCSk9XYUlFRzFpeERRU3l1RzZ2TlNQQnd0NVF3TF9Dem54NzBPd2IxcEpqekRNek4wb2F5OGJDYkNLMXdJNno3TTF0UmotRGxBWVhMbVFIclJzMGVVZzFwcXgxWmt3REE2QjBGbDVfZl9yRTBNTkE1NWxJS0Nmbk51bWw5SUNmNTB1czJjbFhlRXhWTlZRTTlJTjB6QVNITkRyQno2N1V5YU9EZnFUNWhyc2RMNmFRZHJxZE1xbHA2RXpRVDBnc0NKU3ZCd094dDU3ZF9fcW50SnlfLTFWUQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbDE0eDQ5aTJ1b1Y3LXhyMmFwRThrYTA1MXZJSVk2cTNIRHNVazQzV0NvZjlaRmVVS2dNMnZZVXJ6dTFqaktmcGh5UlVBV3JnWXJ1SDlldzY2b2ltck16bTROQ08yUVU2S2o1ZVFqTTMyU3BURXZHNVEwSmN2TjVJYkgtTFpQXzV0ZzVJYWhQZVVVeC1PLUQyaENVLWlnZFhyUDdxYjd3dng0QTlSWTZXc2hScVQxV0M2aXlfU3VpNUZiNkh0SlJmanJOU0UyVlZoa25WYTctbWl2NG5vc3RRVlJyUUFuYTQ?oc=5",
         "sentiment": "neutral",
         "relevance": "high",
         "verification_status": "unverified"
       },
       {
-        "headline": "Eicher Motors posts 15% rise in Q2 profit as Royal Enfield sales hit record - Business Standard",
+        "headline": "Eicher Motors to discuss Q1FY27 results on July 29 - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Thu, 23 Jul 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaTh5SU5zSExXajBXeVRQdWZiVVhiZXNUWFd6QldTZ2MyYWxFamZwWEJTWU9NMXhRZVBsTHZ3LWx3enhoUkZqU2NTWkdSWVdERi14OEo3bk1LdVJMZldVS3RPZ3FDZG9uaXJBOWJQaFdfWDJSLXNqSFd6SmRuY3ZxV1JaeXptRTRMR2JkTWxpVG1VWGNad0FqNUkyTXZZQ3dCb082VlFRejV5N2c?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Eicher, 2 other stocks flashing bullish signals on tech charts: Ajit Mishra - Business Standard",
         "source": "Business Standard",
-        "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVXZsZ0lxbUZabVg3S3V1WDRyUlJKYks0c2xBUzVFQ3FqeVl0Y1JVY3FROTRDWnVPTGZkSldHNzdFV0wwX1M1ZlgxZjh5QjhYV3NmejJ4dFNCU19VYjExbWpQMmgxdnRBWG5qV2hBeFhDUTRHMVI3V0Q2aFN5WHMtZzdsWGEyWjhWRmxFVVNsMk13SWNYVXJ4WU05am40M2pHdEdVUTJmc1VMUExIbUdPZE44SW1BWnFxSzQ5cENaWFZTckliREVLZFpZd3FzR29LNFBpOWRfNUNDeldnUDFnM1dOdk1uSGNrRXJjMtIB8gFBVV95cUxOWUtRQURZel9aTUk0bWpIcVFNa0F0VHA5dzR2UUZTQXQydXo1Ti1QLUlIVU04QlZ6eG1ZWnViNktncXpvLXEzTWdaMndXZzlWMXZBTWsxbDEyM3dKVDROTDgxS05ZRTNvYnBPazNpQ3hvWVIydXV5bzl6RnhHc2l0ZzNicjgyTFliR2JRcmV5V3NjSE1manVEeG52ZWJaRGxZaWZjRzZfYTktMzRtQUJkakxIUkZlMGxXeVByWkZMNGttajF6S0hCQ0FfYmpobzgxVlRBMUdqcmZOYU84X2VSa2VZNU9lbDFoLUZLLVVPTVhzZw?oc=5",
+        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS2ktY3diaDZhSzFUTkFnUFBPbERWanlVbEwyR3FXT05pdGpuN3p4WmZ6RDUyZjFkODlyYWFRcWU5QzN6TlViTDRKcU0tQjhfTG9XVHp2X1RLRHRlWWh4Z2NqWmdZTEpzUGlodHkzODdpOE9fSFFLUEt1Q1pfX2s5SlIxbVZJN0pSUWdCckZaVE52V3d5WFNQSUJ1NHBDbUMwUGJHRWtPcGNHczNtMS1DekZqRHFpNzBSUnZoSjZJVWpjX0d1bWJ1WVNkVVhTb3h1ZDFPTThEb9IB3AFBVV95cUxQUWJmdFVqZVIwWWNVOTVZRGhvbnVGVHpuZ1NPYklLUnpWb1JuTUo2WU5oS2VnSmE0SDNLeWY3TVhSV252VGJFQlVrRTZVUGNXQXJEYzZOeXBDZjMyYkdIakZTb01jYXJ1aDhNOUVPa3ZEYWpwQ2dSeHF2Y3gyNFFVSjZzbV9FRkNadDltcndmVXJpUUxTdTdhTHRzbmo5X3lZYkRDcTBuMnh1RGQ3RkRNdDhkT25oNjR2N3liSVFkT3NKbUk5YXZTZUE3c0ZoQWVRc0dxSk83UGtjNDBl?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -326,15 +353,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Eicher Motors promoters confirm no share encumbrance in SEBI filing - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Thu, 18 Jun 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOVlwVDQ0RU9nMnptdVhwVzhId2hnYkFDXzJfNTNTc0dCNjlLT1hiMjZrTXBEdkVXXzRSQlIxUlFBMUNwblR5T1lDQ1dnU1d5dHVyY2J2VkN0RkpNWmlnTkR5U2VWdkdZQWhMUjMwUndKMTdGVTZBUFVReUp4WTczV3k3NERhZDF5eFQ0TXFCWHVTSG4ybDJJSnViSHUwOGdqZjhidlBSRzZuYjR5cExBUWhwT0hPdE55Z3VnZXVPeS1vdw?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Should You Buy Eicher Motors Limited (NSE:EICHERMOT) For Its Upcoming Dividend? - Simply Wall St",
         "source": "Simply Wall St",
         "published": "Mon, 27 Jul 2026 07:00:00 GMT",
@@ -344,10 +362,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Eicher Motors appoints Jyothi Satish & Co. as Cost Auditor for FY27 - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Wed, 29 Jul 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQanFxN0pLOW01V1BBRXMyaGJfblJjTTVFWno1TEtFMFVXVGRtQnRqckZuMU9rbzlBbzNjTEVKY1c3czhmRWFocWVNRUVURVU5bHNsMmNsMUpRTUlpcFZBRHdJWWtGRnR1WExPLVFyVFg2RHZ4UHlFTVpGMThuRG9tVW16TDMyMFlUb0NRZkZ3WEtCQ0tDY3NhM2xaOGpHVVlXNTIxbGo3bldxeV9PbEhYTXJCSUxUVUNkNzk3aDVR?oc=5",
+        "headline": "We Think You Should Be Aware Of Some Concerning Factors In Eicher Motors' (NSE:EICHERMOT) Earnings - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Sat, 21 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaXJNRGNUT21RZ3ZVLVh5UmszbEctaWtzSEVRV1FZX3IybXYzd2pfbm5XUFhTSFpwNEpDemZVTDg0NEFGRnhkRGxvUjB5ZmhHcHR2ZkFUSGgzTlZJS2pCZ0drdmZEOVNleHJFeHlZNU84T0V6U1dVcUJLWnFwbUhlRkJ6ZkszUURLdEtrWnUtdjNRUTA0V1FoWU1XZGpFamNCSER1cHBYZUZfYkR1M3BPQkVzVk9WUVJUdFVhYnVrNHhidTR4cDVWNkx6eE1FLTB0dk5XcG5WYU9jeVM2OHpxc9IB5gFBVV95cUxPZzdHRkR2WGpCSk9XYUlFRzFpeERRU3l1RzZ2TlNQQnd0NVF3TF9Dem54NzBPd2IxcEpqekRNek4wb2F5OGJDYkNLMXdJNno3TTF0UmotRGxBWVhMbVFIclJzMGVVZzFwcXgxWmt3REE2QjBGbDVfZl9yRTBNTkE1NWxJS0Nmbk51bWw5SUNmNTB1czJjbFhlRXhWTlZRTTlJTjB6QVNITkRyQno2N1V5YU9EZnFUNWhyc2RMNmFRZHJxZE1xbHA2RXpRVDBnc0NKU3ZCd094dDU3ZF9fcW50SnlfLTFWUQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Eicher Motors Ltd reports best ever FY26 annual financial performance with Revenues at \u20b923,408 crores - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Fri, 22 May 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTFFTVXZDVVhENjUycEtuNjNaT09SNDRaS0R6dk5NMjk0N2JnM1BNb3lFbDNGbmtnOFZyVVdTSFI3TlRuVXJTU2lza1BYVjM0WTNlcW85aERRM3RUdlRXemFIWVJZTkd4a3FENXBram9CZVRSYjROZk5KNjUwR0w5TEFidE5JempvbDIwMEd5Z3ptWWxBd29EWXprdFZ6bURZbjVEVTZ3VUlKcmZUVVJkVlBiVWhMYjlNVkdzVw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -362,10 +389,37 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Eicher Motors appoints Walker Chandiok & Co LLP as statutory auditors - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR040NW96ekk3NDNSNTNSM180a0NrMGtTRXVFZTNpNjh3RTdnN2V4TTFIN2otWEJjVzFlM2xVRDc2WEpTS0ZTN016dUlLR2xzV2NQY0c3OUllRTRBa0xvbDBZWHdLR01YTkFkNkl6NDlKdzNlRlQ2bkQ5eWNhS3BUSGRETVY2emxLRWtYTGpDVFNhNmFBNmpjYWotQWxkMnBpSWNRM0lzSXNTNVpjMW4zMGdlSFFkT1BtUEFZZEd3?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Eicher Motors promoters confirm no share encumbrance in SEBI filing - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Thu, 18 Jun 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOVlwVDQ0RU9nMnptdVhwVzhId2hnYkFDXzJfNTNTc0dCNjlLT1hiMjZrTXBEdkVXXzRSQlIxUlFBMUNwblR5T1lDQ1dnU1d5dHVyY2J2VkN0RkpNWmlnTkR5U2VWdkdZQWhMUjMwUndKMTdGVTZBUFVReUp4WTczV3k3NERhZDF5eFQ0TXFCWHVTSG4ybDJJSnViSHUwOGdqZjhidlBSRzZuYjR5cExBUWhwT0hPdE55Z3VnZXVPeS1vdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Eicher Motors Shares Decline 2.04% - Moneycontrol.com",
         "source": "Moneycontrol.com",
         "published": "Tue, 04 Aug 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOWhvU0FzOFNNeDBYTHhzdUU5RlFjOW5rbGVVQm1TLVJGbnphUjFKYnNnNURjeUlKaVFmZ2hiZnZwVE5LWHlEa085VlRZd0hSQjZhcU5pZzRQQi0xYkRqUFJrU1Y3Y1U5Zjd4bVpzZUxQTVVKWlowUGUxaV8wNTNhNmo5SWZnOXNUb2ZwN2M0RHdFNUFZQjZpREh0RVl6WXdITUlzc3I0a2NjeXBKOXZyMw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Eicher Motors appoints Jyothi Satish & Co. as Cost Auditor for FY27 - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Wed, 29 Jul 2026 16:36:04 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQanFxN0pLOW01V1BBRXMyaGJfblJjTTVFWno1TEtFMFVXVGRtQnRqckZuMU9rbzlBbzNjTEVKY1c3czhmRWFocWVNRUVURVU5bHNsMmNsMUpRTUlpcFZBRHdJWWtGRnR1WExPLVFyVFg2RHZ4UHlFTVpGMThuRG9tVW16TDMyMFlUb0NRZkZ3WEtCQ0tDY3NhM2xaOGpHVVlXNTIxbGo3bldxeV9PbEhYTXJCSUxUVUNkNzk3aDVR?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -380,12 +434,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Eicher Motors' VECV Reports 6.9% Sales Growth in April 2026 with Strong Domestic Performance - scanx.trade",
+        "headline": "Eicher Motors Q1 Results: Conference call audio released for review - scanx.trade",
         "source": "scanx.trade",
-        "published": "Fri, 01 May 2026 09:27:45 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONnItQ1VvS1dEdVkydnpGdXZEUzBUS3RfWjNOczlIcHpnRW5SbE9CZFpwNTZETUxRMm9qTy1rTW9nX054QnFSYnBldVVRQWRJd0FieFFfaHdNMGsyTHNmSC1QNWI4RUdhV3ZUaS0yUXEzYXBEZTQxeWJ2YlZlVHJLd1UyajZBbVlkZ1Bua0FpcnJYa1g4WWwtdlg2MFdrVmdqdlBNTUE5UVJXLXFTaUdNcWdrZXFtaXlha2ZIdDhBTmNFVUpVdTZFUkhEa292em8xX3U4S0lYWTY0QnN0NlYyOA?oc=5",
+        "published": "Thu, 30 Jul 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNGtUdEZfRXhGY0FoVXZlR2NWME5zZTRoYUFuRzBmemFYbnFpQUhqdTBnaWhhNEltM0ZneERpUWhOUWxtVjlOOVppU3pOMmJRWUM5cXNoYjdYX20waHlUN0FGdDA0UUZQYktxXzRxZ3BBdTE5dWRjdzczZnhERWJud3RnQ2tRQ2YxTUowTEZ2OTh3RGg3MXVuWjlrWFZkS0dHYXl6RnczbmZrQVE1R1VMM3JwWmN0TEZIcXRVSTUyclE?oc=5",
         "sentiment": "neutral",
-        "relevance": "medium",
+        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -398,12 +452,30 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "VECV to Acquire 23% Stake in VE Connected Solutions for INR 11.01 Million - scanx.trade",
+        "headline": "Eicher Motors' VECV Reports 6.9% Sales Growth in April 2026 with Strong Domestic Performance - scanx.trade",
         "source": "scanx.trade",
-        "published": "Mon, 18 May 2026 20:54:04 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUFIVEw5R0FBdU96ZlZwUUNDeWJhc3AtM2xRWkdNLVJJSm0yN2dRQThBekNKRWpvNHpUei1yUWhYQzlDY1FmNEJVUG9hYk1tamZfMHJlWXFZUmwyMnhkTWM5SDlzSVFxRy1MNUhiVXRkendndGxwUDUwdkNOTHpEWW93ZW93MXZqRWFYN2ttQ24wWWlQdThCYWlLajRIR0dNcmxza0I5ZFp4a2l0Smo3NFh2MlhnWWZkRzhpMXUtRVByLW1kUUJJTHVVdjh2RU1IX2ZyNF9aaw?oc=5",
+        "published": "Fri, 24 Apr 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONnItQ1VvS1dEdVkydnpGdXZEUzBUS3RfWjNOczlIcHpnRW5SbE9CZFpwNTZETUxRMm9qTy1rTW9nX054QnFSYnBldVVRQWRJd0FieFFfaHdNMGsyTHNmSC1QNWI4RUdhV3ZUaS0yUXEzYXBEZTQxeWJ2YlZlVHJLd1UyajZBbVlkZ1Bua0FpcnJYa1g4WWwtdlg2MFdrVmdqdlBNTUE5UVJXLXFTaUdNcWdrZXFtaXlha2ZIdDhBTmNFVUpVdTZFUkhEa292em8xX3U4S0lYWTY0QnN0NlYyOA?oc=5",
         "sentiment": "neutral",
-        "relevance": "low",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Eicher Motors Launches Flying Flea C6: Royal Enfield's First Electric Motorcycle - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Thu, 09 Apr 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0xIeGJMYTF6VGFYcGY2cTFxd1ZHWF96LWNrdTM3YmVTeklFeU9LbkhjeHFsSDJjMTRZa1FYN1d0ampFY3AyTWR5N2lDd3ZFWW0zSXJ4enBsSkxvaTY3VV9TZzlQbEcyOFVrdFM5V3gxaWRpcTdKanIyS29rSzdhT3gyX1NZTDcxZ2YybGtlRjNVemYxRWJYOHRzV0ZfN05BQ2hjcjdUUW5XV2dmRnFXZ3MxNXVtSEg4cWRV?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Eicher Motors appoints Pradeep Mathew as Chief of Product Development - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Thu, 21 May 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUUZ2SmRwMEg3WWQwUDd0Sm1PVy1hc3A1VXV3RlZmekRGcWNXSWtKQnBGUllEbHp0X2RSY0hTU0QzTjdidEYxMmEwbE0wR21pQ2xoaUVySEtBRjVwS05QeEdPT01LNno0b3VJbW9id2g0MzBDVnU4Z1NlQUVRME82UmxxeUtHZ25IVTIyRUFUOWhKaGNrUlBXbERPc3NFMVlFZTlaZG00TUdsdDZpc3pITGF0alhDNEpvMXFHMG1WY0RRMUxO?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -425,48 +497,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Eicher Motors Share Price - Live NSE: EICHERMOT Stock Price & Chart - Upstox",
-        "source": "Upstox",
-        "published": "Fri, 21 Jan 2022 08:58:18 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pOTR6MUtLaU9iZ3l6QVAxNVpGYUdyaWI5TVFnRGVUQ1V4TVl5VGtsWklwV3JONHFqOW5fMlNsR2pEczQxaGVibnp0Z0xQYk9IeVVwNjBSQkc4YlNieFFLSktoR2Qwb2M?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Getting In Cheap On Eicher Motors Limited (NSE:EICHERMOT) Is Unlikely - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Thu, 22 Jan 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQWk5dGllaF9sdk1FZi1JcDVzRWtqa2EzUzMzMzhOWm5feC1rcnJWczViOGo5SEJoZHZGWk9adVRnQ043QWluVDkwQkV6cTZGZHdGWlY1bDBIRG1wU0dDQ3Job2RraWtRUW9RWEhyMmJrRU5uM25VX2RXQmozdTNpTHVQWnd3MnFORVlXOWhUUkYwYkF3aVJnOG9nUjE1dUJKUFJ6alBnbjZ5NGRhVUJPSVlDLVJ4bUE3a1lHTGRKMXBiNkp5Q0htX0hxZGJ3THlQNzJiNjhTVVN4d3pQ0gHiAUFVX3lxTE94Rmx0bjhrLUtQZnFVbW9qZDI0ODZOT2FsZmJQUjFsaWM2NDJzMVBIdWJ2TElKMHBMZjFhbllLQzRJTzlpWUEzaF9abVhrMnpHcGVyV0ZyTE9jdXZtY0VJUzZ5RmowOWhCdWhsTEZUdmctNWliX1U1c1VHdDV6bVFrNnNaZFE0ZjBjUEVYN3dTNHRJUVZNVXR2WU13Uk5odEFZbEJIYUxyM3NWZTlISUpxWjJ5bTdjOHkzR1NES1pwbXBKNUszQXZ0Ykh5c0VtZm4tbHB6aGMyMS1kYzN4S3UtT3c?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Eicher Motors (NSE: EICHERMOT) Up 0.26% at \u20b97,357.5: EMA 51, RSI and Q1 Numbers - Kalkine India",
-        "source": "Kalkine India",
-        "published": "Fri, 25 Sep 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN3JpMU83N01xZ2JsZHZJZGNEcHE5TWFjc2hnOUgtRE1lWWpoNlFJeHJjR1hyam5YMmlBV21nRWNGZ1o4aTFxQkdwbEdKNnAtV2ZjY1lYcHlQeFIzV3VBLTlEbG1XOEV0aGJ5UzhPTDBMeDVSYndBWGxSZjV3SncwbTBIZTRYTGZLdXppQTlDNjNnQmhvNUU5NlhuNS02SjMyZFZYbHo4WUJCRWVyREJpTlZyS2JZMTlpRVhjZHg0VzhGRTBfcUZRdDRsMXplN1hKeHV2eVpuRlg?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Eicher Motors Publishes Q1 FY27 Earnings Call Recording for Investors - TipRanks",
         "source": "TipRanks",
         "published": "Wed, 29 Jul 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd3FjX0x4aUU5VERBMktmT25FT2pULUJtaXRveEZwak53LU9NUnFyN1dFT2J4QnBoSmg0Wi1TMjhydC1IV1d0MmZ4ak94SG9LTWc1Z3dsdlh6YlZVT3hMVDVtallfbDk1RWVqOWdFUFdyVWZzTmxLb2MyRmRjQTk5bHZLX1duQlZjNmt2VW4zVGxRaWFWb2t2ZG15R04yTVp1VS03d0VDNHkydjlsRTFESVlhZkh4MkFGMkFzaEhR?oc=5",
         "sentiment": "neutral",
         "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EICHER MOTORS SHARE PRICE - ICICI Direct",
-        "source": "ICICI Direct",
-        "published": "Sat, 08 Jan 2022 00:39:35 GMT",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5scklTeFhCakVmTmFVZ1BsbVRGMzFQUzBIZnozRWpKZ2Z6Z3Y3N2tpTWhUaVdJZlpVN3J4TklTZVdXNWxBS19PMFhWWDFCRmpWMXAzLWhsZEFtNExZR3ZhaUFrWUVsTWQzZGhRZUJ2MW9OUQ?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -479,10 +515,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Eicher Motors Limited (EICHERMOT.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-        "source": "Yahoo Finance Singapore",
-        "published": "Sat, 20 May 2017 04:58:26 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZ2h0b1VKWTZuTzlVYTk3dUFCX01wd0FHS0tsYU8zTkJTdWhBNzV0MmNvX2VILWdfbDhwWE12Mmp4RjBDYXludEhROGxiOW9XRmNTLTRiOWpOaEYw?oc=5",
+        "headline": "EICHER MOTORS SHARE PRICE - ICICI Direct",
+        "source": "ICICI Direct",
+        "published": "Sat, 08 Jan 2022 00:39:35 GMT",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5scklTeFhCakVmTmFVZ1BsbVRGMzFQUzBIZnozRWpKZ2Z6Z3Y3N2tpTWhUaVdJZlpVN3J4TklTZVdXNWxBS19PMFhWWDFCRmpWMXAzLWhsZEFtNExZR3ZhaUFrWUVsTWQzZGhRZUJ2MW9OUQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -497,12 +533,21 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "ETFs Investing in Eicher Motors Limited Stocks - TradingView",
-        "source": "TradingView",
-        "published": "Wed, 19 Nov 2025 17:10:52 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wZkNmOEpzMlBUNW1TT0pRLXVMb2VxNGdpaU1HYk1YRFh1a0xhM1NGQ3hfQjJNRFQ2cll1cV9kR0ROMTNYNXc2LU1JVlo0VTZwaXY5SDdmOXFxdVN6cTJ2ekpHaEotQQ?oc=5",
+        "headline": "Eicher Motors Limited (EICHERMOT.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+        "source": "Yahoo Finance Singapore",
+        "published": "Sat, 20 May 2017 04:58:26 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZ2h0b1VKWTZuTzlVYTk3dUFCX01wd0FHS0tsYU8zTkJTdWhBNzV0MmNvX2VILWdfbDhwWE12Mmp4RjBDYXludEhROGxiOW9XRmNTLTRiOWpOaEYw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Top Gainers and Losers Today: ICICI Bank, M&M - HDFC Sky",
+        "source": "HDFC Sky",
+        "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYmVRWExXbGp2T2FVdF9mY3B0M1NwSHltN040U1hSLUhrSmwzUHFKVEZySFVfYmZrb0lLa1Bvb29zaEoxYmpZUFJmTEtYWFd2WGhBRlE4SDFrNlVLY01ab1IyZV9wX2J3MHV3V2JzVzlycUFhRUFReHNqNnZSUHBjSmpFZzlEX0U?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
         "verification_status": "unverified"
       },
       {
@@ -522,57 +567,12 @@
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
-      },
-      {
-        "headline": "EICHERMOT Stock Price and Chart \u2014 NSE:EICHERMOT - TradingView",
-        "source": "TradingView",
-        "published": "Fri, 21 Jul 2017 18:45:36 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uTklEWlNBdDNoWWJmSVh2d2lvbXJ4OHE1Wl9pYW52VEc2cU4wOFJkR1YxQVBZQnZWbnZkUnVFQkFjeDlxLTVFcnVtVTN6S20tUmNYMU9lSGVTakJIMGlz?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Eicher Motors Limited (EICHERMOT.NS) stock price, news, quote and history - Yahoo Finance UK",
-        "source": "Yahoo Finance UK",
-        "published": "Sat, 20 May 2017 20:34:21 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sX0NCV3FsZ2xvVlRiTGw5Q1hTT0hLaVV5b3c4c1FtWjdYbzFtNXF3bXdrT29mQjFYZFUzd3AycVJ5d3gtTHZNMFZxRTgtc0NLc29lam1qS0hFcGtE?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Eicher Motors Limited (EICHERMOT.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "source": "Yahoo! Finance Canada",
-        "published": "Tue, 23 May 2017 10:01:17 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VeTZTWWhvY0VyRXlFNlFLcEcwZllfcDhMMjM0VkpEZmFYeGRRUkw4QXdUVE1vQ3FuVi1oNW5lUGxoeXFwQU04cnNkTXdQa3BYRnI3UlFWanJ6VmpQ?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Eicher Motors Limited (EICHERMOT.NS) stock price, news, quote and history - Yahoo Finance Australia",
-        "source": "Yahoo Finance Australia",
-        "published": "Mon, 12 Jun 2017 11:28:09 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HM3JBczcyVkxCbHcwQ0d1a05qQXNsOElhekZld1ZCX25OZ3M5SU9sR19ESjNNbHZUS0FBLUMxUExIcFBHNDJQU2FkeWFpTEtMNFp6c2o5NVB4QTJj?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Eicher Motors Ltd announces Q2FY26, H1FY26 results - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Fri, 14 Nov 2025 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamUwemJRYXAxZEFEenJlQWx6eEc2aTlPZWxrNkthNW1ZTXFxZXN2TGZZOUNaeTFTUm45VlNFZ2xNem5fZG5zb2sxT09JalQ3NU9WYUx4LXFOZ0lOQ3pueWxFMEdla2EzUzh0bEJGU244YXZKVzVQSHZLU2JIbTNFQlVpb29YcEtMSEJ6VHQ4QWw2UmM?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
-        "verification_status": "unverified"
       }
     ],
     "stored_new": 40,
     "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
-    "_run_id": 1077
+    "_run_id": 1070
   },
   "8_risk_analysis": {
     "classification": "LOW",
@@ -586,47 +586,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0005475699077720174,
-    "atr_pct_of_price": 0.021765580914619085,
+    "atr_pct_of_price": 0.021216701968453235,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
-    "_run_id": 1076
+    "_run_id": 1069
   },
   "9_fundamental_score": 61.0,
-  "10_technical_score": 48.0,
+  "10_technical_score": 53.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 51.9,
+    "score": 55.4,
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 64.4206493418771,
-      "macd_histogram": -0.14911291730726361,
+      "rsi_14": 66.27011027586445,
+      "macd_histogram": -2.332432914068306,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
-      "low": 7670.0,
-      "high": 7760.94,
+      "low": 7890.5,
+      "high": 7979.73,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 7306.25
+    "invalidation_level": 7533.59
   },
   "13_long_term_assessment": {
-    "score": 57.1,
+    "score": 58.6,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 7475.249225463259,
+      "ema_200_daily": 7484.5602226024575,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "Eicher Motors Limited (EICHERMOT) is classified as a 'average' business with a bullish technical trend. Balanced research score 54.5/100 (fundamental 61.0, technical 48.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 22.0% (>15%): capital allocated effectively.",
+  "14_investment_thesis": "Eicher Motors Limited (EICHERMOT) is classified as a 'average' business with a bullish technical trend. Balanced research score 57.0/100 (fundamental 61.0, technical 53.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 22.0% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 7306.25 (2x ATR under support)",
+    "Daily close below invalidation level 7533.59 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -659,14 +659,14 @@
     "neutral"
   ],
   "combined_scores": {
-    "long_term": 57.1,
-    "short_term": 51.9,
-    "balanced": 54.5,
+    "long_term": 58.6,
+    "short_term": 55.4,
+    "balanced": 57.0,
     "risk_score_higher_is_worse": 0
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-19 00:49 IST",
+    "generated_at": "2026-12-22 02:59 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-21 02:24 IST"
   }
