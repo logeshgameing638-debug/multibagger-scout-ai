@@ -199,6 +199,11 @@
     "classification": "high_risk",
     "updated_at": "2026-12-08 08:17 IST"
   },
+  "ABINFRA": {
+    "balanced": 41.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:17 IST"
+  },
   "ABLBL": {
     "balanced": 33.5,
     "classification": "high_risk,attractive_valuation",
@@ -285,9 +290,9 @@
     "updated_at": "2026-11-27 03:35 IST"
   },
   "ACMESOLAR": {
-    "balanced": 36.5,
+    "balanced": 35.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 09:38 IST"
+    "updated_at": "2026-12-23 01:17 IST"
   },
   "ACUTAAS": {
     "balanced": 51.0,
@@ -425,9 +430,9 @@
     "updated_at": "2026-12-17 03:03 IST"
   },
   "AFCONS": {
-    "balanced": 24.0,
+    "balanced": 17.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 09:39 IST"
+    "updated_at": "2026-12-23 01:17 IST"
   },
   "AFFLE": {
     "balanced": 46.5,
@@ -450,9 +455,9 @@
     "updated_at": "2026-11-27 03:33 IST"
   },
   "AGARWALEYE": {
-    "balanced": 46.5,
+    "balanced": 48.5,
     "classification": "neutral",
-    "updated_at": "2026-11-19 09:57 IST"
+    "updated_at": "2026-12-23 01:21 IST"
   },
   "AGI": {
     "balanced": 42.2,
@@ -525,9 +530,9 @@
     "updated_at": "2026-11-28 03:14 IST"
   },
   "AJAXENGG": {
-    "balanced": 61.0,
-    "classification": "neutral",
-    "updated_at": "2026-11-19 09:57 IST"
+    "balanced": 63.0,
+    "classification": "strong_technical_trend",
+    "updated_at": "2026-12-23 01:21 IST"
   },
   "AJMERA": {
     "balanced": 48.5,
@@ -950,9 +955,9 @@
     "updated_at": "2026-11-19 09:31 IST"
   },
   "ARKADE": {
-    "balanced": 32.0,
+    "balanced": 36.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 09:31 IST"
+    "updated_at": "2026-12-23 01:15 IST"
   },
   "ARMANFIN": {
     "balanced": 29.0,
@@ -1395,9 +1400,9 @@
     "updated_at": "2026-12-10 09:22 IST"
   },
   "BAJAJHFL": {
-    "balanced": 31.5,
+    "balanced": 33.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 14:10 IST"
+    "updated_at": "2026-12-23 01:15 IST"
   },
   "BAJAJHIND": {
     "balanced": 27.5,
@@ -1410,9 +1415,9 @@
     "updated_at": "2026-11-19 14:10 IST"
   },
   "BAJAJINDEF": {
-    "balanced": 37.0,
+    "balanced": 32.0,
     "classification": "neutral",
-    "updated_at": "2026-11-19 14:10 IST"
+    "updated_at": "2026-12-23 01:21 IST"
   },
   "BAJAJST": {
     "balanced": 34.0,
@@ -1430,9 +1435,9 @@
     "updated_at": "2026-11-19 14:10 IST"
   },
   "BALAJEE": {
-    "balanced": 28.8,
+    "balanced": 25.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 14:10 IST"
+    "updated_at": "2026-12-23 01:15 IST"
   },
   "BALAJITELE": {
     "balanced": 42.5,
@@ -1533,6 +1538,11 @@
     "balanced": 44.8,
     "classification": "neutral",
     "updated_at": "2026-11-27 03:35 IST"
+  },
+  "BANKPSU": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-23 01:16 IST"
   },
   "BANSALWIRE": {
     "balanced": 36.0,
@@ -1830,9 +1840,9 @@
     "updated_at": "2026-11-19 20:43 IST"
   },
   "BLACKBUCK": {
-    "balanced": 39.5,
+    "balanced": 38.5,
     "classification": "neutral",
-    "updated_at": "2026-11-19 14:14 IST"
+    "updated_at": "2026-12-23 01:17 IST"
   },
   "BLACKROSE": {
     "balanced": 52.0,
@@ -2534,6 +2544,11 @@
     "classification": "high_risk",
     "updated_at": "2026-11-19 14:55 IST"
   },
+  "CONSUMER": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-23 01:20 IST"
+  },
   "CONSUMIETF": {
     "balanced": 1.0,
     "classification": "insufficient_evidence",
@@ -3198,6 +3213,11 @@
     "balanced": 33.5,
     "classification": "high_risk",
     "updated_at": "2026-11-21 02:24 IST"
+  },
+  "ECAPINSURE": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-23 01:20 IST"
   },
   "ECLERX": {
     "balanced": 42.5,
@@ -7219,6 +7239,11 @@
     "classification": "neutral",
     "updated_at": "2026-12-08 08:15 IST"
   },
+  "METAL": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-23 01:16 IST"
+  },
   "METROBRAND": {
     "balanced": 36.2,
     "classification": "neutral",
@@ -7633,6 +7658,11 @@
     "balanced": 28.0,
     "classification": "attractive_valuation",
     "updated_at": "2026-12-09 05:22 IST"
+  },
+  "MULTICAP": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-23 01:14 IST"
   },
   "MUNJALAU": {
     "balanced": 29.5,
@@ -11590,114 +11620,184 @@
     "updated_at": "2026-12-22 02:59 IST"
   },
   "TERAI": {
-    "balanced": 32.5,
+    "balanced": 33.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-26 03:35 IST"
+    "updated_at": "2026-12-23 01:14 IST"
   },
-  "TEXMOPIPES": {
-    "balanced": 26.5,
-    "classification": "neutral",
-    "updated_at": "2026-12-05 02:48 IST"
-  },
-  "TEXRAIL": {
-    "balanced": 48.0,
-    "classification": "neutral",
-    "updated_at": "2026-12-05 02:53 IST"
-  },
-  "TFCILTD": {
-    "balanced": 33.8,
+  "TERASOFT": {
+    "balanced": 41.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-25 04:25 IST"
+    "updated_at": "2026-12-23 01:14 IST"
   },
-  "TGBHOTELS": {
-    "balanced": 35.5,
-    "classification": "neutral",
-    "updated_at": "2026-12-02 17:03 IST"
-  },
-  "TGVSL": {
-    "balanced": 55.5,
-    "classification": "neutral",
-    "updated_at": "2026-11-19 20:38 IST"
-  },
-  "THAKDEV": {
-    "balanced": 34.5,
-    "classification": "neutral",
-    "updated_at": "2026-11-25 04:25 IST"
-  },
-  "THANGAMAYL": {
-    "balanced": 42.5,
-    "classification": "neutral",
-    "updated_at": "2026-12-05 02:48 IST"
-  },
-  "THEINVEST": {
-    "balanced": 19.5,
-    "classification": "high_risk",
-    "updated_at": "2026-11-25 04:28 IST"
-  },
-  "THEMISMED": {
-    "balanced": 29.5,
-    "classification": "high_risk",
-    "updated_at": "2026-11-26 03:33 IST"
-  },
-  "THYROCARE": {
-    "balanced": 52.5,
-    "classification": "neutral",
-    "updated_at": "2026-12-10 09:22 IST"
-  },
-  "TI": {
-    "balanced": 36.5,
-    "classification": "high_risk",
-    "updated_at": "2026-11-19 20:37 IST"
-  },
-  "TICL": {
-    "balanced": 22.5,
-    "classification": "high_risk",
-    "updated_at": "2026-12-02 16:58 IST"
-  },
-  "TIGERLOGS": {
-    "balanced": 38.0,
-    "classification": "high_risk",
-    "updated_at": "2026-12-08 08:18 IST"
-  },
-  "TIIL": {
-    "balanced": 48.2,
-    "classification": "neutral",
-    "updated_at": "2026-12-02 17:01 IST"
-  },
-  "TIINDIA": {
-    "balanced": 32.0,
-    "classification": "neutral",
-    "updated_at": "2026-12-11 11:52 IST"
-  },
-  "TIMETECHNO": {
-    "balanced": 53.5,
-    "classification": "neutral",
-    "updated_at": "2026-12-02 17:04 IST"
-  },
-  "TIMKEN": {
-    "balanced": 48.0,
-    "classification": "neutral",
-    "updated_at": "2026-11-21 02:25 IST"
-  },
-  "TINNARUBR": {
+  "TEXINFRA": {
     "balanced": 50.5,
     "classification": "neutral",
-    "updated_at": "2026-11-26 03:35 IST"
+    "updated_at": "2026-12-23 01:14 IST"
+  },
+  "TEXMOPIPES": {
+    "balanced": 29.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:14 IST"
+  },
+  "TEXRAIL": {
+    "balanced": 35.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:14 IST"
+  },
+  "TFCILTD": {
+    "balanced": 33.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:14 IST"
+  },
+  "TFL": {
+    "balanced": 26.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:14 IST"
+  },
+  "TGBHOTELS": {
+    "balanced": 29.7,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:15 IST"
+  },
+  "TGVSL": {
+    "balanced": 37.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:15 IST"
+  },
+  "THACKER": {
+    "balanced": 27.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:15 IST"
+  },
+  "THAKDEV": {
+    "balanced": 30.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:15 IST"
+  },
+  "THANGAMAYL": {
+    "balanced": 40.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:15 IST"
+  },
+  "THEINVEST": {
+    "balanced": 23.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:15 IST"
+  },
+  "THEJO": {
+    "balanced": 38.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:15 IST"
+  },
+  "THELEELA": {
+    "balanced": 50.0,
+    "classification": "strong_technical_trend",
+    "updated_at": "2026-12-23 01:15 IST"
+  },
+  "THEMISMED": {
+    "balanced": 24.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:15 IST"
+  },
+  "THERMAX": {
+    "balanced": 32.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:15 IST"
+  },
+  "THOMASCOOK": {
+    "balanced": 45.0,
+    "classification": "attractive_valuation",
+    "updated_at": "2026-12-23 01:16 IST"
+  },
+  "THOMASCOTT": {
+    "balanced": 47.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:16 IST"
+  },
+  "THYROCARE": {
+    "balanced": 48.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:16 IST"
+  },
+  "TI": {
+    "balanced": 24.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:16 IST"
+  },
+  "TICL": {
+    "balanced": 20.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:16 IST"
+  },
+  "TIGERLOGS": {
+    "balanced": 41.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:16 IST"
+  },
+  "TIIL": {
+    "balanced": 49.2,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:16 IST"
+  },
+  "TIINDIA": {
+    "balanced": 29.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:16 IST"
+  },
+  "TIL": {
+    "balanced": 21.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:16 IST"
+  },
+  "TIMETECHNO": {
+    "balanced": 49.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:16 IST"
+  },
+  "TIMEX": {
+    "balanced": 52.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:17 IST"
+  },
+  "TIMKEN": {
+    "balanced": 48.8,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:17 IST"
+  },
+  "TINNARUBR": {
+    "balanced": 49.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:17 IST"
   },
   "TIPSFILMS": {
-    "balanced": 29.0,
+    "balanced": 24.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-18 00:45 IST"
+    "updated_at": "2026-12-23 01:17 IST"
   },
   "TIPSMUSIC": {
-    "balanced": 52.5,
+    "balanced": 49.0,
     "classification": "neutral",
-    "updated_at": "2026-11-28 03:17 IST"
+    "updated_at": "2026-12-23 01:17 IST"
+  },
+  "TIRUMALCHM": {
+    "balanced": 13.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:17 IST"
+  },
+  "TIRUPATIFL": {
+    "balanced": 21.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:17 IST"
   },
   "TITAGARH": {
-    "balanced": 37.8,
+    "balanced": 34.0,
     "classification": "neutral",
-    "updated_at": "2026-12-03 20:58 IST"
+    "updated_at": "2026-12-23 01:17 IST"
+  },
+  "TITAN": {
+    "balanced": 53.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:17 IST"
   },
   "TITANBIO": {
     "balanced": 61.2,
@@ -11705,29 +11805,74 @@
     "updated_at": "2026-11-25 04:21 IST"
   },
   "TMB": {
-    "balanced": 22.0,
+    "balanced": 19.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-18 00:44 IST"
+    "updated_at": "2026-12-23 01:17 IST"
+  },
+  "TMCV": {
+    "balanced": 43.5,
+    "classification": "attractive_valuation",
+    "updated_at": "2026-12-23 01:18 IST"
+  },
+  "TMPV": {
+    "balanced": 24.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:18 IST"
+  },
+  "TNPETRO": {
+    "balanced": 29.2,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:18 IST"
   },
   "TNPL": {
-    "balanced": 36.0,
+    "balanced": 41.5,
     "classification": "attractive_valuation",
-    "updated_at": "2026-11-26 03:40 IST"
+    "updated_at": "2026-12-23 01:18 IST"
+  },
+  "TOKYOPLAST": {
+    "balanced": 37.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:18 IST"
+  },
+  "TOLINS": {
+    "balanced": 33.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:18 IST"
+  },
+  "TONBO": {
+    "balanced": 44.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:18 IST"
   },
   "TOP100CASE": {
     "balanced": 1.0,
     "classification": "insufficient_evidence",
     "updated_at": "2026-12-22 02:57 IST"
   },
+  "TOP10ADD": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-23 01:15 IST"
+  },
+  "TORNTPHARM": {
+    "balanced": 53.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:18 IST"
+  },
   "TORNTPOWER": {
-    "balanced": 21.5,
+    "balanced": 31.2,
     "classification": "neutral",
-    "updated_at": "2026-12-02 17:00 IST"
+    "updated_at": "2026-12-23 01:18 IST"
+  },
+  "TOUCHWOOD": {
+    "balanced": 49.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:19 IST"
   },
   "TOYAMSL": {
-    "balanced": 27.0,
+    "balanced": 24.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-09 05:22 IST"
+    "updated_at": "2026-12-23 01:19 IST"
   },
   "TPHQ": {
     "balanced": 36.0,
@@ -11735,94 +11880,144 @@
     "updated_at": "2026-12-03 21:01 IST"
   },
   "TPLPLASTEH": {
-    "balanced": 63.0,
+    "balanced": 53.0,
     "classification": "neutral",
-    "updated_at": "2026-11-25 04:24 IST"
+    "updated_at": "2026-12-23 01:19 IST"
   },
   "TRACXN": {
-    "balanced": 25.0,
+    "balanced": 13.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-18 00:45 IST"
+    "updated_at": "2026-12-23 01:19 IST"
   },
   "TRANSCOR": {
-    "balanced": 39.0,
+    "balanced": 32.0,
     "classification": "neutral",
-    "updated_at": "2026-11-28 03:18 IST"
+    "updated_at": "2026-12-23 01:19 IST"
   },
   "TRANSPEK": {
-    "balanced": 56.5,
-    "classification": "strong_technical_trend",
-    "updated_at": "2026-11-19 20:36 IST"
+    "balanced": 46.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:19 IST"
+  },
+  "TRANSRAILL": {
+    "balanced": 38.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:19 IST"
+  },
+  "TRAVELFOOD": {
+    "balanced": 43.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:19 IST"
   },
   "TREEHOUSE": {
-    "balanced": 35.0,
+    "balanced": 39.0,
     "classification": "neutral",
-    "updated_at": "2026-12-08 08:12 IST"
+    "updated_at": "2026-12-23 01:19 IST"
   },
   "TREJHARA": {
-    "balanced": 36.5,
+    "balanced": 34.0,
     "classification": "high_risk",
-    "updated_at": "2026-12-12 11:49 IST"
+    "updated_at": "2026-12-23 01:19 IST"
   },
   "TREL": {
-    "balanced": 44.5,
+    "balanced": 42.0,
     "classification": "neutral",
-    "updated_at": "2026-12-19 00:43 IST"
+    "updated_at": "2026-12-23 01:19 IST"
+  },
+  "TRENT": {
+    "balanced": 50.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:20 IST"
+  },
+  "TRF": {
+    "balanced": 30.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:20 IST"
   },
   "TRIDENT": {
-    "balanced": 46.2,
+    "balanced": 45.0,
     "classification": "neutral",
-    "updated_at": "2026-11-21 02:24 IST"
+    "updated_at": "2026-12-23 01:20 IST"
   },
   "TRIGYN": {
-    "balanced": 37.5,
+    "balanced": 41.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-20 04:02 IST"
+    "updated_at": "2026-12-23 01:20 IST"
+  },
+  "TRITONV": {
+    "balanced": 39.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:20 IST"
   },
   "TRITURBINE": {
-    "balanced": 49.5,
+    "balanced": 51.5,
     "classification": "neutral",
-    "updated_at": "2026-12-08 08:13 IST"
+    "updated_at": "2026-12-23 01:20 IST"
   },
   "TRIVENI": {
-    "balanced": 20.2,
+    "balanced": 46.5,
     "classification": "neutral",
-    "updated_at": "2026-11-28 03:16 IST"
+    "updated_at": "2026-12-23 01:20 IST"
+  },
+  "TRIVENIPT": {
+    "balanced": 23.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:20 IST"
+  },
+  "TRU": {
+    "balanced": 22.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:20 IST"
+  },
+  "TRUALT": {
+    "balanced": 23.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:21 IST"
   },
   "TRUEGREEN": {
     "balanced": 24.0,
     "classification": "high_risk",
     "updated_at": "2026-12-08 08:11 IST"
   },
+  "TSFINV": {
+    "balanced": 36.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:21 IST"
+  },
   "TTKHLTCARE": {
-    "balanced": 39.8,
+    "balanced": 37.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 20:38 IST"
+    "updated_at": "2026-12-23 01:21 IST"
   },
   "TTKPRESTIG": {
-    "balanced": 48.8,
+    "balanced": 32.5,
     "classification": "neutral",
-    "updated_at": "2026-11-20 04:01 IST"
+    "updated_at": "2026-12-23 01:21 IST"
   },
   "TTL": {
-    "balanced": 16.0,
+    "balanced": 20.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-20 03:54 IST"
+    "updated_at": "2026-12-23 01:21 IST"
   },
   "TTML": {
-    "balanced": 29.7,
+    "balanced": 25.0,
     "classification": "attractive_valuation",
-    "updated_at": "2026-11-28 03:16 IST"
+    "updated_at": "2026-12-23 01:21 IST"
+  },
+  "TURTLEMINT": {
+    "balanced": 22.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:21 IST"
   },
   "TUTIALKA": {
-    "balanced": 38.0,
+    "balanced": 35.0,
     "classification": "neutral",
-    "updated_at": "2026-11-19 20:36 IST"
+    "updated_at": "2026-12-23 01:21 IST"
   },
   "TVSELECT": {
-    "balanced": 24.5,
+    "balanced": 23.0,
     "classification": "neutral",
-    "updated_at": "2026-12-01 08:52 IST"
+    "updated_at": "2026-12-23 01:21 IST"
   },
   "TVSHLTD": {
     "balanced": 43.0,
@@ -11934,6 +12129,11 @@
     "classification": "neutral",
     "updated_at": "2026-12-22 02:59 IST"
   },
+  "UNIMECH": {
+    "balanced": 59.0,
+    "classification": "strong_technical_trend",
+    "updated_at": "2026-12-23 01:20 IST"
+  },
   "UNIONBANK": {
     "balanced": 43.8,
     "classification": "high_risk",
@@ -12019,6 +12219,11 @@
     "classification": "neutral",
     "updated_at": "2026-11-20 02:38 IST"
   },
+  "VAL30IETF": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-23 01:16 IST"
+  },
   "VALIANT": {
     "balanced": 51.0,
     "classification": "neutral",
@@ -12078,6 +12283,11 @@
     "balanced": 36.0,
     "classification": "neutral",
     "updated_at": "2026-11-24 05:59 IST"
+  },
+  "VENTIVE": {
+    "balanced": 45.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:19 IST"
   },
   "VENUSPIPES": {
     "balanced": 34.0,
@@ -12244,6 +12454,11 @@
     "classification": "high_risk",
     "updated_at": "2026-12-08 08:16 IST"
   },
+  "VMM": {
+    "balanced": 33.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:18 IST"
+  },
   "VOEPL": {
     "balanced": 27.0,
     "classification": "neutral",
@@ -12299,6 +12514,11 @@
     "classification": "neutral",
     "updated_at": "2026-11-26 03:39 IST"
   },
+  "WAAREEENER": {
+    "balanced": 44.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-23 01:17 IST"
+  },
   "WAAREEINDO": {
     "balanced": 42.5,
     "classification": "neutral",
@@ -12328,6 +12548,11 @@
     "balanced": 17.8,
     "classification": "high_risk",
     "updated_at": "2026-11-24 06:01 IST"
+  },
+  "WCIL": {
+    "balanced": 42.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-23 01:15 IST"
   },
   "WEBELSOLAR": {
     "balanced": 42.5,

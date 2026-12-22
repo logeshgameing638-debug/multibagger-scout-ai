@@ -5,11 +5,11 @@
     "name": "Lupin Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 991838994432,
+    "market_cap": 980999995392,
     "website": "https://www.lupin.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-21 21:29:36.301201+00:00",
+    "generated_at": "2026-12-22 19:52:16.984828+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -54,7 +54,7 @@
     },
     "ownership": {
       "promoter_or_insider_holding_pct": 0.49642,
-      "institutional_holding_pct": 0.35358003,
+      "institutional_holding_pct": 0.35327,
       "promoter_pledge_pct": null
     },
     "red_flags": [],
@@ -78,34 +78,34 @@
     "assessment": "sideways",
     "daily": {
       "timeframe": "1d",
-      "last_close": 2285.0,
+      "last_close": 2168.699951171875,
       "emas": {
-        "ema_20": 2110.8348274890236,
-        "ema_50": 2077.717022026158,
-        "ema_100": 2109.466580313696,
-        "ema_200": 2144.218860176361
+        "ema_20": 2116.3457916492953,
+        "ema_50": 2081.2849800318722,
+        "ema_100": 2110.63951835099,
+        "ema_200": 2144.4625682810683
       },
       "smas": {
-        "sma_20": 2098.8850158691407,
-        "sma_50": 2024.9220068359375,
-        "sma_100": 2108.98400390625,
-        "sma_200": 2221.9955004882813
+        "sma_20": 2106.620013427734,
+        "sma_50": 2028.0380053710937,
+        "sma_100": 2106.5710034179688,
+        "sma_200": 2221.378000488281
       },
-      "rsi_14": 74.10852435374179,
+      "rsi_14": 57.31671572745316,
       "macd": {
-        "macd_line": 46.31773852365859,
-        "signal_line": 31.72045014859141,
-        "histogram": 14.59728837506718
+        "macd_line": 45.024516666138425,
+        "signal_line": 34.38126345210082,
+        "histogram": 10.643253214037607
       },
-      "adx_14": 30.199202784383736,
-      "atr_14": 50.2464128540351,
+      "adx_14": 31.44362613144428,
+      "atr_14": 55.77167605419331,
       "bollinger": {
-        "middle": 2098.8850158691407,
-        "upper": 2244.9069724172637,
-        "lower": 1952.8630593210178
+        "middle": 2106.620013427734,
+        "upper": 2250.076231982581,
+        "lower": 1963.1637948728878
       },
-      "volume_sma_20": 951232.7,
-      "relative_volume": 1.9253869216228585,
+      "volume_sma_20": 979824.3,
+      "relative_volume": 1.2274261824288293,
       "support": 1973.0,
       "resistance": 2285.0,
       "price_structure": {
@@ -122,18 +122,18 @@
       "momentum_divergence": null,
       "entry_zone": {
         "low": 1973.0,
-        "high": 1998.12,
+        "high": 2000.89,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 1872.51,
-      "atr_risk_distance": 50.2464128540351,
+      "invalidation_level": 1861.46,
+      "atr_risk_distance": 55.77167605419331,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 74.10852435374179,
-      "macd_histogram": 14.59728837506718,
+      "rsi_14": 57.31671572745316,
+      "macd_histogram": 10.643253214037607,
       "breakout": false,
       "breakdown": false
     },
@@ -143,7 +143,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 2144.218860176361,
+      "ema_200_daily": 2144.4625682810683,
       "price_vs_ema_200": "above"
     }
   },
@@ -156,7 +156,7 @@
     ],
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 991838994432,
+    "market_cap": 980999995392,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -171,11 +171,11 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 18.417833,
-      "pe_forward": 22.359486,
-      "pb": 4.1224084,
-      "ev_ebitda": 11.377,
-      "ev_sales": 3.18,
+      "pe_trailing": 18.21656,
+      "pe_forward": 22.115137,
+      "pb": 4.077358,
+      "ev_ebitda": 11.251,
+      "ev_sales": 3.145,
       "peg": 0.71,
       "dividend_yield": 0.82,
       "industry_pe": null
@@ -201,8 +201,8 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -0.2210715771390925,
-    "current_price": 2285.0,
+    "margin_of_safety_vs_base_case": -0.15892248127742423,
+    "current_price": 2168.699951171875,
     "_run_id": 1103
   },
   "7_news_intelligence": {
@@ -298,19 +298,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Stocks to Watch for May 25: Hindalco, Eicher Motors, Divi's Labs, Torrent Pharma, Lupin and more - CNBC TV18",
-        "source": "CNBC TV18",
-        "published": "Sun, 24 May 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeGltWXIwOVdWOEZCeldYR2xSRTR2aFN3NGxqM1Bkc0pxYVNETm5PV191T3R6Y2kyd1dSRFpSZHo1UWt2eno3TU9Yd3N4RndDUjlPamk0eTQxRDhvWi1jTzhiVGluT3k1c0ZvNkFZRWFESWd5NmlMTVZsd2NlOTJuZ3pEWHhid3h6aE5FcUFvNmotQ1hlRG11dWhFR1ZYTkdJSGN0eDVSbUZ5b01STHBuRWJpbTlMVDZZVXNRRE5KNmhWZDBNeFFiVjdjVHZ4V3VZdXhZanUxd1hJdC1PTmVvcWhlRdIB6AFBVV95cUxOeU5fRURiTWwxVGRGcjZDMjRJSGNpSlZrQjMtRjhhQkg2ekgxdko1aHEwTDFKUzZvMWo3WDRfdUs2MWM2WjZ5T1RMSkVnUDBFRnptRmJlYTF5dElwcHhsUzhEQWZNUGZBWFJTQWFKTlpMc0dDTkV6UXVPTHl5S2l3NkUzNC14NVNPTm9mbEZoZ3pvVmxBQmVHX1JMV2JPQWxZREpRcDlNWTNWZVo4ZEVMT1ZGOHlWdjlHclp0ODBUSXpudm5iYXN6MFpuQ3dWdWZidWlLMXJUOXNXeU5aTm1GNk5aQ1RJV3pr?oc=5",
+        "headline": "Lupin Launches Formoflo-G MDI For COPD; Shares Rise 0.21% - HDFC Sky",
+        "source": "HDFC Sky",
+        "published": "Tue, 06 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORERPdVFZRkFPT211V2ZBS0tybENDbkxBa1FDcDd2TUZib1l4TXg3Zm5SNjVHRzY0TEozYTZKS1BtUzVvWUw5T0hWYjVHSXBqaE9zSFF2UmV4OF9wb0ZibENuSnVhTnNLRzZqRlZrU240OWFrMWZBRnU1N2hXdUU1Xw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "Lupin Launches Formoflo-G MDI For COPD; Shares Rise 0.21% - HDFC Sky",
-        "source": "HDFC Sky",
-        "published": "Tue, 06 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORERPdVFZRkFPT211V2ZBS0tybENDbkxBa1FDcDd2TUZib1l4TXg3Zm5SNjVHRzY0TEozYTZKS1BtUzVvWUw5T0hWYjVHSXBqaE9zSFF2UmV4OF9wb0ZibENuSnVhTnNLRzZqRlZrU240OWFrMWZBRnU1N2hXdUU1Xw?oc=5",
+        "headline": "Lupin ESOP Share Allotment October 2026 | NSE:LUPIN - Kalkine India",
+        "source": "Kalkine India",
+        "published": "Fri, 23 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVmNJZWZEX1hxU0FFSzJkMGMwSldQbjh6S3dTNWhRMzlOQlE5TGJMOGY5OVYwcGgyaFZoZjItV2tjdkdZdkU3b21wVFJDempHVXcyVDFrWS1HRXlLbHVZMzh5MlgteWh4LTRzQ1NuaWd0LTdYbkVIZFBETW13cEE1YjJhdy1OamFxQW5NMm1RbjBmX3R0TnFSdUx2cDV5RTIxbE85Y3dQbE16anVGc2o2OF9pNnNDRHVGNEEtb0N6akFtYnVLYlR1R044WGs?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -361,15 +361,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Lupin secures US FDA approval for Dalbavancin Injection single-dose regimen - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR003bkRiZGVrMXBjTjl1bURrc2lrWlNCNTFyVXdlZVZ1ZmNnWmE1bUo4TUJIS1YxQjYyQU12Y0JNYzAzV3ZSaV9FNTFYQlZYY3psRFN4N2RVamtURlhkZzhCZ2liNGNkV0IwZ2dkeVRNcGJqaEMzUlZYTGY2bWVDY3JFcmw1MjQzZ1p2Y004ejV1U2U0X1hQaUpCVDZsSkloLTVSZlNrOTJLLWoxUFpIUW93YkJ6YTRHUEJNUg?oc=5",
-        "sentiment": "positive",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Lupin fixes July 17 record date for \u20b918 dividend - scanx.trade",
         "source": "scanx.trade",
         "published": "Wed, 08 Jul 2026 13:25:14 GMT",
@@ -379,11 +370,11 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Lupin ESOP Share Allotment October 2026 | NSE:LUPIN - Kalkine India",
-        "source": "Kalkine India",
-        "published": "Fri, 23 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVmNJZWZEX1hxU0FFSzJkMGMwSldQbjh6S3dTNWhRMzlOQlE5TGJMOGY5OVYwcGgyaFZoZjItV2tjdkdZdkU3b21wVFJDempHVXcyVDFrWS1HRXlLbHVZMzh5MlgteWh4LTRzQ1NuaWd0LTdYbkVIZFBETW13cEE1YjJhdy1OamFxQW5NMm1RbjBmX3R0TnFSdUx2cDV5RTIxbE85Y3dQbE16anVGc2o2OF9pNnNDRHVGNEEtb0N6akFtYnVLYlR1R044WGs?oc=5",
-        "sentiment": "neutral",
+        "headline": "Lupin secures US FDA approval for Dalbavancin Injection single-dose regimen - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR003bkRiZGVrMXBjTjl1bURrc2lrWlNCNTFyVXdlZVZ1ZmNnWmE1bUo4TUJIS1YxQjYyQU12Y0JNYzAzV3ZSaV9FNTFYQlZYY3psRFN4N2RVamtURlhkZzhCZ2liNGNkV0IwZ2dkeVRNcGJqaEMzUlZYTGY2bWVDY3JFcmw1MjQzZ1p2Y004ejV1U2U0X1hQaUpCVDZsSkloLTVSZlNrOTJLLWoxUFpIUW93YkJ6YTRHUEJNUg?oc=5",
+        "sentiment": "positive",
         "relevance": "medium",
         "verification_status": "unverified"
       },
@@ -406,19 +397,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Lupin Gets Tentative U.S. FDA Approval For Pitolisant Tablets 4.45mg And 17.8mg - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Tue, 24 Mar 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRXFGNlJZRUYtcWdhbE1xQmNnQm5INFEtMWRxVWpaOWJvLUJmSG5hQzN5MXBWTzYzM3pSSm8tVkJGeEJJTC01RVIzVzRHajhoWndUVTVrSGc5bE9DUW02TVdNUEE0TENrX3REVlp5LTdjcXBQU1ozZkNmcFJKSjRmWS1FQkYxN3pzVHJNejBGdzVYTW04ZFZURHZmTmwyTzhqQ1BCd1VYdndqZzQ3VmttOTFFT0NQRmxPSWgwU3RGZ0hTYW8?oc=5",
-        "sentiment": "positive",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Lupin FDA Nod for Pitolisant; Shares Edge Up 0.41% - HDFC Sky",
         "source": "HDFC Sky",
         "published": "Wed, 25 Mar 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVWtPTmptWndBbHZhbDg5SUt5N2tsNkl3UU9tSExDdUFIS1locU9ZV3pwOUdYd3Jia3NxWG5oODRHRXNfbjRVYjlMellrRU5ZRnJUd2pZN3FnWU5jWkY3bzdiajJQVGFWSVlseFpJMEpPbUtnMXdDYTlSWkJTTmxEbw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "LUPIN SHARE PRICE - ICICI Direct",
+        "source": "ICICI Direct",
+        "published": "Fri, 07 Jan 2022 21:31:57 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BOExLWF9BSWUwU1NIMGZLWFp3ZmFtMHRZTkJSLVNaNDF6eF9kRVIwWnhkNTg3R0pBeHRDdGE4Wk1LYXhBeDAzblFUMmFsYklIZHBEREFnY2loUFNlelVOVk95YlRrM2c?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -442,30 +433,21 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Breakout stocks to buy or sell: Sumeet Bagadia recommends five shares to buy today \u2014 4 March 2026 - Livemint",
-        "source": "Livemint",
-        "published": "Wed, 04 Mar 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOaDV5TS00ZGF4bVE4TXR0UmdBVUl6R2c0Tzd2UGs3SUU4QXQ1cktlZEZfV2VqUlJ0UXpmUWl4ZVlHcmRMY2JyUW1nOEFEYnFxemRqTzJVNWY3UlVrQzNMTWhyRjRMMElaMlJpX1pwOERySS1JMjJLMEZpYlpaT28zYndDUGZ5ekk2T2FRMjVZNkEwVUMtd0VxZzRTVmtkUHkwODVYVW9ScnVKT2MzVzBIalZyR0o4b2I2eFlFdW9FQ1J1SjZvdkpnS2FCYU1RQTRLenBsdE5ISTBPMmxxb1JZSkEtOTBpaUMxZ3BCTzdJLVVNTURhV3Fz0gH8AUFVX3lxTE9Nc2tlblJoSFJJQUt0cHlsMGcyMWQ3RkFkRkxXRG1sWS1DQzQzajNyS0l1Q3ZzbUNSR3Voa3A2SmFydlB3WHJpTEUyckJJaHFUNTN2ZjZtaVp2T1huOVlJWlJDNEFkVmZIVXJ2ZHJ2NUgxcWR4OEhJZzlsV0ctNnVIRENxM1J5MV9XcjZfTjlCSG1MTU1MSzkxQU9qdzNVQlJEcXg5TTQ5c1NkTUo3ZzFyUWVVektvQThTS1Fublp6M21LWW0xeHRnMEhwQ0g0djU4YlpyeXJYNWh6eGlfdUF5UHBoVFVGaUxsemtwak1UQWlyTjQ1eG5ad0ZUTA?oc=5",
-        "sentiment": "neutral",
-        "relevance": "low",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "LUPIN SHARE PRICE - ICICI Direct",
-        "source": "ICICI Direct",
-        "published": "Fri, 07 Jan 2022 21:31:57 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BOExLWF9BSWUwU1NIMGZLWFp3ZmFtMHRZTkJSLVNaNDF6eF9kRVIwWnhkNTg3R0pBeHRDdGE4Wk1LYXhBeDAzblFUMmFsYklIZHBEREFnY2loUFNlelVOVk95YlRrM2c?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Lupin Q4 result: Net profit up 52% at Rs 359 cr, revenue from ops rises 12% - Business Standard",
         "source": "Business Standard",
         "published": "Mon, 06 May 2024 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM0dMTXU2V0NzeHh6NXE3REpSdVlHWm5vdVZJU2xPZHByS2NqazN6LVNhaWVGTVhrRWZLcEJ4SXlqVGg5MTh2bVNwMkV4a0l0dU4yYVRHc04yVC0wNUdyOTBfd1B1N0F5dXp6enhGR3J3eHF6cWMtM2RWTDBuMnl0ZUV5bnpuSWttSWpzVEI1Ym0tTWJCMHBDM1JNR3FBYXRZU2pmb01fX29ZQ0xmaDN4N1hPM3EzdmZ5cXVjMi12T2ZoSzN2aDFUYjhGbFVIUkV2LWtqa0FMcETSAd4BQVVfeXFMTkZpckIzNW9PV1hDMXp2aGxjYUZYN0JmSXFNeUF3ZUs3MDdPWlJrUG5KejQ1dW5XMS12NHNEVFFoNDNEcTlFYTR1d0F5aTlid1NPXzRVUUxab3dyeENrUHprbmR0VnNZOHBvZm9HMEFia3VHNlhzWXpBSGotZVkzR0RuVENFeFlXc1h3R1pPQmJZb0JCQURfeTNZc1lFVy1yVHk1UGF3bExxUXFTN2xkaG5icWhHWVJtbC1PQ05pNkEtMWVNRWtaZDVNZlJoQkJEdlh3V3hRSkl0cFZXaFJ3?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Breakout stocks to buy or sell: Sumeet Bagadia recommends five shares to buy today \u2014 4 March 2026 - Livemint",
+        "source": "Livemint",
+        "published": "Wed, 04 Mar 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOaDV5TS00ZGF4bVE4TXR0UmdBVUl6R2c0Tzd2UGs3SUU4QXQ1cktlZEZfV2VqUlJ0UXpmUWl4ZVlHcmRMY2JyUW1nOEFEYnFxemRqTzJVNWY3UlVrQzNMTWhyRjRMMElaMlJpX1pwOERySS1JMjJLMEZpYlpaT28zYndDUGZ5ekk2T2FRMjVZNkEwVUMtd0VxZzRTVmtkUHkwODVYVW9ScnVKT2MzVzBIalZyR0o4b2I2eFlFdW9FQ1J1SjZvdkpnS2FCYU1RQTRLenBsdE5ISTBPMmxxb1JZSkEtOTBpaUMxZ3BCTzdJLVVNTURhV3Fz0gH8AUFVX3lxTE9Nc2tlblJoSFJJQUt0cHlsMGcyMWQ3RkFkRkxXRG1sWS1DQzQzajNyS0l1Q3ZzbUNSR3Voa3A2SmFydlB3WHJpTEUyckJJaHFUNTN2ZjZtaVp2T1huOVlJWlJDNEFkVmZIVXJ2ZHJ2NUgxcWR4OEhJZzlsV0ctNnVIRENxM1J5MV9XcjZfTjlCSG1MTU1MSzkxQU9qdzNVQlJEcXg5TTQ5c1NkTUo3ZzFyUWVVektvQThTS1Fublp6M21LWW0xeHRnMEhwQ0g0djU4YlpyeXJYNWh6eGlfdUF5UHBoVFVGaUxsemtwak1UQWlyTjQ1eG5ad0ZUTA?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
         "verification_status": "unverified"
       },
       {
@@ -523,10 +505,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Lupin Ltd enters into BTA with Lupin Manufacturing Solutions Ltd - EquityBulls",
-        "source": "EquityBulls",
-        "published": "Tue, 17 Oct 2023 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQThNYk41M19jQm4yNWlnWGxEQ1Nwczdqc3owQzgxdndiZVpyNmJfZUhac1J3NUwzaElLSmk1aGpheHA4eHhzcGRKR0txS1ZBTFJVcld6bUdEelQ5S2FqMXFiaUhCNEJiZkpUNWdUZEVQeWVNX0NZV043X1BzbHFWSHVYOF96NmlKNFBxQ2tQbU10WGJraUFtYWJPdS1nMzJnRVdXeFJBcw?oc=5",
+        "headline": "Lupin Limited: Target Price Consensus and Analysts Recommendations | LUPIN | INE326A01037 - marketscreener.com",
+        "source": "marketscreener.com",
+        "published": "Fri, 21 Aug 2020 15:29:15 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbGJrV2I1VlRKalpOTGF3NXBLZExpTG9SZEpKaEJnT0pxVXFXVHM0dng2LWRMZkJfbzJjUEhyVnFERXliSjZjS2VfRjBhVXJQa1hwR0RMTzhvQUVDTk5zT1BleW5sX0J3VWpGdm1kNVBRb19tMG5HXzRXUGxscHRjQUhB?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -550,6 +532,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Lupin Ltd enters into BTA with Lupin Manufacturing Solutions Ltd - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Tue, 17 Oct 2023 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQThNYk41M19jQm4yNWlnWGxEQ1Nwczdqc3owQzgxdndiZVpyNmJfZUhac1J3NUwzaElLSmk1aGpheHA4eHhzcGRKR0txS1ZBTFJVcld6bUdEelQ5S2FqMXFiaUhCNEJiZkpUNWdUZEVQeWVNX0NZV043X1BzbHFWSHVYOF96NmlKNFBxQ2tQbU10WGJraUFtYWJPdS1nMzJnRVdXeFJBcw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Lupin stock jumps after securing SBTi validation for emission reduction targets - Alice Blue",
         "source": "Alice Blue",
         "published": "Tue, 16 Dec 2025 08:00:00 GMT",
@@ -559,10 +550,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Lupin Limited: Target Price Consensus and Analysts Recommendations | LUPIN | INE326A01037 - marketscreener.com",
-        "source": "marketscreener.com",
-        "published": "Fri, 21 Aug 2020 15:29:15 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbGJrV2I1VlRKalpOTGF3NXBLZExpTG9SZEpKaEJnT0pxVXFXVHM0dng2LWRMZkJfbzJjUEhyVnFERXliSjZjS2VfRjBhVXJQa1hwR0RMTzhvQUVDTk5zT1BleW5sX0J3VWpGdm1kNVBRb19tMG5HXzRXUGxscHRjQUhB?oc=5",
+        "headline": "Lupin Bioresearch Center receives Zero Observations from U.S. FDA after Successful Inspection and Assessment - EquityBulls",
+        "source": "EquityBulls",
+        "published": "Sun, 09 Nov 2025 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRE5XclI5M0JJQldHV2dvQkx6TGZ5N1VWTHZuQ3VPUllZdnQxMFE3aGN6blV6V05kcWs2T2toVnhxWm81UVRPS053a2hmOVFubWdtcFhCUXczRHoyT1ppaENRR05mazlDb0NqLWdjcFh2dk8wRElFRTQwbUMtSDNzcGdmZmFhd0lHT3ZrTl9sV0JLNlluaEJrQlVWUGRBOXROOUFVc0xkSGJkTWJyelBOMWVCa1NJSHNaMjU0bQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Lupin Manufacturing Solutions Unveils Advanced Oncology Block in Vizag - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Wed, 12 Nov 2025 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTUlfeHlwUXNMZUNjeVl3bVZxelktRGdFeXR4aW9lSkh4N2NLLXEwZzZzby1saTdJRzJKQ0pjdlk5c2Y2Ti1PTEpmZWFycVhtY251dnl3MEF2aHlVNUFXMWFUbGFMb1dDN3dJTzk2cUV4ODBiQkQzeW9jM3ZMVVZxdHNhV095bWhsUTRUakxRYlduaGNaSGVNcEdxS3laRE5kYkpJTVYwdGFueTg3RHJrbFFpc09Tckt4UWtRa29NVWpua3NqeXBlNzdvdnBndFhj?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -585,47 +585,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0013449693679462474,
-    "atr_pct_of_price": 0.021989677397827177,
+    "atr_pct_of_price": 0.025716640065425657,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1104
   },
   "9_fundamental_score": 61.0,
-  "10_technical_score": 64.0,
+  "10_technical_score": 63.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 63.1,
+    "score": 62.4,
     "technical_view": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 74.10852435374179,
-      "macd_histogram": 14.59728837506718,
+      "rsi_14": 57.31671572745316,
+      "macd_histogram": 10.643253214037607,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 1973.0,
-      "high": 1998.12,
+      "high": 2000.89,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 1872.51
+    "invalidation_level": 1861.46
   },
   "13_long_term_assessment": {
-    "score": 61.9,
+    "score": 61.6,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 2144.218860176361,
+      "ema_200_daily": 2144.4625682810683,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "Lupin Limited (LUPIN) is classified as a 'average' business with a sideways technical trend. Balanced research score 62.5/100 (fundamental 61.0, technical 64.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 23.8% (>15%): capital allocated effectively.",
+  "14_investment_thesis": "Lupin Limited (LUPIN) is classified as a 'average' business with a sideways technical trend. Balanced research score 62.0/100 (fundamental 61.0, technical 63.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 23.8% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 1872.51 (2x ATR under support)",
+    "Daily close below invalidation level 1861.46 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -658,14 +658,14 @@
     "neutral"
   ],
   "combined_scores": {
-    "long_term": 61.9,
-    "short_term": 63.1,
-    "balanced": 62.5,
+    "long_term": 61.6,
+    "short_term": 62.4,
+    "balanced": 62.0,
     "risk_score_higher_is_worse": 0
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-22 02:59 IST",
+    "generated_at": "2026-12-23 01:22 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-12-05 02:48 IST"
   }

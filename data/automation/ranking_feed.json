@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22 02:59 IST",
-  "rotation_last_run_at": "2026-12-22 02:59 IST",
+  "generated_at": "2026-12-23 01:21 IST",
+  "rotation_last_run_at": "2026-12-23 01:21 IST",
   "cycle_started_at": "2026-11-19 09:36 IST",
-  "universe_size": 4998,
-  "ranked_count": 2496,
+  "universe_size": 4996,
+  "ranked_count": 2541,
   "excluded_count": 0,
   "top": [
     {
@@ -89,6 +89,24 @@
       "rank": 5
     },
     {
+      "symbol": "AJAXENGG",
+      "exchange": "BSE",
+      "verdict": "strong_technical_trend - balanced 63.0, stored risk 10.0, partial data",
+      "name": "Ajax Engineering Limited",
+      "balanced": 63.0,
+      "long_term": 62.2,
+      "short_term": 63.8,
+      "risk": 10.0,
+      "data_confidence": 72.0,
+      "classification": "strong_technical_trend",
+      "status": "partial",
+      "data_date": "2026-12-23 01:21 IST",
+      "missing_agents": [
+        "fundamental"
+      ],
+      "rank": 6
+    },
+    {
       "symbol": "ROLEXRINGS",
       "exchange": "NSE",
       "verdict": "strong_technical_trend - balanced 63.0, stored risk 20.0, partial data",
@@ -104,22 +122,6 @@
       "missing_agents": [
         "fundamental"
       ],
-      "rank": 6
-    },
-    {
-      "symbol": "TPLPLASTEH",
-      "exchange": "BSE",
-      "verdict": "neutral - balanced 63.0, stored risk 10.0",
-      "name": "TPL Plastech Limited",
-      "balanced": 63.0,
-      "long_term": 65.4,
-      "short_term": 60.6,
-      "risk": 10.0,
-      "data_confidence": 72.0,
-      "classification": "neutral",
-      "status": "complete",
-      "data_date": "2026-11-25 04:24 IST",
-      "missing_agents": [],
       "rank": 7
     },
     {
@@ -235,22 +237,6 @@
       "rank": 14
     },
     {
-      "symbol": "AJAXENGG",
-      "exchange": "NSE",
-      "verdict": "neutral - balanced 61.0, stored risk 0.0",
-      "name": "Ajax Engineering Limited",
-      "balanced": 61.0,
-      "long_term": 63.0,
-      "short_term": 59.0,
-      "risk": 0.0,
-      "data_confidence": 72.0,
-      "classification": "neutral",
-      "status": "complete",
-      "data_date": "2026-11-19 09:57 IST",
-      "missing_agents": [],
-      "rank": 15
-    },
-    {
       "symbol": "BLSE",
       "exchange": "BSE",
       "verdict": "strong_technical_trend - balanced 61.0, stored risk 10.0, partial data",
@@ -266,7 +252,7 @@
       "missing_agents": [
         "fundamental"
       ],
-      "rank": 16
+      "rank": 15
     },
     {
       "symbol": "JINDRILL",
@@ -282,7 +268,7 @@
       "status": "complete",
       "data_date": "2026-12-01 08:56 IST",
       "missing_agents": [],
-      "rank": 17
+      "rank": 16
     },
     {
       "symbol": "LALPATHLAB",
@@ -298,7 +284,7 @@
       "status": "complete",
       "data_date": "2026-12-03 20:59 IST",
       "missing_agents": [],
-      "rank": 18
+      "rank": 17
     },
     {
       "symbol": "QUESS",
@@ -316,7 +302,7 @@
       "missing_agents": [
         "fundamental"
       ],
-      "rank": 19
+      "rank": 18
     },
     {
       "symbol": "SHARDAMOTR",
@@ -334,7 +320,7 @@
       "missing_agents": [
         "fundamental"
       ],
-      "rank": 20
+      "rank": 19
     },
     {
       "symbol": "JAYBARMARU",
@@ -350,7 +336,7 @@
       "status": "complete",
       "data_date": "2026-12-01 08:55 IST",
       "missing_agents": [],
-      "rank": 21
+      "rank": 20
     },
     {
       "symbol": "AKUMS",
@@ -368,7 +354,7 @@
       "missing_agents": [
         "fundamental"
       ],
-      "rank": 22
+      "rank": 21
     },
     {
       "symbol": "CUPID",
@@ -384,7 +370,7 @@
       "status": "complete",
       "data_date": "2026-11-20 03:54 IST",
       "missing_agents": [],
-      "rank": 23
+      "rank": 22
     },
     {
       "symbol": "ENDURANCE",
@@ -400,7 +386,7 @@
       "status": "complete",
       "data_date": "2026-11-21 02:28 IST",
       "missing_agents": [],
-      "rank": 24
+      "rank": 23
     },
     {
       "symbol": "LTTS",
@@ -416,6 +402,24 @@
       "status": "complete",
       "data_date": "2026-12-05 02:48 IST",
       "missing_agents": [],
+      "rank": 24
+    },
+    {
+      "symbol": "POWERMECH",
+      "exchange": "NSE",
+      "verdict": "neutral - balanced 60.5, stored risk 0.0, partial data",
+      "name": "Power Mech Projects Limited",
+      "balanced": 60.5,
+      "long_term": 59.5,
+      "short_term": 61.5,
+      "risk": 0.0,
+      "data_confidence": 72.0,
+      "classification": "neutral",
+      "status": "partial",
+      "data_date": "2026-12-12 11:47 IST",
+      "missing_agents": [
+        "fundamental"
+      ],
       "rank": 25
     }
   ]

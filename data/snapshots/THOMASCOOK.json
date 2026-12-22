@@ -1,0 +1,214 @@
+{
+  "symbol": "THOMASCOOK",
+  "exchange": "NSE",
+  "updated_at": "2026-12-23 01:16 IST",
+  "status": "partial",
+  "agent_statuses": {
+    "fundamental": "partial",
+    "technical": "success",
+    "business": "success",
+    "valuation": "success",
+    "risk": "success",
+    "news": "failed",
+    "scoring": "success"
+  },
+  "name": "Thomas Cook (India) Limited",
+  "scores": {
+    "fundamental": 48.0,
+    "technical": 42.0,
+    "data_confidence": 70.0,
+    "risk": 10.0,
+    "long_term": 46.2,
+    "short_term": 43.8,
+    "balanced": 45.0
+  },
+  "classification": "attractive_valuation",
+  "explanation": {
+    "fundamental": {
+      "growth": {
+        "points": 5.0,
+        "max": 20,
+        "detail": [
+          "sales_cagr_3y: 0.0/5 (missing input: 0 points)",
+          "sales_cagr_5y: 0.0/5 (missing input: 0 points)",
+          "profit_cagr_3y: 5.0/5 (value 2.24 vs threshold 0.15)",
+          "profit_cagr_5y: 0.0/5 (missing input: 0 points)"
+        ]
+      },
+      "roe_roce": {
+        "points": 3.0,
+        "max": 15,
+        "detail": [
+          "roe: 0.0/8 (value 0.0859 below all bands)",
+          "roce: 3/7 (value 0.12 vs threshold 0.1)"
+        ]
+      },
+      "debt_balance_sheet": {
+        "points": 12.0,
+        "max": 15,
+        "detail": [
+          "debt/equity: 8/8 (value 0.212 vs threshold 0.25)",
+          "interest cover: 4/4 (value 9.1 vs threshold 8)",
+          "current ratio: 0.0/3 (value 0.856 below all bands)"
+        ]
+      },
+      "cash_flow": {
+        "points": 15.0,
+        "max": 15,
+        "detail": [
+          "positive OCF: 5.0/5",
+          "positive FCF: 5.0/5",
+          "OCF/net profit: 5/5 (value 2.94 vs threshold 1)"
+        ]
+      },
+      "management_promoter": {
+        "points": 10.0,
+        "max": 15,
+        "detail": [
+          "insider holding 67.5%: 10/10",
+          "promoter pledge unavailable from free sources: 0/5"
+        ]
+      },
+      "valuation": {
+        "points": 3,
+        "max": 10,
+        "detail": [
+          "P/E 27.5 (no industry benchmark): value 27.5 vs threshold 40"
+        ]
+      },
+      "industry_growth": {
+        "points": 0.0,
+        "max": 10,
+        "detail": [
+          "industry growth unavailable from free sources: 0/10"
+        ]
+      }
+    },
+    "technical": {
+      "long_term_trend": {
+        "points": 10,
+        "max": 20,
+        "detail": [
+          "long-term trend: sideways"
+        ]
+      },
+      "ema_alignment": {
+        "points": 8,
+        "max": 15,
+        "detail": [
+          "price above EMA50, partial alignment"
+        ]
+      },
+      "momentum": {
+        "points": 4.0,
+        "max": 15,
+        "detail": [
+          "RSI 52: 4/7 (value 51.7 vs threshold 45)",
+          "MACD histogram non-positive/missing: 0.0/8"
+        ]
+      },
+      "volume": {
+        "points": 0.0,
+        "max": 15,
+        "detail": [
+          "relative volume: value 0.161 below all bands"
+        ]
+      },
+      "price_structure": {
+        "points": 10,
+        "max": 10,
+        "detail": [
+          "uptrend (higher highs, higher lows)"
+        ]
+      },
+      "support_resistance": {
+        "points": 10,
+        "max": 10,
+        "detail": [
+          "price mid-range between S/R (61% of range)"
+        ]
+      },
+      "breakout_confirmation": {
+        "points": 0,
+        "max": 15,
+        "detail": [
+          "no confirmed breakout"
+        ]
+      }
+    },
+    "data_confidence": {
+      "source_reliability": {
+        "points": 10,
+        "max": 25,
+        "detail": [
+          "yahoo_finance: ok",
+          "nse_archives: failed/unused",
+          "bse_site: failed/unused",
+          "rss_news: failed/unused"
+        ]
+      },
+      "completeness": {
+        "points": 25.0,
+        "max": 25,
+        "detail": [
+          "0 fundamental metrics missing"
+        ]
+      },
+      "reporting_period": {
+        "points": 20,
+        "max": 20,
+        "detail": [
+          "4 annual periods available (value 4 vs threshold 4)"
+        ]
+      },
+      "freshness_depth": {
+        "points": 15,
+        "max": 15,
+        "detail": [
+          "1235 validated daily bars (value 1.24e+03 vs threshold 200); providers may delay quotes ~15 min"
+        ]
+      },
+      "cross_source_consistency": {
+        "points": 0.0,
+        "max": 15,
+        "detail": [
+          "not checked: no comparable same-company, same-period values from a second source"
+        ]
+      }
+    },
+    "risk": {
+      "findings_contribution": {
+        "points": 10,
+        "max": 100,
+        "detail": [
+          "high_volatility (moderate): +10"
+        ]
+      },
+      "classification": "MODERATE",
+      "unassessed_items": [
+        "auditor resignation history",
+        "qualified audit opinions",
+        "related-party transactions",
+        "regulatory actions",
+        "promoter pledging (source unavailable)",
+        "promoter selling (source unavailable)"
+      ]
+    },
+    "labels": [
+      "attractive_valuation"
+    ],
+    "weights": {
+      "long_term": "0.7F+0.3T",
+      "short_term": "0.7T+0.3F",
+      "balanced": "0.5L+0.5S"
+    }
+  },
+  "technical_daily": {
+    "rsi_14": 51.715514970326154,
+    "breakout": false,
+    "breakdown": false,
+    "support": 85.70999908447266,
+    "resistance": 155.0,
+    "trend": "sideways"
+  }
+}
