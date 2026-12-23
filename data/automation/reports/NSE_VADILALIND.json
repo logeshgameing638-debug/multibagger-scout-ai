@@ -1,0 +1,311 @@
+{
+  "1_company_profile": {
+    "symbol": "VADILALIND",
+    "exchange": "NSE",
+    "name": "Vadilal Industries Limited",
+    "sector": "Consumer Defensive",
+    "industry": "Packaged Foods",
+    "market_cap": 56809013248,
+    "website": "https://vadilalgroup.com"
+  },
+  "2_source_and_timestamp": {
+    "generated_at": "2026-12-23 19:31:22.985414+00:00",
+    "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
+    "agent_statuses": {
+      "fundamental": "partial",
+      "technical": "success",
+      "business": "success",
+      "valuation": "success",
+      "risk": "success",
+      "news": "success",
+      "scoring": "success"
+    }
+  },
+  "3_financial_analysis": {
+    "is_financial_sector": false,
+    "growth": {
+      "sales_growth_1y": null,
+      "sales_cagr_3y": null,
+      "sales_cagr_5y": null,
+      "profit_growth_1y": 0.0317301935741369,
+      "profit_cagr_3y": 0.1722229064769525,
+      "profit_cagr_5y": null,
+      "eps_growth_1y": null
+    },
+    "profitability": {
+      "roe": 0.18240406440004234,
+      "roce": 0.20404648363350156,
+      "operating_margin": null,
+      "net_margin": null,
+      "gross_margin": null
+    },
+    "balance_sheet": {
+      "total_debt": 2296400000.0,
+      "debt_to_equity": 0.270066211146523,
+      "interest_coverage": 14.64186046511628,
+      "current_ratio": 3.001087676156247,
+      "working_capital": 4231500000.0
+    },
+    "cash_flow": {
+      "operating_cash_flow": 1430700000.0,
+      "free_cash_flow": 465100000.0,
+      "ocf_to_net_profit": 0.9224371373307544,
+      "fcf_conversion": 0.3250856224225903
+    },
+    "ownership": {
+      "promoter_or_insider_holding_pct": 0.71558,
+      "institutional_holding_pct": 0.01564,
+      "promoter_pledge_pct": null
+    },
+    "red_flags": [],
+    "annual_periods": [
+      "2022-03-31",
+      "2023-03-31",
+      "2024-03-31",
+      "2025-03-31",
+      "2026-03-31"
+    ],
+    "quarterly_periods": [
+      "2025-09-30",
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "_run_id": 1065
+  },
+  "4_technical_analysis": {
+    "assessment": "bullish",
+    "daily": {
+      "timeframe": "1d",
+      "last_close": 7725.0,
+      "emas": {
+        "ema_20": 7305.277782621969,
+        "ema_50": 7233.9781963630885,
+        "ema_100": 7037.464262563704,
+        "ema_200": 6550.330741877299
+      },
+      "smas": {
+        "sma_20": 7312.375,
+        "sma_50": 7201.07,
+        "sma_100": 7293.92,
+        "sma_200": 6275.53099609375
+      },
+      "rsi_14": 62.19698464510493,
+      "macd": {
+        "macd_line": 68.47766940705515,
+        "signal_line": 44.367189946106706,
+        "histogram": 24.11047946094844
+      },
+      "adx_14": 13.882678331215896,
+      "atr_14": 250.7676776564524,
+      "bollinger": {
+        "middle": 7312.375,
+        "upper": 7842.720852895979,
+        "lower": 6782.029147104021
+      },
+      "volume_sma_20": 13637.0,
+      "relative_volume": 3.1274473857886633,
+      "support": 6828.0,
+      "resistance": 8050.0,
+      "price_structure": {
+        "structure": "consolidation / mixed",
+        "higher_highs": true,
+        "higher_lows": false,
+        "lower_highs": false,
+        "lower_lows": true
+      },
+      "trend": "bullish",
+      "trend_strength": "weak",
+      "breakout": false,
+      "breakdown": false,
+      "momentum_divergence": null,
+      "entry_zone": {
+        "low": 6828.0,
+        "high": 6953.38,
+        "basis": "near identified support plus half ATR buffer"
+      },
+      "invalidation_level": 6326.46,
+      "atr_risk_distance": 250.7676776564524,
+      "provisional_last_bar": false
+    },
+    "short_term_report": {
+      "timeframe": "daily",
+      "trend": "bullish",
+      "rsi_14": 62.19698464510493,
+      "macd_histogram": 24.11047946094844,
+      "breakout": false,
+      "breakdown": false
+    },
+    "long_term_report": {
+      "timeframes": [
+        "weekly",
+        "monthly"
+      ],
+      "trend": "sideways",
+      "ema_200_daily": 6550.330741877299,
+      "price_vs_ema_200": "above"
+    }
+  },
+  "5_business_quality": {
+    "classification": "average",
+    "positive_evidence_count": 1,
+    "negative_evidence_count": 0,
+    "evidence": [
+      "ROE 18.2% (>15%): capital allocated effectively"
+    ],
+    "sector": "Consumer Defensive",
+    "industry": "Packaged Foods",
+    "market_cap": 56809013248,
+    "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
+    "unassessed_areas": [
+      "business model detail (needs annual report reading)",
+      "industry growth rate",
+      "market share and competitor comparison",
+      "customer concentration",
+      "supplier dependency",
+      "expansion projects / order book",
+      "management quality and corporate governance depth"
+    ],
+    "_run_id": 1067
+  },
+  "6_valuation": {
+    "multiples": {
+      "pe_trailing": 23.845945,
+      "pe_forward": null,
+      "pb": 5.709227,
+      "ev_ebitda": 17.116,
+      "ev_sales": 3.17,
+      "peg": 0.51,
+      "dividend_yield": 0.58,
+      "industry_pe": null
+    },
+    "valuation_view_vs_industry": null,
+    "dcf": {
+      "scenarios": {
+        "bear": 792.0042995972183,
+        "base": 1048.8906324023033,
+        "bull": 1208.6416332273861
+      },
+      "assumptions": {
+        "base_fcf": 465100000.0,
+        "growth_rates": {
+          "bear": 0.04,
+          "base": 0.08,
+          "bull": 0.1
+        },
+        "cost_of_equity": 0.13,
+        "terminal_growth": 0.05,
+        "projection_years": 10,
+        "shares_outstanding": 7187830
+      }
+    },
+    "dcf_not_calculated_reason": null,
+    "margin_of_safety_vs_base_case": -6.364924198347753,
+    "current_price": 7725.0,
+    "_run_id": 1068
+  },
+  "7_news_intelligence": {
+    "items": [],
+    "stored_new": 0,
+    "duplicates_skipped": 19,
+    "note": "headlines are unverified signals, not confirmed financial evidence",
+    "_run_id": 1070
+  },
+  "8_risk_analysis": {
+    "classification": "LOW",
+    "findings": [],
+    "unassessed_governance_items": [
+      "auditor resignation history",
+      "qualified audit opinions",
+      "related-party transactions",
+      "regulatory actions",
+      "promoter pledging (source unavailable)",
+      "promoter selling (source unavailable)"
+    ],
+    "shares_outstanding_growth_yoy": 0.0,
+    "atr_pct_of_price": 0.03246183529533365,
+    "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
+    "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
+    "_run_id": 1069
+  },
+  "9_fundamental_score": 60.0,
+  "10_technical_score": 70.0,
+  "11_data_confidence": 72.0,
+  "12_short_term_assessment": {
+    "score": 67.0,
+    "technical_view": {
+      "timeframe": "daily",
+      "trend": "bullish",
+      "rsi_14": 62.19698464510493,
+      "macd_histogram": 24.11047946094844,
+      "breakout": false,
+      "breakdown": false
+    },
+    "entry_zone": {
+      "low": 6828.0,
+      "high": 6953.38,
+      "basis": "near identified support plus half ATR buffer"
+    },
+    "invalidation_level": 6326.46
+  },
+  "13_long_term_assessment": {
+    "score": 63.0,
+    "trend": {
+      "timeframes": [
+        "weekly",
+        "monthly"
+      ],
+      "trend": "sideways",
+      "ema_200_daily": 6550.330741877299,
+      "price_vs_ema_200": "above"
+    },
+    "business_classification": "average"
+  },
+  "14_investment_thesis": "Vadilal Industries Limited (VADILALIND) is classified as a 'average' business with a bullish technical trend. Balanced research score 65.0/100 (fundamental 60.0, technical 70.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 18.2% (>15%): capital allocated effectively.",
+  "15_thesis_invalidation": [
+    "Daily close below invalidation level 6326.46 (2x ATR under support)",
+    "Operating cash flow turning negative in the next annual report",
+    "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
+  ],
+  "16_missing_evidence": {
+    "fundamental_gaps": [],
+    "unassessed_governance": [
+      "auditor resignation history",
+      "qualified audit opinions",
+      "related-party transactions",
+      "regulatory actions",
+      "promoter pledging (source unavailable)",
+      "promoter selling (source unavailable)"
+    ],
+    "valuation_gaps": null,
+    "business_unassessed": [
+      "business model detail (needs annual report reading)",
+      "industry growth rate",
+      "market share and competitor comparison",
+      "customer concentration",
+      "supplier dependency",
+      "expansion projects / order book",
+      "management quality and corporate governance depth"
+    ]
+  },
+  "17_sources": [
+    "yahoo_finance (prices, statements, profile)",
+    "rss_news (headlines, unverified)"
+  ],
+  "labels": [
+    "strong_technical_trend"
+  ],
+  "combined_scores": {
+    "long_term": 63.0,
+    "short_term": 67.0,
+    "balanced": 65.0,
+    "risk_score_higher_is_worse": 0
+  },
+  "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
+  "automation": {
+    "generated_at": "2026-12-24 01:01 IST",
+    "source": "scheduled GitHub Actions run",
+    "rotation_data_date": "2026-12-24 00:58 IST"
+  }
+}

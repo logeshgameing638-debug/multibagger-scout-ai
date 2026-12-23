@@ -5,11 +5,11 @@
     "name": "K.M. Sugar Mills Limited",
     "sector": "Consumer Defensive",
     "industry": "Confectioners",
-    "market_cap": 2953205248,
+    "market_cap": 2969765376,
     "website": "https://www.kmsugar.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-22 19:52:20.102825+00:00",
+    "generated_at": "2026-12-23 19:31:45.029586+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -71,41 +71,41 @@
       "2026-06-30",
       "2026-09-30"
     ],
-    "_run_id": 1107
+    "_run_id": 1114
   },
   "4_technical_analysis": {
     "assessment": "sideways",
     "daily": {
       "timeframe": "1d",
-      "last_close": 32.619998931884766,
+      "last_close": 32.099998474121094,
       "emas": {
-        "ema_20": 33.36136970224095,
-        "ema_50": 32.37173666240433,
-        "ema_100": 31.14075163482518,
-        "ema_200": 29.894109339074227
+        "ema_20": 33.24123910908668,
+        "ema_50": 32.361080262863815,
+        "ema_100": 31.159746621741927,
+        "ema_200": 29.916058484696585
       },
       "smas": {
-        "sma_20": 33.66100006103515,
-        "sma_50": 31.89819995880127,
-        "sma_100": 30.889499950408936,
-        "sma_200": 29.087899980545043
+        "sma_20": 33.62999992370605,
+        "sma_50": 32.02399993896484,
+        "sma_100": 30.927999935150147,
+        "sma_200": 29.12549997329712
       },
-      "rsi_14": 47.32999382357109,
+      "rsi_14": 44.985899685126924,
       "macd": {
-        "macd_line": 0.21840053556290684,
-        "signal_line": 0.570671604847076,
-        "histogram": -0.3522710692841692
+        "macd_line": 0.0981352254093153,
+        "signal_line": 0.47616432895952393,
+        "histogram": -0.37802910355020863
       },
-      "adx_14": 22.9531742920408,
-      "atr_14": 1.8908025902539474,
+      "adx_14": 22.082738764901528,
+      "atr_14": 1.8593167454457693,
       "bollinger": {
-        "middle": 33.66100006103515,
-        "upper": 36.59926946632669,
-        "lower": 30.722730655743614
+        "middle": 33.62999992370605,
+        "upper": 36.622650770535806,
+        "lower": 30.6373490768763
       },
-      "volume_sma_20": 299353.4,
-      "relative_volume": 0.15690818945099672,
-      "support": 30.6299991607666,
+      "volume_sma_20": 297847.2,
+      "relative_volume": 0.3588047831236956,
+      "support": 30.510000228881836,
       "resistance": 38.099998474121094,
       "price_structure": {
         "structure": "uptrend (higher highs, higher lows)",
@@ -120,19 +120,19 @@
       "breakdown": false,
       "momentum_divergence": null,
       "entry_zone": {
-        "low": 30.63,
-        "high": 31.58,
+        "low": 30.51,
+        "high": 31.44,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 26.85,
-      "atr_risk_distance": 1.8908025902539474,
+      "invalidation_level": 26.79,
+      "atr_risk_distance": 1.8593167454457693,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 47.32999382357109,
-      "macd_histogram": -0.3522710692841692,
+      "rsi_14": 44.985899685126924,
+      "macd_histogram": -0.37802910355020863,
       "breakout": false,
       "breakdown": false
     },
@@ -142,7 +142,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 29.894109339074227,
+      "ema_200_daily": 29.916058484696585,
       "price_vs_ema_200": "above"
     }
   },
@@ -153,7 +153,7 @@
     "evidence": [],
     "sector": "Consumer Defensive",
     "industry": "Confectioners",
-    "market_cap": 2953205248,
+    "market_cap": 2969765376,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -164,16 +164,16 @@
       "expansion projects / order book",
       "management quality and corporate governance depth"
     ],
-    "_run_id": 1109
+    "_run_id": 1116
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 4.976744,
+      "pe_trailing": 5.004651,
       "pe_forward": null,
-      "pb": 0.83255523,
-      "ev_ebitda": 3.035,
-      "ev_sales": 0.387,
-      "peg": 0.54,
+      "pb": 0.83722377,
+      "ev_ebitda": 3.054,
+      "ev_sales": 0.389,
+      "peg": 0.53,
       "dividend_yield": 0.0,
       "industry_pe": null
     },
@@ -198,9 +198,9 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": 0.4961805517200474,
-    "current_price": 32.619998931884766,
-    "_run_id": 1110
+    "margin_of_safety_vs_base_case": 0.5042120156168697,
+    "current_price": 32.099998474121094,
+    "_run_id": 1117
   },
   "7_news_intelligence": {
     "items": [
@@ -356,12 +356,21 @@
         "sentiment": "positive",
         "relevance": "medium",
         "verification_status": "unverified"
+      },
+      {
+        "headline": "Kross, DCM Shriram Industries and 6 Other Stocks Hit 20% Upper Circuit Today; Do You Hold Any? - Trade Brains",
+        "source": "Trade Brains",
+        "published": "Mon, 19 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM3M2T0JYMXZFcEttc0U1cFQtTXlfREtNN0NzTXI2bngtTXBuYTBWajllY0pwdXJsbmdaeE1zLXNMWVR5V1ZpNkFjTFZhdUNCamNNRGh2M0ZMb0RwWnlwMmhGTUVUSnNIUWpPbi0zcWowRldYVGlhZFI2dlg1MTh0U2ZsSW9Tb2pVVUE5R3h0UXRRMGl4bWtRdFp1bExpQ3NOQVhuNlJoZXBNMHR2MXE4WmUzT2Q5YmtSVFB0cEhJeXJod3ZFdFhlTUZoZDlIM1dRYTZr?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
       }
     ],
-    "stored_new": 17,
-    "duplicates_skipped": 1,
+    "stored_new": 18,
+    "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
-    "_run_id": 1112
+    "_run_id": 1119
   },
   "8_risk_analysis": {
     "classification": "MODERATE",
@@ -371,8 +380,8 @@
         "severity": "moderate",
         "evidence": "ATR 5.8% of price (>4%)",
         "source": "computed",
-        "date": "2026-12-22",
-        "detected_at": "2026-12-22 19:52:19.776015+00:00"
+        "date": "2026-12-23",
+        "detected_at": "2026-12-23 19:31:44.692912+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -384,47 +393,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.0579645202994094,
+    "atr_pct_of_price": 0.057922642798402126,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
-    "_run_id": 1111
+    "_run_id": 1118
   },
   "9_fundamental_score": 52.0,
-  "10_technical_score": 36.0,
+  "10_technical_score": 29.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 40.8,
+    "score": 35.9,
     "technical_view": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 47.32999382357109,
-      "macd_histogram": -0.3522710692841692,
+      "rsi_14": 44.985899685126924,
+      "macd_histogram": -0.37802910355020863,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
-      "low": 30.63,
-      "high": 31.58,
+      "low": 30.51,
+      "high": 31.44,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 26.85
+    "invalidation_level": 26.79
   },
   "13_long_term_assessment": {
-    "score": 47.2,
+    "score": 45.1,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 29.894109339074227,
+      "ema_200_daily": 29.916058484696585,
       "price_vs_ema_200": "above"
     },
     "business_classification": "insufficient_evidence"
   },
-  "14_investment_thesis": "K.M. Sugar Mills Limited (KMSUGAR) is classified as a 'insufficient_evidence' business with a sideways technical trend. Balanced research score 44.0/100 (fundamental 52.0, technical 36.0, data confidence 72.0, risk 10/100 higher=worse).",
+  "14_investment_thesis": "K.M. Sugar Mills Limited (KMSUGAR) is classified as a 'insufficient_evidence' business with a sideways technical trend. Balanced research score 40.5/100 (fundamental 52.0, technical 29.0, data confidence 72.0, risk 10/100 higher=worse).",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 26.85 (2x ATR under support)",
+    "Daily close below invalidation level 26.79 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -457,14 +466,14 @@
     "attractive_valuation"
   ],
   "combined_scores": {
-    "long_term": 47.2,
-    "short_term": 40.8,
-    "balanced": 44.0,
+    "long_term": 45.1,
+    "short_term": 35.9,
+    "balanced": 40.5,
     "risk_score_higher_is_worse": 10
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-23 01:22 IST",
+    "generated_at": "2026-12-24 01:01 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-12-02 17:04 IST"
   }

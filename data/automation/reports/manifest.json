@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 01:21 IST",
+  "generated_at": "2026-12-24 01:01 IST",
   "reports": [
     {
       "symbol": "HEROMOTOCO",
@@ -39,6 +39,26 @@
         "json": "data/automation/reports/NSE_FILATEX.json",
         "html": "data/automation/reports/NSE_FILATEX.html",
         "csv": "data/automation/reports/NSE_FILATEX.csv"
+      }
+    },
+    {
+      "symbol": "VADILALIND",
+      "exchange": "NSE",
+      "status": "partial",
+      "agent_statuses": {
+        "fundamental": "partial",
+        "technical": "success",
+        "business": "success",
+        "valuation": "success",
+        "risk": "success",
+        "news": "success",
+        "scoring": "success"
+      },
+      "file": "data/automation/reports/NSE_VADILALIND.json",
+      "exports": {
+        "json": "data/automation/reports/NSE_VADILALIND.json",
+        "html": "data/automation/reports/NSE_VADILALIND.html",
+        "csv": "data/automation/reports/NSE_VADILALIND.csv"
       }
     },
     {
@@ -151,7 +171,7 @@
         "business": "success",
         "valuation": "success",
         "risk": "success",
-        "news": "success",
+        "news": "failed",
         "scoring": "success"
       },
       "file": "data/automation/reports/NSE_LUPIN.json",
@@ -179,26 +199,6 @@
         "json": "data/automation/reports/NSE_KMSUGAR.json",
         "html": "data/automation/reports/NSE_KMSUGAR.html",
         "csv": "data/automation/reports/NSE_KMSUGAR.csv"
-      }
-    },
-    {
-      "symbol": "HMVL",
-      "exchange": "NSE",
-      "status": "partial",
-      "agent_statuses": {
-        "fundamental": "partial",
-        "technical": "success",
-        "business": "success",
-        "valuation": "success",
-        "risk": "success",
-        "news": "success",
-        "scoring": "success"
-      },
-      "file": "data/automation/reports/NSE_HMVL.json",
-      "exports": {
-        "json": "data/automation/reports/NSE_HMVL.json",
-        "html": "data/automation/reports/NSE_HMVL.html",
-        "csv": "data/automation/reports/NSE_HMVL.csv"
       }
     }
   ]
