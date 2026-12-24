@@ -1,7 +1,7 @@
 {
   "symbol": "TMCV",
   "exchange": "BSE",
-  "updated_at": "2026-12-24 01:00 IST",
+  "updated_at": "2026-12-25 00:49 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "Tata Motors Limited",
   "scores": {
     "fundamental": 52.0,
-    "technical": 24.0,
+    "technical": 30.0,
     "data_confidence": 66.0,
     "risk": 0.0,
-    "long_term": 43.6,
-    "short_term": 32.4,
-    "balanced": 38.0
+    "long_term": 45.4,
+    "short_term": 36.6,
+    "balanced": 41.0
   },
   "classification": "attractive_valuation",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 6,
         "max": 10,
         "detail": [
-          "P/E 23.8 (no industry benchmark): value 23.8 vs threshold 25"
+          "P/E 23.9 (no industry benchmark): value 23.9 vs threshold 25"
         ]
       },
       "industry_growth": {
@@ -103,7 +103,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 41: 0.0/7 (value 40.7 below all bands)",
+          "RSI 44: 0.0/7 (value 43.5 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -111,7 +111,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.433 below all bands"
+          "relative volume: value 0.687 below all bands"
         ]
       },
       "price_structure": {
@@ -122,10 +122,10 @@
         ]
       },
       "support_resistance": {
-        "points": 4,
+        "points": 10,
         "max": 10,
         "detail": [
-          "near support: watch for breakdown or bounce confirmation"
+          "price mid-range between S/R (43% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "274 validated daily bars (value 274 vs threshold 200); providers may delay quotes ~15 min"
+          "275 validated daily bars (value 275 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -204,11 +204,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 40.745861742499336,
+    "rsi_14": 43.503737365781646,
     "breakout": false,
     "breakdown": false,
     "support": 380.25,
-    "resistance": 463.95001220703125,
+    "resistance": 444.95001220703125,
     "trend": "sideways"
   }
 }

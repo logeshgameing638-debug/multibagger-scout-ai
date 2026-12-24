@@ -5,11 +5,11 @@
     "name": "Vadilal Industries Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 56809013248,
+    "market_cap": 56072261632,
     "website": "https://vadilalgroup.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-23 19:31:22.985414+00:00",
+    "generated_at": "2026-12-24 19:26:24.909914+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -78,36 +78,36 @@
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 7725.0,
+      "last_close": 7903.5,
       "emas": {
-        "ema_20": 7305.277782621969,
-        "ema_50": 7233.9781963630885,
-        "ema_100": 7037.464262563704,
-        "ema_200": 6550.330741877299
+        "ema_20": 7362.251327134162,
+        "ema_50": 7260.233953368458,
+        "ema_100": 7054.613485087813,
+        "ema_200": 6563.795254721483
       },
       "smas": {
-        "sma_20": 7312.375,
-        "sma_50": 7201.07,
-        "sma_100": 7293.92,
-        "sma_200": 6275.53099609375
+        "sma_20": 7362.775,
+        "sma_50": 7215.9,
+        "sma_100": 7300.27,
+        "sma_200": 6290.32599609375
       },
-      "rsi_14": 62.19698464510493,
+      "rsi_14": 65.57010319963854,
       "macd": {
-        "macd_line": 68.47766940705515,
-        "signal_line": 44.367189946106706,
-        "histogram": 24.11047946094844
+        "macd_line": 107.40866071880737,
+        "signal_line": 56.975484100646845,
+        "histogram": 50.43317661816052
       },
-      "adx_14": 13.882678331215896,
-      "atr_14": 250.7676776564524,
+      "adx_14": 15.895152198228505,
+      "atr_14": 262.2128435381344,
       "bollinger": {
-        "middle": 7312.375,
-        "upper": 7842.720852895979,
-        "lower": 6782.029147104021
+        "middle": 7362.775,
+        "upper": 7917.3460029997705,
+        "lower": 6808.203997000229
       },
-      "volume_sma_20": 13637.0,
-      "relative_volume": 3.1274473857886633,
-      "support": 6828.0,
-      "resistance": 8050.0,
+      "volume_sma_20": 15448.8,
+      "relative_volume": 2.630819222204961,
+      "support": 6853.0,
+      "resistance": 8061.0,
       "price_structure": {
         "structure": "consolidation / mixed",
         "higher_highs": true,
@@ -119,21 +119,21 @@
       "trend_strength": "weak",
       "breakout": false,
       "breakdown": false,
-      "momentum_divergence": null,
+      "momentum_divergence": "possible bearish divergence (price new high, RSI lower high)",
       "entry_zone": {
-        "low": 6828.0,
-        "high": 6953.38,
+        "low": 6853.0,
+        "high": 6984.11,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 6326.46,
-      "atr_risk_distance": 250.7676776564524,
+      "invalidation_level": 6328.57,
+      "atr_risk_distance": 262.2128435381344,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 62.19698464510493,
-      "macd_histogram": 24.11047946094844,
+      "rsi_14": 65.57010319963854,
+      "macd_histogram": 50.43317661816052,
       "breakout": false,
       "breakdown": false
     },
@@ -143,7 +143,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 6550.330741877299,
+      "ema_200_daily": 6563.795254721483,
       "price_vs_ema_200": "above"
     }
   },
@@ -156,7 +156,7 @@
     ],
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 56809013248,
+    "market_cap": 56072261632,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -171,13 +171,13 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 23.845945,
+      "pe_trailing": 23.536688,
       "pe_forward": null,
-      "pb": 5.709227,
-      "ev_ebitda": 17.116,
-      "ev_sales": 3.17,
-      "peg": 0.51,
-      "dividend_yield": 0.58,
+      "pb": 5.6351843,
+      "ev_ebitda": 16.895,
+      "ev_sales": 3.129,
+      "peg": 0.55,
+      "dividend_yield": 0.54,
       "industry_pe": null
     },
     "valuation_view_vs_industry": null,
@@ -201,14 +201,177 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -6.364924198347753,
-    "current_price": 7725.0,
+    "margin_of_safety_vs_base_case": -6.535104000212487,
+    "current_price": 7903.5,
     "_run_id": 1068
   },
   "7_news_intelligence": {
-    "items": [],
-    "stored_new": 0,
-    "duplicates_skipped": 19,
+    "items": [
+      {
+        "headline": "Vadilal Industries Limited Market Cap \u2013 BSE:VADILALIND - TradingView",
+        "source": "TradingView",
+        "published": "Wed, 23 Dec 2026 21:29:56 GMT",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uLWdFR3ctYlBDNEVBdlEzRk01endaZFd6Nmpoa2xwY1NsV01xSFVsc3AxaGFoQkRqbzZWVTIwb3kxWC0wWFk2aWgweE5tenJvYkhhRHpFcEtXM3dyREtrTUltMFl1c2JKV1hDQ2F2S0FkNlJnaGlTcnBsMDEzdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal Industries AGM approves FY26 financials, director reappointment - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Tue, 22 Dec 2026 11:57:18 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaG5MelNoZmNLa3oxMTVabV95VzhuYU5BOFFsaHdQdE5sbTAtdEF3bU9peEhnekJGTzlSd29qWE9uNjU4ekljaktGSUZtbjZBODNLaTVaS2xtMnJoZF96dENkLW5pQkZMYnRKT0RaRk1ReFdBZlY5MU9YSTZEZ0xicXZCMEFVUmg2VUZtSGJBblJKOHFVSDRIUlN3a3RoWXZBNFN5UjhUUHV4Q1A2bk5KdXBNS0ZuWXNSd3BVZXNWWTlTY21Fenc?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal Industries Limited Stock Price Prediction: Today, Tomorrow, Next Week (VADILALIND/INR) - Traders Union",
+        "source": "Traders Union",
+        "published": "Sat, 19 Dec 2026 01:36:42 GMT",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3lDb1NQV2dUa3FrZzJlbEw4eVVnZ1RGb2NVbmFodXRTckRiak9QQTM3VGprdnMzcHVCZDgxLTdwMDNRMVlIQjFhRnNLdEQtQ0ZIQlJzdUVfSGVpTUM0WE11S28zc2dHelVIXzVydlBkRVpMYUg4a3lUUmJoSkJyZjN5UQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal FY26 standalone profit falls, dividend rises to \u20b943 - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Sat, 19 Dec 2026 12:42:24 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenVQd3JVZG9RWHplaHBoLV9fQXc1b2d5RzZtQ1R5VlVQdWh6THJRUmNBS2ZZOTJMM04wcWJlYV9WTVhsRG5oODE2Z2plN1d6U1BxaVVNU3MwOEZxa1BVRW5qQlRrVEtpdV9Mckxqb3dZNm9RcU93WW93V3d6cDRfSUxBR2xEemxKVkUtLWNHS1NXVC1tNFFSUnhJVW5IeTdPZ3hpQl9zS3NqNGw1aktOc1hIMGFOc0VJdzNmcGR5VmZFQQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal Industries Limited (VADILALIND/INR) Stock Price History & Data - Traders Union",
+        "source": "Traders Union",
+        "published": "Sun, 20 Dec 2026 06:40:38 GMT",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HWjJ1X1NROVdnYlc4eWdqWjd6V2k2WUo3UXVkODJoTVlXem9JTkZpdnRaTVp3eDlqN3Z5OEMxMFp3V1pUOTBYNDA0WjNsVzlRX08tbzJzODFwM0VfQlgwR1ZOTDFsT0x6b2lUWUJPdENoTVU?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal Industries Credit Rating Affirmed at IND A+ - Kalkine India",
+        "source": "Kalkine India",
+        "published": "Tue, 15 Dec 2026 11:22:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWWxEYVhXWmJiRnVpcksyelRLdU5IajdsTDY4Sjk4eWF6YXIwX3ZSZkNuUjFHZ3V4NkJTZE1idHZOQ21rVVRvRHpmNnBwQjl0WVYwbW9NTjJyeVk4clFNbDlkWEtBYmpiZ1FEZkFHN1lmbWt0eXdXMFFuRGlNYnAtSldRZlZxNWJ5MmVLU3o5d1FnTVFtbjNid3BkWnB4SXp6VHo2RjFhMmdEZzFNb05rTWljSjhuSnp5d3UwR1htNTVNZkk?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal Enterprises AGM passes five resolutions, rejects related-party deal - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Sat, 19 Dec 2026 02:13:39 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3ZWbDhkWmt1V19YR092QVlkanA4Sm5xMGJzNWE2aWpJTEo4RWNSLTVwbGE1V09ReU80aURLZTlqcHd1Z2hKd0EzLUVhNEpJVVRMYW9lak1pMWpzTTdCSFF6aU52MlQwVl9vU3E0MGhIVTlwTWVMd3RqaVJyejhvdElGS3hDdXBJQUI1TDZfTGpUb1ZlTFlQRWhFeTQ1SUJlVU9OYUswcUtvcmR0RE9TOFp0N2pya1JWbDZBLQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Is Vadilal Industries (NSE:VADILALIND) A Risky Investment? - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Thu, 22 Jan 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdDJtenpMenJUT3A0eElzbVpHX01BX2tZUl82d2kzblBGWERybU5fSXU3a1lzbF9fMk1RSlJBYjV1d0F0T0s5S0pqeWZydThLTnNrQlFPQk1uMTlac2xJU19pVjdMaDZycW80X1JjMlcyYmlRZ1J6eUNFNzdxVVg2b1VEY3A4MzZnNmd4UmpmSGhSREltZGFjMHBINVM3dkNMVTI5Y1JvbVBVOFg0bkhheGI3bVpScWlreXQ2ZE5kb0d6SW5IbnhtTWNWUnNMSHh1emNDSnhORS1SNlpsa3V6TWsyWHk2UGY2SHp4YdIB8gFBVV95cUxQaU5hWmpGTlZKMUg4ODN6Z29BN3hLbklhbERtcVRlZDVJdjRQSnJkelBGZU91WmlsVFZISWRCd0VYRW16bVhhckZtdHlQeWtfZjFKM2E2bDlHai02c2pjdVFuUFAwUHBaa2ZhaTVTX2NaYmpHMDNGemhfMEFvQUpEWm1GeDBzMzQzdkF2WlN6QU1wMWZ0MnlWNlJkNE83RE9JSy1WR1M5Yko4Mm0xZTJscEtjZW5KQ25BN01hSDl6bFBUNkRsdTVXanZHcDZray1WSjVUeVJKNGtGWU5qUU5rc3lQTTRjSGpHanRQXzlVZThmZw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal Industries Share Price - Upstox",
+        "source": "Upstox",
+        "published": "Sun, 24 Oct 2021 05:41:12 GMT",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxMktVTng4bjMzZUtYUkhwTTVDLU5nb0FCZUphb0tiV3dPMWtxeGdXRVRJS3NoWE5LR3hEMzJmbnpCSnV1UkctOXlDUFQzUHdQSnVqXy1aMmlva3ZhT0VRT3Fqb3hSUHJ2eEV1cFlR?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal Industries Limited (VADILALIND.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "source": "Yahoo! Finance Canada",
+        "published": "Sun, 06 Aug 2017 12:52:40 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBma3Z6OU96c2ZiMHp4M1F5aVVreW8zWkpXR1I5ZnpoWUtwekhsdVZnOXdWcmwxbmZfdmxHcGduTEFBTDFGYldJNHI2VnFNVW10bkU1OXNPTUt3NHFlZ2c?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal Industries shares transcript of Dec 2 investor call - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFVhSzZtR3NrR0V1NXdfdkpRNmFhMU9CVEFXajRXX2N6b0NNSHc4RG52dm14enBuVFhVMTI1Nk1aRXZJR2dCSlJtLTJ4Y1RVVk9rQ3h0bmZrSERYV0lIQmp3NHhiWXlEdmNqdW9ycC1ZRUM2VmJkOC1GWjVTcm43T2lPY21ybzFCTkcyTEYxcDVudmFSanFTSkVLSjJaMUVQU1hydndGR2Y?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "VADILALIND Stock Price and Chart \u2014 NSE:VADILALIND - TradingView",
+        "source": "TradingView",
+        "published": "Sun, 23 Jul 2017 22:06:33 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yT2VIal80ZHRDU3I5Qzk2RlF6djY3Tm1CZVFJQ2NCOHBJVk9rVmQyeHl3SU9odFk4LU9LWms5RS1iNTh6UUZxZk5SaDRCODBSS0VTbFh2WkVJUk8tU2tJQg?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal Industries (NSEI:VADILALIND) - Stock Analysis - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Sat, 02 Dec 2017 07:00:35 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzdPeWZualJMeG5Nd0NPTXN1Y2dlVlo1SjZucGJTaDVzUV80U2RWNkM4T3hzd2pYZXduVmIyUDZWWUVrOWp0M1F1X2pzNXpudmh4Ym56MnMzRm00cVFZWFd4ZS1uWFJ4WjJZTXVCcUhOcDRzTThyUGtTODRVMF9fMzNMVVFmR2JPQ1A3bDNLckJHNmNoZHVTOGxR?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal Industries shareholders approve supply agreement with related entity - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOHVBbENJbmRuakVERXpiczhBWnF6LTQ0YXFHU0daOFlKcmltS2Y4Wm8zTEFETXlacUZfSE1Mb285aUxSd3ZxdnhxOGptdTdWUmtUenc2c2g3VEFMa0Z6T0RVVkdTSDZwenNzdDJrYi03dnZQQmgwQms2cFNnYkkxbTNjY3ljTTU1Ykg3dHNoQVNINGVSbnZCeEpfSlNuaWx6OVNoM0pfZGYwdjVxTWc2VFUzU1ZxN2oxc1Mw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "MANORAMA Stock Price and Chart \u2014 NSE:MANORAMA - TradingView",
+        "source": "TradingView",
+        "published": "Fri, 01 Jul 2022 16:51:13 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lMEhEZTFvS0tGclBJQ1Z1QlV2Z0Y2dFYyaHE3WkVvM014dHNabnBmRkMtUkpXandyYkZwUEtLYm54Z1NUdFUtd09aTHhJN2dUUXBTa0JaYm55SWY0aVE?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal Enterprises files revised EGM voting results after XBRL error - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2J4bFQ0cmFidFl6d1p6WmNVV29NV0QtY255NE5DMEVjbllscU02WGYyYW9HQUdOZFBLOG82cUc3eXFJTkR6QVozc3g1SmNXcHlBRHNWOV82ZlJ0MmNPbFNibHZ0Nk9kdXRZQVFNM3hDUnFkNENMWG1wbGptT2N1a0pIQVBOazZ6RDNTakVoUmM3MFcxTG1GdnVRQ1pIOWV6M2lNMURnR0E3eUl2RjR3SXpLOWFvdWpDSmt4aA?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Gandhi transfers 10.64% VEL, 3.71% VIL stake to IVG Trust - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWVnUmgycGFvTDFfb1A0V2lnclNFelBDakVXZzI3akVVVUxaZW05UGFIcUNzZllPS0NvV0xIM3VzYXpKb3hjRmt5cjFTOWF0RnlVaXZERVBwMGVrN1M2Rm5XWXBERnZwdzVWc3VOQ0JuNjZYeEpfN0RMcmxNVFZ3a1VEcExTMmNmS0pTUlllMXlJemJjV3lmVjhfbzcxYl9Ma2FMbTlkcm1lQ3Z2YVVsc1l5RGEyZw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "low",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Vadilal Industries Appoints Nagarajan Sivaramakrishnan as Interim Chairman - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Tue, 12 May 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZGZkd1dfSnpWOFdoOTJWTkRBamYyWmFIWnE4d2plSWVxNXRMcW1OR0U3OWlCYW9hVTByQWJ4TGwwX0dEYlpJc0pXLWg1X3RMZUExV3Z0YmE1WUZsTEJIWUZQVjhQVVhoZG1PUzR1MmgzVlZuQlhqak16bzhtbjBiZjdLS3ZEM0liRWRyS19uaEJydzF2ejJ0QmRpampnQ3l4aHNyWDdmM2ZzYVRJZTdZeTVhZklIWGdMQzc1Ylh2eldmUkIzWFZ6TW1PMVVURm1XZnBsdDZGcjFOS0ZHUFN0M0c0cGRQTXls?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      }
+    ],
+    "stored_new": 18,
+    "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
     "_run_id": 1070
   },
@@ -224,47 +387,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.03246183529533365,
+    "atr_pct_of_price": 0.03317680059949825,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1069
   },
   "9_fundamental_score": 60.0,
-  "10_technical_score": 70.0,
+  "10_technical_score": 66.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 67.0,
+    "score": 64.2,
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 62.19698464510493,
-      "macd_histogram": 24.11047946094844,
+      "rsi_14": 65.57010319963854,
+      "macd_histogram": 50.43317661816052,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
-      "low": 6828.0,
-      "high": 6953.38,
+      "low": 6853.0,
+      "high": 6984.11,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 6326.46
+    "invalidation_level": 6328.57
   },
   "13_long_term_assessment": {
-    "score": 63.0,
+    "score": 61.8,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 6550.330741877299,
+      "ema_200_daily": 6563.795254721483,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
-  "14_investment_thesis": "Vadilal Industries Limited (VADILALIND) is classified as a 'average' business with a bullish technical trend. Balanced research score 65.0/100 (fundamental 60.0, technical 70.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 18.2% (>15%): capital allocated effectively.",
+  "14_investment_thesis": "Vadilal Industries Limited (VADILALIND) is classified as a 'average' business with a bullish technical trend. Balanced research score 63.0/100 (fundamental 60.0, technical 66.0, data confidence 72.0, risk 0/100 higher=worse). Supporting evidence: ROE 18.2% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 6326.46 (2x ATR under support)",
+    "Daily close below invalidation level 6328.57 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -297,14 +460,14 @@
     "strong_technical_trend"
   ],
   "combined_scores": {
-    "long_term": 63.0,
-    "short_term": 67.0,
-    "balanced": 65.0,
+    "long_term": 61.8,
+    "short_term": 64.2,
+    "balanced": 63.0,
     "risk_score_higher_is_worse": 0
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-24 01:01 IST",
+    "generated_at": "2026-12-25 00:56 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-12-24 00:58 IST"
   }

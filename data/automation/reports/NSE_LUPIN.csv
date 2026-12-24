@@ -2,14 +2,14 @@ section,metric,value
 profile,symbol,LUPIN
 profile,name,Lupin Limited
 scores,fundamental,61.0
-scores,technical,65.0
-scores,data_confidence,70.0
+scores,technical,58.0
+scores,data_confidence,72.0
 scores,risk,0
-scores,long_term,62.2
-scores,short_term,63.8
-scores,balanced,63.0
+scores,long_term,60.1
+scores,short_term,58.9
+scores,balanced,59.5
 scores,weights,"{'long_term': '0.7F+0.3T', 'short_term': '0.7T+0.3F', 'balanced': '0.5L+0.5S'}"
-classification,labels,strong_technical_trend
+classification,labels,neutral
 growth,sales_growth_1y,
 growth,sales_cagr_3y,
 growth,sales_cagr_5y,

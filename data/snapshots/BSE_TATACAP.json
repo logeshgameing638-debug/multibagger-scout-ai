@@ -1,7 +1,7 @@
 {
   "symbol": "TATACAP",
   "exchange": "BSE",
-  "updated_at": "2026-12-24 01:01 IST",
+  "updated_at": "2026-12-25 00:49 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -9,14 +9,14 @@
     "business": "success",
     "valuation": "success",
     "risk": "success",
-    "news": "failed",
+    "news": "success",
     "scoring": "success"
   },
   "name": "Tata Capital Limited",
   "scores": {
     "fundamental": 19.0,
     "technical": 34.0,
-    "data_confidence": 70.0,
+    "data_confidence": 72.0,
     "risk": 30.0,
     "long_term": 23.5,
     "short_term": 29.5,
@@ -71,7 +71,7 @@
         "points": 6,
         "max": 10,
         "detail": [
-          "P/E 23.8 (no industry benchmark): value 23.8 vs threshold 25"
+          "P/E 24.0 (no industry benchmark): value 24 vs threshold 25"
         ]
       },
       "industry_growth": {
@@ -101,7 +101,7 @@
         "points": 4.0,
         "max": 15,
         "detail": [
-          "RSI 46: 4/7 (value 45.7 vs threshold 45)",
+          "RSI 45: 4/7 (value 45.4 vs threshold 45)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
@@ -109,7 +109,7 @@
         "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 0.057 below all bands"
+          "relative volume: value 0.0487 below all bands"
         ]
       },
       "price_structure": {
@@ -123,7 +123,7 @@
         "points": 10,
         "max": 10,
         "detail": [
-          "price mid-range between S/R (66% of range)"
+          "price mid-range between S/R (68% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -136,13 +136,13 @@
     },
     "data_confidence": {
       "source_reliability": {
-        "points": 10,
+        "points": 12,
         "max": 25,
         "detail": [
           "yahoo_finance: ok",
           "nse_archives: failed/unused",
           "bse_site: failed/unused",
-          "rss_news: failed/unused"
+          "rss_news: ok"
         ]
       },
       "completeness": {
@@ -163,7 +163,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "294 validated daily bars (value 294 vs threshold 200); providers may delay quotes ~15 min"
+          "295 validated daily bars (value 295 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -203,11 +203,11 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 45.6877045292912,
+    "rsi_14": 45.3654951009574,
     "breakout": false,
     "breakdown": false,
     "support": 297.5,
-    "resistance": 354.70001220703125,
+    "resistance": 353.1499938964844,
     "trend": "sideways"
   }
 }

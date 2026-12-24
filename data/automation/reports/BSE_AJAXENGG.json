@@ -5,11 +5,11 @@
     "name": "Ajax Engineering Limited",
     "sector": "Industrials",
     "industry": "Farm & Heavy Construction Machinery",
-    "market_cap": 85631148032,
+    "market_cap": 86111674368,
     "website": "https://www.ajax-engg.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-23 19:31:36.672008+00:00",
+    "generated_at": "2026-12-24 19:26:37.939160+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -79,36 +79,36 @@
     "assessment": "bullish",
     "daily": {
       "timeframe": "1d",
-      "last_close": 717.2000122070312,
+      "last_close": 748.4500122070312,
       "emas": {
-        "ema_20": 632.5197020248632,
-        "ema_50": 604.2807728365257,
-        "ema_100": 587.5517686765605,
-        "ema_200": 577.759856479173
+        "ema_20": 643.5606839469745,
+        "ema_50": 609.9344684981141,
+        "ema_100": 590.7378725088471,
+        "ema_200": 579.458265988903
       },
       "smas": {
-        "sma_20": 622.2624969482422,
-        "sma_50": 589.0679992675781,
-        "sma_100": 583.295,
-        "sma_200": 556.2747492980957
+        "sma_20": 629.3174987792969,
+        "sma_50": 592.6139990234375,
+        "sma_100": 585.0145001220703,
+        "sma_200": 557.5909992980957
       },
-      "rsi_14": 74.09067533849208,
+      "rsi_14": 77.64748967902591,
       "macd": {
-        "macd_line": 25.577199809486046,
-        "signal_line": 17.92991047659504,
-        "histogram": 7.647289332891006
+        "macd_line": 31.585236157749137,
+        "signal_line": 20.66097561282586,
+        "histogram": 10.924260544923275
       },
-      "adx_14": 36.56784998600195,
-      "atr_14": 30.71372578136092,
+      "adx_14": 38.45096297402413,
+      "atr_14": 31.777033698484694,
       "bollinger": {
-        "middle": 622.2624969482422,
-        "upper": 698.9831625926297,
-        "lower": 545.5418313038547
+        "middle": 629.3174987792969,
+        "upper": 724.0906153843792,
+        "lower": 534.5443821742145
       },
-      "volume_sma_20": 9943.15,
-      "relative_volume": 2.6260289747212906,
+      "volume_sma_20": 11041.75,
+      "relative_volume": 2.135349921887382,
       "support": 581.2000122070312,
-      "resistance": 717.2999877929688,
+      "resistance": 753.9500122070312,
       "price_structure": {
         "structure": "uptrend (higher highs, higher lows)",
         "higher_highs": true,
@@ -120,21 +120,21 @@
       "trend_strength": "strong",
       "breakout": false,
       "breakdown": false,
-      "momentum_divergence": "possible bearish divergence (price new high, RSI lower high)",
+      "momentum_divergence": null,
       "entry_zone": {
         "low": 581.2,
-        "high": 596.56,
+        "high": 597.09,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 519.77,
-      "atr_risk_distance": 30.71372578136092,
+      "invalidation_level": 517.65,
+      "atr_risk_distance": 31.777033698484694,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 74.09067533849208,
-      "macd_histogram": 7.647289332891006,
+      "rsi_14": 77.64748967902591,
+      "macd_histogram": 10.924260544923275,
       "breakout": false,
       "breakdown": false
     },
@@ -144,7 +144,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 577.759856479173,
+      "ema_200_daily": 579.458265988903,
       "price_vs_ema_200": "above"
     }
   },
@@ -157,7 +157,7 @@
     ],
     "sector": "Industrials",
     "industry": "Farm & Heavy Construction Machinery",
-    "market_cap": 85631148032,
+    "market_cap": 86111674368,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -172,12 +172,12 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 37.74332,
-      "pe_forward": 26.273508,
-      "pb": 5.6933665,
-      "ev_ebitda": 27.743,
-      "ev_sales": 3.464,
-      "peg": 1.73,
+      "pe_trailing": 32.866814,
+      "pe_forward": 26.420944,
+      "pb": 5.7253156,
+      "ev_ebitda": 27.921,
+      "ev_sales": 3.486,
+      "peg": 1.99,
       "dividend_yield": 0.0,
       "industry_pe": null
     },
@@ -202,12 +202,39 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -0.4481451244386565,
-    "current_price": 717.2000122070312,
+    "margin_of_safety_vs_base_case": -0.51124402902379,
+    "current_price": 748.4500122070312,
     "_run_id": 1096
   },
   "7_news_intelligence": {
     "items": [
+      {
+        "headline": "Earnings call transcript: Ajax Engineering shares rise on Virya deal in Q3 2027 - Investing.com India",
+        "source": "Investing.com India",
+        "published": "Thu, 24 Dec 2026 08:09:40 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOalhqWGNGb3dYS3lMd2piS2VodE1JODRBVzc5UlhDYWlacEJEVHJqVmxCYzFsV1EyaWFjRGJ1OV9iT3gtdG5RdlJZbHJaaFctVTZSSC0tWUF5UC0zcWZnMUhBNlJxdTdzMG5Jb19rTDZKbktLTUd4aDF6Q0UydVpyN0tJWjlXYWMxSXVKVURKeVp5Y2pnSGhaQUktMkVnLXE1UVR3cDIwaTRtNEJSdkZjNmhTVVJYa2J5cUx2WlJPTkV0d2NoM3c1dm1tb2RKMlFadGlPZGNn?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Ajax Engineering (NSEI:AJAXENGG) - Stock Analysis - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdEliNlhUZlF3QTZHcHR3MkVPVG5nNTdweGhqNXFMODF3ZEYwdDQ2Y0Z0WGFBLVZKS3l2V2NxLWJzTll5THNqSE5SWmc5d1NVOS1mUjRTcFpMOVZkSnhfR09oV3I1dk9nZ3JyV2tTd0dHUjBPVlRlNmFtcU80amJXMERjVnE5QW1sM1E?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "AJAX ENGINEERING LIMITED 52 Week High Streak, Valuation View - Univest",
+        "source": "Univest",
+        "published": "Thu, 24 Dec 2026 03:57:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDZEV241QUdTTDlWVkZsQ0gxWDB2TmNLSXFDNmVSWUZUSTh5ZEdGS054WUhzLU5FdzVFbjZuR0hWemxmRnV4ckF6d09GRVRiMWFjOTlIOXJBUE04YVl1aTZkYUZwLU1pdW5UN3I5WVNtT3BPcDZBWHczX2xuYWtsMTB3bHduNHlGOUtQQ3BfbmZBQjg?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
       {
         "headline": "Ajax Engineering Limited completes Rs 913 crore 85% Veerya stake - Multibagg AI",
         "source": "Multibagg AI",
@@ -215,15 +242,6 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTGRlWnBDRFhwcVYzMWpuYm94WmtmSFVOYUFaNDN0WTQ1QjRzRlpITjF4QmpicHJ5SUdKcDJITHpqWXBTSktfVkJydDhmaFVIWkN3OXNXRnJOODNXME5YekJlQ3p3OWgwODFOWThsRWpaNW1ySzNyZGdmTVN2Ny1aenVvMk1DSk5RaEJ2bExxQUk0WVYtdlpNOHgtSFVZZw?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Ajax Engineering releases Q1FY27 earnings call transcript with key insights - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Sat, 19 Dec 2026 00:39:10 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVIwQ20wdjFCTDM2RXNXenN5SXNXRlNfZ1RPVUR4U3FIelRVTUt1T0VpcWZuQklCYnBzVXVkUk8yREo0WGpFcjdIY2RvQkl0MmxoN3dHQkFEVGZCWGozMDNaMTdERGZLV3hvdVE1TkVkb1l1RU44TFU2QWdJRXNjSDM5YzBuc2d2TThtVmJYV2lFVzNfcXVhZ0I5SC1qaTBobWVFU3p0X09rcXlTUXdmVzlVaDZINEU5OXc?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -245,19 +263,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "AJAX ENGINEERING LIMITED (AJAXENGG) 52 Week High Streak: Second Straight Session - Univest",
-        "source": "Univest",
-        "published": "Wed, 16 Dec 2026 07:56:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUVh3ZXYyVkRMX1JlV081dDY5TTRzZTNISlAwMkZMYUFtZTRyeGw3WTktN2tJLWx5SFM2aHQ0TllOMnp3SHlpQnZOQXJmdDM5Ykx4VmhIQUxWOHFyVS0tSzJnNUtwak8tbEt6d3Y4MFM2S2hvNHNoS2JkbGxLMi16dTZkdTJveHBGTTNka09femZZUm9hZXFiVWF3?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Ajax Engineering acquires 85% stake in Veerya Attachments for \u20b9913 Cr - scanx.trade",
+        "headline": "Ajax Engineering appoints Ganesh B J as interim CFO effective Dec 4 - scanx.trade",
         "source": "scanx.trade",
-        "published": "Mon, 21 Dec 2026 16:04:54 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOazBXSXljcXQ5OUF5bW9PM1lHTkpmTWdjVjhVNXN3VUotZ0hoQUtEek5sX2dMQjk0RlFhUEdDQ0NITnlMU3p1Z1JwN011T1BHZElkc2R0c1pzd1pua0hhdWlyRGVvbHBKZk5oVEd5Ykx4NUdZMC0wRE81azNqV3cwaGZINUNRUUFMVmxyaDhSQVc3OHdrRy1qT0s0eFhtT1BvbGV0NjZNYkpYVTRxYnY0aElNTkZzM3BfVm1R?oc=5",
+        "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM01lNjNPUGVLTi05ZVcydUxTTTlqYWJ3ZHVuTG5SRGZKTDluNDNoNm5GZVZVV2NzcTIxUU1jQlh3c19lemxpa0ZvWHBFQVVxZHRjTmVvMDM2NEU5MjB4N241N0F0cTdOOUpXTi05QkxZMC16R2ZXTXdxTEVNaGtmZGJmQUdaNktvZTFqcWZZdXZuSHhXa3NPQ3FpcjJlaUxGcDdWYkU0XzU1ZFNVd0s4Zi1JbkxkR1B4VndMdTNB?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -272,8 +281,8 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Ajax Engineering Limited Announces Appointment of Ganesh B J as Interim Chief Financial Officer, Effective December 04, 2026 - www.marketscreener.com",
-        "source": "www.marketscreener.com",
+        "headline": "Ajax Engineering Limited Announces Appointment of Ganesh B J as Interim Chief Financial Officer, Effective December 04, 2026 - marketscreener.com",
+        "source": "marketscreener.com",
         "published": "Fri, 04 Dec 2026 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONkJad1N5cF9kMWZNUHQ3WmxMVllGeXF3Q2xMMG9Ib0dFcW4wbm1sazFSbTJmY3E3VHJ1Y05qLVpNckhHcGFnbzdxSE94WXZUZUctYVQzTXRucTlUQnVnMnVfbXZkOHNCa0lWcExYc0JKSnd2bFowSWoxZXdkMVBUSjR2RHB4V1JxRWJLdDRfVkxmOGVxQ0YzN2loc2Z0b2NwRERZZmNrZjdfOFNkNXhaMVJNTHMtVGROY0dsV0tGTmZJVFVFZ3JyUkg4dXN2VXBnR05CT1VnYmI3MzMwTHd6cjIyUXp2aEU?oc=5",
         "sentiment": "neutral",
@@ -290,55 +299,19 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Ajax Engineering Approves \u20b9913 Cr Deal; Shares Rise 5.91% - HDFC Sky",
-        "source": "HDFC Sky",
-        "published": "Wed, 16 Dec 2026 05:54:46 GMT",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UMUtsUDNZX3RaSF94ZXozTUZsWFN1b2FqYnBFTjQ5YkplaERweXBRM1lPM0NiejBUVHVXbVF5MjFId1VSOHI3TEZ4OVFVd2VxNGV2aDhGXzhzZ08tSndoOEN3M2REZUdaUGFuYk0tNW8zeUltUjd2VF95dDk?oc=5",
+        "headline": "Ajax Engineering Acquires Veerya Attachments to Enter the Global Construction Equipment Attachments Market - Howl.Link",
+        "source": "Howl.Link",
+        "published": "Wed, 16 Dec 2026 16:36:14 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1rTjNNeWpUWU0wWDlQSG1nUnNFWGl3dG5nWncyQ3JIVVJWYlRiWFNmYVhoZjJVM1BxSjBj?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
       {
-        "headline": "AJAX ENGINEERING Share Price: 52-week high and sector view - Univest",
+        "headline": "AJAX ENGINEERING LIMITED (AJAXENGG) 52 Week High Streak: Second Straight Session - Univest",
         "source": "Univest",
-        "published": "Mon, 14 Dec 2026 03:55:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdm01a0RIRmtpVUFtZWg3Z0F6RFlydTJqQVRqeVFGWnlaVkZYN1FMTDRuamlKUi1zaW1uUW4xZFFFQVc4a1RtRDJWVVZzLWxMbGlmME1UT0JxWkFvS2U0QWd2YVpJSFRmY1k0SVZGekgxbEFsSGhMbXlic3VtZEN5S1RaOWsxR1dOWnJ1QlRWQWZpOUk?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Ajax Engineering (NSE:AJAXENGG) Re-Files Q2 and H1 FY27 Results at NSE's Request - Kalkine India",
-        "source": "Kalkine India",
-        "published": "Mon, 14 Dec 2026 09:13:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOG1KeUpPOE1SUlNfaWNVeWRZeF9WaWRzSUU1VWloU2pkN1FpSmdqUzVmRmJIQ2Z5SHJfQ2F6dmtqMWZhT0JJT0VZblVpZkJmQ3loZWhnSGswNTYyanV4VDhEbUtfSk9zRWNaWnFyRzRieVhmWjlsSXZsUjJiNnFodjBDVTk1NGhITmdUMU5qdTRSOUFLR2p4cjNlZzVDd0M1UzhjMjlmaGRxQ2NBaGphRmxTRkxpRzRwa1dPeTIwZUc4WmJuSGRUa2RRWU5fNk1MYzloR2JFczh5LXpzMVN2VmxPNFM3emFWeWdIUy1OTEdjRDJ3NTJrVg?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Ajax Engineering Limited Approves Full Veerya Acquisition - Multibagg AI",
-        "source": "Multibagg AI",
-        "published": "Wed, 16 Dec 2026 04:35:22 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3haZzFFcXBGNmZjdVF3WEpvWGNpSmJNMTJZZFFlMXJVSXdoMVlXelRLekdtd3Q0Ui04ZUdkRDJzWjdMVnVEMDVfX3JLV0Zrd1R3b0VyeUN1NFVRLXJEbmJ6NElxMnR2TkdJeUFicG9oeHdzdVNZN19GRUgzcHgwb1lGVktYQnlqZnc?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Ajax Engineering appoints Ganesh B J as interim CFO effective Dec 4 - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM01lNjNPUGVLTi05ZVcydUxTTTlqYWJ3ZHVuTG5SRGZKTDluNDNoNm5GZVZVV2NzcTIxUU1jQlh3c19lemxpa0ZvWHBFQVVxZHRjTmVvMDM2NEU5MjB4N241N0F0cTdOOUpXTi05QkxZMC16R2ZXTXdxTEVNaGtmZGJmQUdaNktvZTFqcWZZdXZuSHhXa3NPQ3FpcjJlaUxGcDdWYkU0XzU1ZFNVd0s4Zi1JbkxkR1B4VndMdTNB?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "AJAX Engineering Share Price today: price action and ratios - Univest",
-        "source": "Univest",
-        "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVBtQTBISmQxVlBQdm15VFJmV2stdmtERUQ4WjJOWTloX3VKZFhiM2JuWG8ydEhNaDVKY25nbnBDUy1vMUIzYmllaUJHMklqTGV2bU1fQk1MQWhXekVpcEdEeEhBWTFRVGVUUi1TczFyTWZYWmNrRkpXN0NrelV4LWFCd2FiWTdD?oc=5",
+        "published": "Wed, 16 Dec 2026 07:56:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUVh3ZXYyVkRMX1JlV081dDY5TTRzZTNISlAwMkZMYUFtZTRyeGw3WTktN2tJLWx5SFM2aHQ0TllOMnp3SHlpQnZOQXJmdDM5Ykx4VmhIQUxWOHFyVS0tSzJnNUtwak8tbEt6d3Y4MFM2S2hvNHNoS2JkbGxLMi16dTZkdTJveHBGTTNka09femZZUm9hZXFiVWF3?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -353,12 +326,48 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Ajax Engineering Limited Approves Full Veerya Acquisition - Multibagg AI",
+        "source": "Multibagg AI",
+        "published": "Wed, 16 Dec 2026 04:35:22 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3haZzFFcXBGNmZjdVF3WEpvWGNpSmJNMTJZZFFlMXJVSXdoMVlXelRLekdtd3Q0Ui04ZUdkRDJzWjdMVnVEMDVfX3JLV0Zrd1R3b0VyeUN1NFVRLXJEbmJ6NElxMnR2TkdJeUFicG9oeHdzdVNZN19GRUgzcHgwb1lGVktYQnlqZnc?oc=5",
+        "sentiment": "positive",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "AJAX ENGINEERING Share Price: 52-week high and sector view - Univest",
+        "source": "Univest",
+        "published": "Mon, 14 Dec 2026 03:55:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdm01a0RIRmtpVUFtZWg3Z0F6RFlydTJqQVRqeVFGWnlaVkZYN1FMTDRuamlKUi1zaW1uUW4xZFFFQVc4a1RtRDJWVVZzLWxMbGlmME1UT0JxWkFvS2U0QWd2YVpJSFRmY1k0SVZGekgxbEFsSGhMbXlic3VtZEN5S1RaOWsxR1dOWnJ1QlRWQWZpOUk?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Ajax Engineering acquires 85% stake in Veerya Attachments for \u20b9913 Cr - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Wed, 16 Dec 2026 04:45:31 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOazBXSXljcXQ5OUF5bW9PM1lHTkpmTWdjVjhVNXN3VUotZ0hoQUtEek5sX2dMQjk0RlFhUEdDQ0NITnlMU3p1Z1JwN011T1BHZElkc2R0c1pzd1pua0hhdWlyRGVvbHBKZk5oVEd5Ykx4NUdZMC0wRE81azNqV3cwaGZINUNRUUFMVmxyaDhSQVc3OHdrRy1qT0s0eFhtT1BvbGV0NjZNYkpYVTRxYnY0aElNTkZzM3BfVm1R?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Ajax Engineering posts 5.2% profit rise in Q1FY27 amid soft demand - scanx.trade",
         "source": "scanx.trade",
         "published": "Fri, 07 Aug 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ3FnUjJfd09QUGhJT1Y3WGVacXZ2Y21ET25wQzBUakkwSFN1NTFmYnNqWTdIR01HUDA1U2ZMcFVCUHVVOUgxcE8tWDRyT1JqYjZQNENBaXBkem1tOTlYTDRyNjFBSHktaENXY0pVcE1YMkM2Zkd5Vlg2SkVCRnZ3VS1LaGJmWlRsSGZvV2d5SWRWUHVVdW1ncS1kblp2bTZSTDVYY1h3R0RGX01wU0RINkVVSFpDTlItSV9nSQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Ajax Engineering releases Q1FY27 earnings call transcript with key insights - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Wed, 05 Aug 2026 17:19:08 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVIwQ20wdjFCTDM2RXNXenN5SXNXRlNfZ1RPVUR4U3FIelRVTUt1T0VpcWZuQklCYnBzVXVkUk8yREo0WGpFcjdIY2RvQkl0MmxoN3dHQkFEVGZCWGozMDNaMTdERGZLV3hvdVE1TkVkb1l1RU44TFU2QWdJRXNjSDM5YzBuc2d2TThtVmJYV2lFVzNfcXVhZ0I5SC1qaTBobWVFU3p0X09rcXlTUXdmVzlVaDZINEU5OXc?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -371,12 +380,30 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Ajax Engineering Q2FY27 Results: PAT up 30.4% YoY to \u20b950.9 crore - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYzNwTS1kLWxKdU00YTMwNEd5WVg1UWllM1JuSU55cXoxYy01SnVyREVUTXdoXzFrZkZ3MVdGbEVjbWsxQ0ttQ3hJbnFpdmYxNmpCN1NMVXlGTnZJaHdiUmdoMkF4Z19oVnM2RHl2ZENka0RHWWQ0emNnTUdwX0NaWFdPZG90eWt3Xzh4MXVoQlp0TXZIN1M0UnltZGpmcmlNam5ycDdXVFFKTWdnWjFKQVB2cVhIdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Ajax Engineering Q2FY27 net profit rises 30% YoY to \u20b9509 crore - scanx.trade",
         "source": "scanx.trade",
         "published": "Fri, 06 Nov 2026 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMDMtUjlPa3hHTDJTWVVzcGhOcFlnNGM4S2Rwd3lQY3VqZ3VkUF9ILTR0MGRqWEl0NWZIaFpncHV0YVItSXRIM2h4LTNtb2lMTjlvWkowNl9FYjN1VXN2RWRZMnFxangyZFVqa1ZZUmRnbWE5SzNJWE1MWjA4WWpEX3RjN0NkT1duT25vczlJdkwxX0RUMDhmX19sYnFqcW8xbXVNb3ZVZFlQTXFMTDU4YUdyRUpjWkQ3UVRYMVQ3VQ?oc=5",
         "sentiment": "positive",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Ajax Engineering (NSE:AJAXENGG) Re-Files Q2 and H1 FY27 Results at NSE's Request - Kalkine India",
+        "source": "Kalkine India",
+        "published": "Mon, 14 Dec 2026 09:13:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOG1KeUpPOE1SUlNfaWNVeWRZeF9WaWRzSUU1VWloU2pkN1FpSmdqUzVmRmJIQ2Z5SHJfQ2F6dmtqMWZhT0JJT0VZblVpZkJmQ3loZWhnSGswNTYyanV4VDhEbUtfSk9zRWNaWnFyRzRieVhmWjlsSXZsUjJiNnFodjBDVTk1NGhITmdUMU5qdTRSOUFLR2p4cjNlZzVDd0M1UzhjMjlmaGRxQ2NBaGphRmxTRkxpRzRwa1dPeTIwZUc4WmJuSGRUa2RRWU5fNk1MYzloR2JFczh5LXpzMVN2VmxPNFM3emFWeWdIUy1OTEdjRDJ3NTJrVg?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -389,12 +416,39 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "AJAX Engineering Share Price today: price action and ratios - Univest",
+        "source": "Univest",
+        "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVBtQTBISmQxVlBQdm15VFJmV2stdmtERUQ4WjJOWTloX3VKZFhiM2JuWG8ydEhNaDVKY25nbnBDUy1vMUIzYmllaUJHMklqTGV2bU1fQk1MQWhXekVpcEdEeEhBWTFRVGVUUi1TczFyTWZYWmNrRkpXN0NrelV4LWFCd2FiWTdD?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Some Investors May Be Willing To Look Past Ajax Engineering's (NSE:AJAXENGG) Soft Earnings - Simply Wall St",
         "source": "Simply Wall St",
         "published": "Mon, 25 May 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcUQydDJlOHJDWjVHUEZFMUJzU25QSVc0c1NTLVJjR3Z1amxFTUZ2UW1XRDFfanJWYUwtZU04VkROZVVVQ2NWaFFOX1ltMmR1Y1M0V0JHTUVtUmkxUnVsN1B0aXpYa2xZQmc4dVFMcGpvdWl0N0ZVV1JnU1FsZUNEWjltdlR0M3VSMFZjQm9udWtYUGFaWGc5WUtldmpfTGhXaTZ4WWZzM0xGY0R2LXdmcGVlN2tWRnNtX05vd3BwUzc3MTFtRXpsbGtVVWhCWHlacG1tZWo5cUc1ek90R1Vfa3hn0gHnAUFVX3lxTE5LblNoa2RlM0xBUFRoaVg3OTB3Y2NPeDhTczJlRVhNR0UyVkJIQ1gtQkxldTA3UlVfVUktQlJ3YURDWXcwdlhybE1RVlJvVXROUXhEejA2VlhDOVVLeVpfSDVvY3pnV0NkeExzOEd1YWRjS1BKbzQ3clpIQkFpTWpMalhELUJwX0oxWW5NV2R6X0pxZXlmU2NrcjdLU0hoLUtjRjZKQXMzbmNwT05nVkFDT0lqUHFqMm0yOE1jOUNmUW1JcEVCSThlMEpJbFdNVGpvTWgtWVZFUFFUR1NVQ3BRSHVFblpaMA?oc=5",
         "sentiment": "neutral",
         "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Ajax Engineering broadens beyond its 75.5% SLCM retail share - Multibagg AI",
+        "source": "Multibagg AI",
+        "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQXJpWVdfU3lIZG1ZdGRUdEJtMkVvZWg0NDFjdl8zcXBOQmhhNzY4ZmZhSHBVbUw5VjhtNEJFbU5rRUJvQ1owaHZKY3NFd3JETVFqZVAyN1JBaV9Nbk5WaGNxcE5WSU1BSlltVzItZGN0V0tOYkFuVEVnSzJqWk5jazBldWNheFlfdmVaNExldU1xS2p4MGJXNXh0WWhQekdqQ1NCQzBRWFlzUWhOVDJaQWZDZnNiWTBGNkE?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Ajax Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
+        "source": "IPO Watch",
+        "published": "Fri, 20 Nov 2026 18:47:57 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ReHhMSk9RTTlheHBhXzg1cU5oYnN0eThZX3dCRFJBTjQxeUtoUXZHNk5wMmJrY09oanZqSHZ3VWtPdndJUmMzaU8xcDA4UTBXX0hqUC1zZ29uZm9CNFE?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -416,37 +470,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Ajax Engineering IPO Date, Review, Price, Allotment Details - IPO Watch",
-        "source": "IPO Watch",
-        "published": "Fri, 20 Nov 2026 18:47:57 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ReHhMSk9RTTlheHBhXzg1cU5oYnN0eThZX3dCRFJBTjQxeUtoUXZHNk5wMmJrY09oanZqSHZ3VWtPdndJUmMzaU8xcDA4UTBXX0hqUC1zZ29uZm9CNFE?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Ajax Engineering broadens beyond its 75.5% SLCM retail share - Multibagg AI",
-        "source": "Multibagg AI",
-        "published": "Fri, 06 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQXJpWVdfU3lIZG1ZdGRUdEJtMkVvZWg0NDFjdl8zcXBOQmhhNzY4ZmZhSHBVbUw5VjhtNEJFbU5rRUJvQ1owaHZKY3NFd3JETVFqZVAyN1JBaV9Nbk5WaGNxcE5WSU1BSlltVzItZGN0V0tOYkFuVEVnSzJqWk5jazBldWNheFlfdmVaNExldU1xS2p4MGJXNXh0WWhQekdqQ1NCQzBRWFlzUWhOVDJaQWZDZnNiWTBGNkE?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "NSE Questions Ajax Engineering (NSE:AJAXENGG) Over Sudden Surge in Trading Volume - Kalkine Media",
         "source": "Kalkine Media",
         "published": "Tue, 15 Dec 2026 05:23:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeXdranQzOTI4T19RTWFzS29XYkt2ZUxwWDh5THI1WTZwX0lxcE9KSGhlczJ5ZGdHVTBNcUxYYzBhR0J2OEtfcU1rYk11Z2N6em50MEtXYnNSYWFKUTRLNzZTWVV2anRIMm5WRUxFQVV2aHFiSmhESExmS19fNjVpVThNT3NPTmM0cE9uZGJjNHhoa1NWSFd1YUlDVjN0clhJY3dycGlURUlKMkFKZ1VtTVZDejJCY2RBTm92b2FXTlBZelk?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Ajax Engineering Acquires Veerya Attachments to Enter the Global Construction Equipment Attachments Market - Howl.Link",
-        "source": "Howl.Link",
-        "published": "Wed, 16 Dec 2026 16:36:14 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1rTjNNeWpUWU0wWDlQSG1nUnNFWGl3dG5nWncyQ3JIVVJWYlRiWFNmYVhoZjJVM1BxSjBj?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -470,28 +497,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Ajax Engineering (BSE:544356) - Stock Analysis - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Wed, 19 Feb 2025 19:59:22 GMT",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDUwdXVmejc1N0FBR3RRMFFsekVJbnNfbUxiSGZaakk4czVaRUxzRlpzS2NZa3FQYlViTWZYMnI3eTIyZjh5eXJVdEUyUlo1WlJFakpBWlAzVGZXMWZiUVl5cTdZMTRjSlhzci04aF9Bc3YybkhnMnRlbnd4MUQ4WlZlRnRZVEU?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Ajax Engineering Ltd \u2013 Share Price, Fundamentals & Ratios - Multibagg AI",
+        "headline": "Ajax Engineering approves Rs 913 crore for 85% of Veerya - Multibagg AI",
         "source": "Multibagg AI",
-        "published": "Fri, 05 Dec 2025 09:56:58 GMT",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXVjBFOE9zaWt6Q3VFODNCbFBZVzVYSWFjRUw2TjBleFA5azNQMEJUSUhxU2tLRU9QZ1g1T2ZNVERtNG4zUHJ5NHR0ekNJUTFJakh3bTVSekI4UVRXVWJETXN2M1JidGdtZnVDaTRCNA?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Ajax Engineering IPO day 2: GMP, price, review, minimum investment, other details. Apply or not? - Livemint",
-        "source": "Livemint",
-        "published": "Tue, 11 Feb 2025 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbGhjZnFRX2JyQ3NiWjhvSFIwVmp4N1RqMm1iTExqa2VEZ0U4NkQxc1dwd0hfOVRvRUZPbmktVGhlNTZZb284S2k1X0ZReTNzazQ5czVMd2VFZmNQYUtiQThmbDJBTHAyNzV3RWpEWmgxLXl6NEd0SlFfRHU5SHpZMFg2S043ejg2U1R4OENCWmV4R21ZQWY0d0tlcmk4bm13amlhRW5hYW5kaEU2czdQd2pWX3VacmxFU3dNZDdiYkpVRW050gHKAUFVX3lxTFA5QnpVUGJGMkprLUZtWHZCdWZSMlZ5dmNxWEo3Tnp3Y2pXY2lYaC14Zk52SmZGb1BQS244aFRYTVU1YkJ3NDh1VWQwdllDMzByZFZtTldsRGFtcm5sMFRnUVJWQmxPZG9vVndqMk54OGZ4aXlIa0J4WUxPNXJ0YnVQb1ZBbXNhX3l4TVBDSHpyakxKeFpLTTdJY05PM2pCLXBQOVdUQWFoZFJwdWhDa0ZseWN3MDQxbHpJT3dQV0VlcXZELVp1VzB3V0E?oc=5",
+        "published": "Wed, 16 Dec 2026 04:35:58 GMT",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUENzRlJtMmNSZE1WRzBNVzhteHJwQ0RxN01jZ2g0XzBEOHFnME1YcTlPRlN0Vm85R3dZQnZPT29Kclg2bU44VGtHTDhpT0R3VDQwdjA4Q3VZQy1YY0t4Y09HcDhtRjBjbGFNbHE4SllvWWdlNUYteTlyVGoyS2xweFNPbUdqbElJdE9uWVVyTGgwLXowbUFwc2trNXE?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -506,10 +515,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Ajax Engineering IPO opens on February 10; check price band, lot size, key dates and more - Upstox",
-        "source": "Upstox",
-        "published": "Wed, 05 Feb 2025 06:07:18 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTndTSnpVU1VOemVOa183OFhNS0pTMXJ2T1B6eU55Q2k3eGJGUzVHWWVTZWNBSURmeDBMRFJkVnJ6X3hLdXZ0bWd4RDViRVBGQTB2dFJxU2lPRjcwVUNORlpiMGllT3puM3BFenFYQTB6MVlXNm9hZFMwazNiMWN4MWxvUXR6dTVEclBtSzFfc3I5TXM1emRTM19jRWhqdmQzSjhycmZfSGIzV3dJLVllVHhOekV3VDgtSUJGV1JYakRZVGM0TGNMQjRLQWZmblZKTWs5UTZ4Wk9KZw?oc=5",
+        "headline": "Ajax Engineering IPO day 2: GMP, price, review, minimum investment, other details. Apply or not? - Livemint",
+        "source": "Livemint",
+        "published": "Tue, 11 Feb 2025 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbGhjZnFRX2JyQ3NiWjhvSFIwVmp4N1RqMm1iTExqa2VEZ0U4NkQxc1dwd0hfOVRvRUZPbmktVGhlNTZZb284S2k1X0ZReTNzazQ5czVMd2VFZmNQYUtiQThmbDJBTHAyNzV3RWpEWmgxLXl6NEd0SlFfRHU5SHpZMFg2S043ejg2U1R4OENCWmV4R21ZQWY0d0tlcmk4bm13amlhRW5hYW5kaEU2czdQd2pWX3VacmxFU3dNZDdiYkpVRW050gHKAUFVX3lxTFA5QnpVUGJGMkprLUZtWHZCdWZSMlZ5dmNxWEo3Tnp3Y2pXY2lYaC14Zk52SmZGb1BQS244aFRYTVU1YkJ3NDh1VWQwdllDMzByZFZtTldsRGFtcm5sMFRnUVJWQmxPZG9vVndqMk54OGZ4aXlIa0J4WUxPNXJ0YnVQb1ZBbXNhX3l4TVBDSHpyakxKeFpLTTdJY05PM2pCLXBQOVdUQWFoZFJwdWhDa0ZseWN3MDQxbHpJT3dQV0VlcXZELVp1VzB3V0E?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -558,15 +567,6 @@
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
-      },
-      {
-        "headline": "Ajax Engineering completes acquisition of 85% equity in Veerya Attachments - Business Upturn",
-        "source": "Business Upturn",
-        "published": "Mon, 21 Dec 2026 16:17:56 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3NYYVRUeDlyMWFCVU9JZEVjLUdOTWRNMkpFVERHbVJIZ052ZmlJUWxUbDRZSlZZR2xZSHpJMG8yNXRKU1I1V3YtMnpwN3BGbnMwel9JVS0wSGc4ZlJaNy1ncEt5eklGdmhTUFRkeDFMNWEtUENtSWpHNWtHb3hkcWt4UmQwVFhsWUNPR0tJUDV2d21rWTIxR0JwQ2pBZFBFOHh5dGZGMWpDU21rRm9F?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
-        "verification_status": "unverified"
       }
     ],
     "stored_new": 40,
@@ -580,10 +580,10 @@
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 4.3% of price (>4%)",
+        "evidence": "ATR 4.2% of price (>4%)",
         "source": "computed",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23 19:31:36.156415+00:00"
+        "date": "2026-12-24",
+        "detected_at": "2026-12-24 19:26:37.562530+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -595,7 +595,7 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.04282449143697855,
+    "atr_pct_of_price": 0.042457122293017936,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1097
@@ -608,17 +608,17 @@
     "technical_view": {
       "timeframe": "daily",
       "trend": "bullish",
-      "rsi_14": 74.09067533849208,
-      "macd_histogram": 7.647289332891006,
+      "rsi_14": 77.64748967902591,
+      "macd_histogram": 10.924260544923275,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 581.2,
-      "high": 596.56,
+      "high": 597.09,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 519.77
+    "invalidation_level": 517.65
   },
   "13_long_term_assessment": {
     "score": 64.0,
@@ -628,14 +628,14 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 577.759856479173,
+      "ema_200_daily": 579.458265988903,
       "price_vs_ema_200": "above"
     },
     "business_classification": "average"
   },
   "14_investment_thesis": "Ajax Engineering Limited (AJAXENGG) is classified as a 'average' business with a bullish technical trend. Balanced research score 66.0/100 (fundamental 61.0, technical 71.0, data confidence 72.0, risk 10/100 higher=worse). Supporting evidence: ROE 16.2% (>15%): capital allocated effectively.",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 519.77 (2x ATR under support)",
+    "Daily close below invalidation level 517.65 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -675,7 +675,7 @@
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-24 01:01 IST",
+    "generated_at": "2026-12-25 00:56 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-12-23 01:21 IST"
   }

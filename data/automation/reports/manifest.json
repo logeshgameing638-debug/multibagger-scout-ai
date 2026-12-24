@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 01:01 IST",
+  "generated_at": "2026-12-25 00:56 IST",
   "reports": [
     {
       "symbol": "HEROMOTOCO",
@@ -171,7 +171,7 @@
         "business": "success",
         "valuation": "success",
         "risk": "success",
-        "news": "failed",
+        "news": "success",
         "scoring": "success"
       },
       "file": "data/automation/reports/NSE_LUPIN.json",

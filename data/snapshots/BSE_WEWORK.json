@@ -1,7 +1,7 @@
 {
   "symbol": "WEWORK",
   "exchange": "BSE",
-  "updated_at": "2026-12-24 01:00 IST",
+  "updated_at": "2026-12-25 00:49 IST",
   "status": "partial",
   "agent_statuses": {
     "fundamental": "partial",
@@ -15,12 +15,12 @@
   "name": "WeWork India Management Limited",
   "scores": {
     "fundamental": 36.0,
-    "technical": 34.0,
+    "technical": 35.0,
     "data_confidence": 72.0,
     "risk": 55.0,
-    "long_term": 35.4,
-    "short_term": 34.6,
-    "balanced": 35.0
+    "long_term": 35.7,
+    "short_term": 35.3,
+    "balanced": 35.5
   },
   "classification": "high_risk,attractive_valuation",
   "explanation": {
@@ -73,7 +73,7 @@
         "points": 0.0,
         "max": 10,
         "detail": [
-          "P/E 93.9 (no industry benchmark): value 93.9 below all bands"
+          "P/E 90.8 (no industry benchmark): value 90.8 below all bands"
         ]
       },
       "industry_growth": {
@@ -93,25 +93,25 @@
         ]
       },
       "ema_alignment": {
-        "points": 0,
+        "points": 5,
         "max": 15,
         "detail": [
-          "below key EMAs"
+          "price above EMA200 only"
         ]
       },
       "momentum": {
         "points": 0.0,
         "max": 15,
         "detail": [
-          "RSI 31: 0.0/7 (value 31.2 below all bands)",
+          "RSI 39: 0.0/7 (value 39 below all bands)",
           "MACD histogram non-positive/missing: 0.0/8"
         ]
       },
       "volume": {
-        "points": 10,
+        "points": 0.0,
         "max": 15,
         "detail": [
-          "relative volume: value 1.18 vs threshold 1"
+          "relative volume: value 0.3 below all bands"
         ]
       },
       "price_structure": {
@@ -122,10 +122,10 @@
         ]
       },
       "support_resistance": {
-        "points": 4,
+        "points": 10,
         "max": 10,
         "detail": [
-          "near support: watch for breakdown or bounce confirmation"
+          "price mid-range between S/R (33% of range)"
         ]
       },
       "breakout_confirmation": {
@@ -165,7 +165,7 @@
         "points": 15,
         "max": 15,
         "detail": [
-          "295 validated daily bars (value 295 vs threshold 200); providers may delay quotes ~15 min"
+          "296 validated daily bars (value 296 vs threshold 200); providers may delay quotes ~15 min"
         ]
       },
       "cross_source_consistency": {
@@ -206,7 +206,7 @@
     }
   },
   "technical_daily": {
-    "rsi_14": 31.172526807449174,
+    "rsi_14": 38.98130154222152,
     "breakout": false,
     "breakdown": false,
     "support": 607.5,

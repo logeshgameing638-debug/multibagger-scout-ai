@@ -5,11 +5,11 @@
     "name": "Rolex Rings Limited",
     "sector": "Industrials",
     "industry": "Metal Fabrication",
-    "market_cap": 50336481280,
+    "market_cap": 49646542848,
     "website": "https://www.rolexrings.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-23 19:31:39.492974+00:00",
+    "generated_at": "2026-12-24 19:26:41.155508+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -77,35 +77,35 @@
     "assessment": "sideways",
     "daily": {
       "timeframe": "1d",
-      "last_close": 193.1199951171875,
+      "last_close": 191.8800048828125,
       "emas": {
-        "ema_20": 197.25035068234234,
-        "ema_50": 190.6327721218716,
-        "ema_100": 180.44758471174728,
-        "ema_200": 167.20799224310935
+        "ema_20": 196.73888917762523,
+        "ema_50": 190.68168321053594,
+        "ema_100": 180.673969269591,
+        "ema_200": 167.45348507936728
       },
       "smas": {
-        "sma_20": 195.64750137329102,
-        "sma_50": 187.65100006103515,
-        "sma_100": 180.34459976196288,
-        "sma_200": 159.21720012664795
+        "sma_20": 195.6405014038086,
+        "sma_50": 188.10580017089845,
+        "sma_100": 180.87349975585937,
+        "sma_200": 159.50405017852782
       },
-      "rsi_14": 47.20893662834826,
+      "rsi_14": 46.00088522750526,
       "macd": {
-        "macd_line": 2.714833616721762,
-        "signal_line": 3.2125674184503508,
-        "histogram": -0.4977338017285886
+        "macd_line": 1.9704553672738712,
+        "signal_line": 2.964145008215055,
+        "histogram": -0.993689640941184
       },
-      "adx_14": 19.44562484316893,
-      "atr_14": 8.768295143449114,
+      "adx_14": 18.07719048768879,
+      "atr_14": 8.464845795521388,
       "bollinger": {
-        "middle": 195.64750137329102,
-        "upper": 209.74867348556177,
-        "lower": 181.54632926102028
+        "middle": 195.6405014038086,
+        "upper": 209.74939240847374,
+        "lower": 181.53161039914346
       },
-      "volume_sma_20": 2262471.15,
-      "relative_volume": 1.0745653044017822,
-      "support": 161.0,
+      "volume_sma_20": 2230493.55,
+      "relative_volume": 0.465110961652411,
+      "support": 159.0,
       "resistance": 212.5,
       "price_structure": {
         "structure": "uptrend (higher highs, higher lows)",
@@ -120,19 +120,19 @@
       "breakdown": false,
       "momentum_divergence": null,
       "entry_zone": {
-        "low": 161.0,
-        "high": 165.38,
+        "low": 159.0,
+        "high": 163.23,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 143.46,
-      "atr_risk_distance": 8.768295143449114,
+      "invalidation_level": 142.07,
+      "atr_risk_distance": 8.464845795521388,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 47.20893662834826,
-      "macd_histogram": -0.4977338017285886,
+      "rsi_14": 46.00088522750526,
+      "macd_histogram": -0.993689640941184,
       "breakout": false,
       "breakdown": false
     },
@@ -142,7 +142,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 167.20799224310935,
+      "ema_200_daily": 167.45348507936728,
       "price_vs_ema_200": "above"
     }
   },
@@ -153,7 +153,7 @@
     "evidence": [],
     "sector": "Industrials",
     "industry": "Metal Fabrication",
-    "market_cap": 50336481280,
+    "market_cap": 49646542848,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -168,12 +168,12 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 28.511145,
-      "pe_forward": 18.811766,
-      "pb": 4.3779235,
-      "ev_ebitda": 17.48,
-      "ev_sales": 3.801,
-      "peg": 3.47,
+      "pe_trailing": 28.120356,
+      "pe_forward": 18.553923,
+      "pb": 4.3179173,
+      "ev_ebitda": 17.227,
+      "ev_sales": 3.746,
+      "peg": 3.39,
       "dividend_yield": 0.0,
       "industry_pe": null
     },
@@ -198,21 +198,12 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -1.0314533191418287,
-    "current_price": 193.1199951171875,
+    "margin_of_safety_vs_base_case": -1.0184097071854594,
+    "current_price": 191.8800048828125,
     "_run_id": 1103
   },
   "7_news_intelligence": {
     "items": [
-      {
-        "headline": "Rolex Rings confirms labor issues resolved, eyes \u20b9450 Cr auto export target - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Mon, 21 Dec 2026 19:19:40 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR3dVQVA3WHRRRkNuS0lJa3NDN1pfNjJ4bGtYTXJEMUVDWkE2aWI1R2YwSUhpRGlMX0RlWmhudEQzTGVCSWQ1LUdDRlhjdFdjSWoxM1B2Y2t5NWpETVQ0cktadmQ1aFQ5WkJYQ2prOFYxSHpFWmNaWnJyWnFkR1AzR24wUXFnZkNVZU9URWVfeEYzM3lGR0t1VU5KNk02bFFiM1RQZk1oN0ZHQQ?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
       {
         "headline": "Rolex Rings completes \u20b91,800 crore buyback as promoters stake rises to 54.23% - scanx.trade",
         "source": "scanx.trade",
@@ -220,6 +211,15 @@
         "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVjVXRU1wakxWY3VldG1nR1pkMVktT3IxNHJLUDkwMW1mSjVWQVJjT1FaU1JhelNRU2ZDR0JUYXd0bHQxZUNyRDR0b25qYk1CVTNjOElqckFUYmpmeVh4QU9oS0ZNc3VYWVhXUGMxNVlMbFJPaVJKekVFR3gxd3lXWnlOemJsc09kYlFhZ0FYbDYtT1hqak42Yy1hbmE4RHhOcHRJQTR6NTdmaDljdGpvVW1NVHBCUDNWLUtpQ0l4Wmg0SEppUnF1MVdFWjFvZW9fYXZabGFVNWsxbmxfalJkSno0cDZ4aFFJMkxaYk1XQlRJekh4cFE?oc=5",
         "sentiment": "positive",
         "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Rolex Rings (NSEI:ROLEXRINGS) - Stock Analysis - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYms1Y21BZDhJUG5XSXBwRlRodmtELTdkRXFRNnAtWGkwX1pmOTVhenhpVEtzVGxuRkoxLWRidUNFS2NQVF9TU0NHdXhpVDJac015UXVmSFNlZjEyNHd2OUU2ZmhkT1FpMnJ6bWhfRGVVTnhKTk1JMW81cmdBZ0o0TzI1VzB4QQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -232,6 +232,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Rolex Rings announces \u20b91,800 million buyback at \u20b9180 per share - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Sat, 19 Dec 2026 01:02:22 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQllTODFZc2JiRmdWenY4M2tTaGVCVTFzNzZ0NnJSZ2tYSWVybWkxZ2lKWWprY0hGYWIxejlLTDlDZFNiU3kydTlBQ2ZqeHZaQktYOVNIMU5LVGNwQUhVVVhrblp2MGFqVWRGRG9ndGszZTZkRUxPRmlUMThQWUR0VThKdlFYRFhEdS1HNl9qNkpXd1AwcnV4eHI4YkYzbE0yZFlKdGZ6QWJ2eWtjWjJIdXYwM2Njc1hMTjlYa29sTXVQQQ?oc=5",
+        "sentiment": "positive",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "ROLEXRINGS Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
         "source": "TradingView",
         "published": "Thu, 25 Jun 2026 14:13:04 GMT",
@@ -241,29 +250,11 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Earnings call transcript: Rolex Rings posts stronger margins in Q1 2027 - Investing.com",
-        "source": "Investing.com",
-        "published": "Thu, 06 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMDBTQXdfUURiUU94SWliMjBfMGlZMG4xV3RvN0VZQU44bk1kOVItZmd3NkNPQXl4c0dEbl9jNEtNMW91WEd1T05zMWVLWUVreENCYTdjN01PWkE0UVBnQVl3ZjhSUlJTMUVaenhhZ2FLQWhQX0JrRHlwbGdkaDVpc0FZdjMxQ3JzbTZSd1dNZWNvNUFuQWdzdWkxVHFNaFZMN2NWZlg5MnRXcXlHTnhNLUNiczNUaUJ1cVZZVmZzOXV3ZkJK?oc=5",
-        "sentiment": "neutral",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Rolex Rings Limited to Review September FY27 Results November 4 - Multibagg AI",
         "source": "Multibagg AI",
         "published": "Wed, 04 Nov 2026 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMkhfRGRnRGZYdHJSTmJYYnFwekpyYTMxbEd4dXBfS0tDaUpNczVWQVB5OHp4OEdnYUZoOHQxQU9haHZFbDdMblpsczRTRExTXzMwR0Zkb2RDMTItWmZfZVZtWW5McGs1Z2ctNnZXX3RtZ29iQXdHbVZzSWoxOUdGTWxQSUlRbVVpcnZTQlpwZkkyM1ZJTWRtaDFBSnVmOHROSGF4MmVOQ00xanVVXy00?oc=5",
         "sentiment": "neutral",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Rolex Rings announces \u20b91,800 million buyback at \u20b9180 per share - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Sat, 19 Dec 2026 01:02:22 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQllTODFZc2JiRmdWenY4M2tTaGVCVTFzNzZ0NnJSZ2tYSWVybWkxZ2lKWWprY0hGYWIxejlLTDlDZFNiU3kydTlBQ2ZqeHZaQktYOVNIMU5LVGNwQUhVVVhrblp2MGFqVWRGRG9ndGszZTZkRUxPRmlUMThQWUR0VThKdlFYRFhEdS1HNl9qNkpXd1AwcnV4eHI4YkYzbE0yZFlKdGZ6QWJ2eWtjWjJIdXYwM2Njc1hMTjlYa29sTXVQQQ?oc=5",
-        "sentiment": "positive",
         "relevance": "high",
         "verification_status": "unverified"
       },
@@ -277,24 +268,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Rolex Rings Limited's (NSE:ROLEXRINGS) Stock Is Going Strong: Is the Market Following Fundamentals? - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Thu, 12 Feb 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNV96ajBLckI0cnB4U0UtcXBaS0twUGFneXhPeURWalExOWk3UUYtR3U4alpMbVpaNWFKa2pNMW1aeDRLTmFqb0F3anE2ZEZzRHlLczVYTXgweXRMWDc0cW50ZlNfY1ZCZ08xUnFfamZENk1KM093ZXhFRzMwaWtnbG5SLWtsWWxRcjRYREx3eFNHRFI2QkJYX2Y2Z0lGWlVSa011c2hHaVRfQ1BsbmFuekNWNi1fNnE5bktSNG5HUXJ0ckhfT2hDMTFyMUZkSFpoVk5oUXVTclRXNFJz0gHiAUFVX3lxTFA0dFQ4eE5EYUxGcE5GNXlLQkpFTTA3QW5PaF8wczJBbm1xWkRqZ2xNSjZ1M01RSGpzV1E3cDY4NEtwOGZoTTFUOHByX053ZTNxSDduZGpuNUlISnJkT0lsaGdjVU9pXzhoeGcwd1QzdzRoYmxLN2o1VkM1X19uczB2UVNlRVlhOVdLdm1kbzlMaG5ET0lyUTV4cG02UzNZLVhNcF9YWm83cmNtQjVfUmdtVERpZFVZNUc0aFI0VWJkUkZJR3JwQmxiQmVpendMRWRLNGt6TWhIUEtEaFhzM1lmYVE?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Rolex Rings Limited (ROLEXRINGS.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-        "source": "Yahoo Finance Singapore",
-        "published": "Thu, 30 May 2024 08:53:47 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92LW5sbGhVT1RjVW1UWldCWVMwS2VVaFV3aWZmdUxRUGpUOHpNdXpKRjh2YkJEUDVIRW5Qek9rRWRzOXFMQlQ2djVOdV9NM1hfeUh3QUFIak5DMkt0UEE?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Rolex Rings revenue rises 40%, profit rises 67% in Q2 - Multibagg AI",
         "source": "Multibagg AI",
         "published": "Thu, 05 Nov 2026 08:00:00 GMT",
@@ -304,10 +277,28 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Rolex Rings Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+        "source": "Alice Blue",
+        "published": "Sat, 05 Sep 2026 22:05:14 GMT",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rUm1RNGxXNkVHMTVPeWhFaDduV3dlWms4bkhrR1NPbkw4NXpKWmNoYWVaSEIxVXVDeWt2eGRPTXBtQmhXSUZJMUNVa1l5SklrRWZLV3RlNTZIUkotM2tBR1FJTjI2Sl96WWJ1V0xn?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Rolex Rings to host analyst conference on December 18 - scanx.trade",
         "source": "scanx.trade",
         "published": "Thu, 03 Dec 2026 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbFBBN0tRSlVQN2UtMXJYWGpIYUYzdWpQQVdwNGxHQV9sYWxMV01VWFFFclFrOVpkSXlpSUVHQlhGUmVFekVpS3BuRHJJeXJTb0ZyaDZGbGJmeVo5OFFIaVdNRV9PWXFEMjU0My0wNF9sYzFhV2p3cm5PazdBbE9tVlpESnNORC1XVkk5MEJxd3llSFlFUnFmSjA4bTU4Rlk4MkZYYmdQMA?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Rolex Rings Limited's (NSE:ROLEXRINGS) Stock Is Going Strong: Is the Market Following Fundamentals? - Simply Wall St",
+        "source": "Simply Wall St",
+        "published": "Thu, 12 Feb 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNV96ajBLckI0cnB4U0UtcXBaS0twUGFneXhPeURWalExOWk3UUYtR3U4alpMbVpaNWFKa2pNMW1aeDRLTmFqb0F3anE2ZEZzRHlLczVYTXgweXRMWDc0cW50ZlNfY1ZCZ08xUnFfamZENk1KM093ZXhFRzMwaWtnbG5SLWtsWWxRcjRYREx3eFNHRFI2QkJYX2Y2Z0lGWlVSa011c2hHaVRfQ1BsbmFuekNWNi1fNnE5bktSNG5HUXJ0ckhfT2hDMTFyMUZkSFpoVk5oUXVTclRXNFJz0gHiAUFVX3lxTFA0dFQ4eE5EYUxGcE5GNXlLQkpFTTA3QW5PaF8wczJBbm1xWkRqZ2xNSjZ1M01RSGpzV1E3cDY4NEtwOGZoTTFUOHByX053ZTNxSDduZGpuNUlISnJkT0lsaGdjVU9pXzhoeGcwd1QzdzRoYmxLN2o1VkM1X19uczB2UVNlRVlhOVdLdm1kbzlMaG5ET0lyUTV4cG02UzNZLVhNcF9YWm83cmNtQjVfUmdtVERpZFVZNUc0aFI0VWJkUkZJR3JwQmxiQmVpendMRWRLNGt6TWhIUEtEaFhzM1lmYVE?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -322,10 +313,37 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Rolex Rings confirms labor issues resolved, eyes \u20b9450 Cr auto export target - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Wed, 05 Aug 2026 16:00:03 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR3dVQVA3WHRRRkNuS0lJa3NDN1pfNjJ4bGtYTXJEMUVDWkE2aWI1R2YwSUhpRGlMX0RlWmhudEQzTGVCSWQ1LUdDRlhjdFdjSWoxM1B2Y2t5NWpETVQ0cktadmQ1aFQ5WkJYQ2prOFYxSHpFWmNaWnJyWnFkR1AzR24wUXFnZkNVZU9URWVfeEYzM3lGR0t1VU5KNk02bFFiM1RQZk1oN0ZHQQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "Rolex Rings Buyback 2026: \u20b9180 crore, July 3 RD - Multibagg AI",
         "source": "Multibagg AI",
         "published": "Tue, 30 Jun 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDc3clNEalRuMU1JdXZzR2czTk5FQUlhRmU1MUJsWlNJRUxLaXdueU1qYnY3c2x5MW9qempuSTl0VVpucmtHeXQxNjAxU2E0MEt2YnVtQkZITWU5bldndlRmVTZpOFN0WU40djNDVEJ4eGpjcHotUHJyYjhuLXZYWGk2SmZ1NnhDX3F1cjhVUXJUZHhuRzc3c1BWTG1oUURTUDlxM0U0T2JHTExR?oc=5",
+        "sentiment": "positive",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Rolex Rings buyback opens at \u20b9180 per share - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Mon, 29 Jun 2026 10:47:18 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOemVRRURsb25fUGY1cTd5a2lMV21xaWFQYmJhTFd0NGJwSWxEeXdhdURQdENEMzZWcm1saXN5V1VoREJGdWQ1dGU0M01Xdk1kcFNLZXVlWG4wNVVTQ2JZU0dya2Ewd01zbXdGVzRIOUdmWjRZZ3lodEdEUXlKdHJMU3JmY0hQLWZVc003ZHJkaENFTHU2T3UzQ1B4VkVObzdhY243NUhWZV9udDRvdWU5dDZKZm5raUpZMXdZ?oc=5",
+        "sentiment": "positive",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Rolex Rings FY26: Rs 180 Cr Buyback, Zero Debt - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Sat, 16 May 2026 14:35:57 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYmpGRGROWXV3VXRmX3pDcEQzM01ES01xZUJLcUl1Smc2a0tPQ1RISnpfZTFsTmMxZ0FMbDNxOWVHWXFFSzJJSDRDTFZxZU14ZnI5TXNuWm5EMGVVVV9RVWJrQ1ZZOW1SbHdhaUVVTkpsbkJSZGIzSHp2dEVGWDdYdnplRVl0ekpnVHc5QUFuY3ZyTzZJUGJVQmlIT0N2clM3SWE2bm9nVU5oa3RBdlI2SEdiTkNZcGdHcy1vb2x0UmhKc1lYVHNPMnNmUWhyWkV4N3N5dmFha3BjRDFTeVc1eHRjU09kcXg1N19lUWI4bVp2NDlaS19QREIweXBHZw?oc=5",
         "sentiment": "positive",
         "relevance": "high",
         "verification_status": "unverified"
@@ -340,37 +358,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Rolex Rings FY26: Rs 180 Cr Buyback, Zero Debt - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Sat, 16 May 2026 14:35:57 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYmpGRGROWXV3VXRmX3pDcEQzM01ES01xZUJLcUl1Smc2a0tPQ1RISnpfZTFsTmMxZ0FMbDNxOWVHWXFFSzJJSDRDTFZxZU14ZnI5TXNuWm5EMGVVVV9RVWJrQ1ZZOW1SbHdhaUVVTkpsbkJSZGIzSHp2dEVGWDdYdnplRVl0ekpnVHc5QUFuY3ZyTzZJUGJVQmlIT0N2clM3SWE2bm9nVU5oa3RBdlI2SEdiTkNZcGdHcy1vb2x0UmhKc1lYVHNPMnNmUWhyWkV4N3N5dmFha3BjRDFTeVc1eHRjU09kcXg1N19lUWI4bVp2NDlaS19QREIweXBHZw?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Rolex Rings accepts resignation of CS Hardik Gandhi effective Oct 7, 2026 - scanx.trade",
         "source": "scanx.trade",
         "published": "Wed, 07 Oct 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNHY3TjZuYTNyaHY0dHBuOXdYLXNPdUNRS2liNTN2b3RFelViQThIN0cwLUZDVHo0ekVlcDRfNkdLQTd0SEVldGRIMkFNU3hSZWpXY2ZVQTBtT0cyMjR2TlNocjhrQTZ0amFWUUxaRUtwRllOV01XYlBHWkE5ZWJkZGxSZG1DYVR3Z1ZFSEo5Yk9iT3J6R1VYTDVuNE5FOGwtQ05GeHBCcnRiZ2UwWVRuSVQyYWFWR2lHSms4TjRsTnFxczVl?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Rolex Rings buyback opens at \u20b9180 per share - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Mon, 29 Jun 2026 10:47:18 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOemVRRURsb25fUGY1cTd5a2lMV21xaWFQYmJhTFd0NGJwSWxEeXdhdURQdENEMzZWcm1saXN5V1VoREJGdWQ1dGU0M01Xdk1kcFNLZXVlWG4wNVVTQ2JZU0dya2Ewd01zbXdGVzRIOUdmWjRZZ3lodEdEUXlKdHJMU3JmY0hQLWZVc003ZHJkaENFTHU2T3UzQ1B4VkVObzdhY243NUhWZV9udDRvdWU5dDZKZm5raUpZMXdZ?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Rolex Rings to host analyst meet on July 10 in Rajkot - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Tue, 07 Jul 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjlrUHNIbG9UUzFOa0xSbEpGOU5ZR3ExOC0ta2RDSWRPZUJHdXAwOHlDRzlXOGtWSmJ3WVBxRl8xOUtRZFFrTjJRQVZxVmNHVWpqYkJNdzVvdEgybG5BZm9GWEpaZnVrTXF6aVZJMk9DN2FJT0VWd21fMWE3ZlhIbDN2ZWN4WU1zQ3NBT1JlTE52ZXlOTDVOemZJZzhscm5vYlFJR3BrREY1OVhxQnRj?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -385,12 +376,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Rolex Rings jumps 19% on heavy volumes after buyback plan - Alice Blue",
-        "source": "Alice Blue",
-        "published": "Tue, 21 Apr 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYXU3M3RmZTBsNi15UTNGSDFGdzBiTUs1blRHdktaRWlTaUpXcXgyZTdYTE1XVjJMSi1vcFpQQWpsY1B6V0xKWmxSWml6RFpUNkx1cmlTVDNaRXlBVHhGZFAwQmZYYkN3TEltX0EwV1U2Z0R6dEpsRklJLTNBUF9IOVJxVEVfNGpmcHpCU2dtQXdpNnM?oc=5",
-        "sentiment": "positive",
-        "relevance": "high",
+        "headline": "Rolex Rings to host analyst meet on July 10 in Rajkot - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Tue, 07 Jul 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjlrUHNIbG9UUzFOa0xSbEpGOU5ZR3ExOC0ta2RDSWRPZUJHdXAwOHlDRzlXOGtWSmJ3WVBxRl8xOUtRZFFrTjJRQVZxVmNHVWpqYkJNdzVvdEgybG5BZm9GWEpaZnVrTXF6aVZJMk9DN2FJT0VWd21fMWE3ZlhIbDN2ZWN4WU1zQ3NBT1JlTE52ZXlOTDVOemZJZzhscm5vYlFJR3BrREY1OVhxQnRj?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -400,6 +391,15 @@
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iVjNUWHV4djlhc0EyemdBdThBek9SSzdMTVdFTjQ1c1RhOWVmczRGbU50aldiTUEwa3Z5OFYycU5PZFdZdDV0ZDNXb2xObkpZd2E4b3RPalo3Q252MEE?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "Rolex Rings jumps 19% on heavy volumes after buyback plan - Alice Blue",
+        "source": "Alice Blue",
+        "published": "Tue, 21 Apr 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYXU3M3RmZTBsNi15UTNGSDFGdzBiTUs1blRHdktaRWlTaUpXcXgyZTdYTE1XVjJMSi1vcFpQQWpsY1B6V0xKWmxSWml6RFpUNkx1cmlTVDNaRXlBVHhGZFAwQmZYYkN3TEltX0EwV1U2Z0R6dEpsRklJLTNBUF9IOVJxVEVfNGpmcHpCU2dtQXdpNnM?oc=5",
+        "sentiment": "positive",
+        "relevance": "high",
         "verification_status": "unverified"
       },
       {
@@ -430,21 +430,21 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "ROLEXRINGS Stock Price and Chart \u2014 NSE:ROLEXRINGS - TradingView",
-        "source": "TradingView",
-        "published": "Mon, 09 Aug 2021 15:58:16 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1talhqRDJqTmViako1YnVHLU1RbjMtZjJXbUhoeUV5Uzl4Sm5ZcTdhMGsyeFNCYlo3TFJfMHFoRjU1V1lTSlBiblBUTnEyQ0ZoRG5OSlU1a01KSmlwZmpvWA?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "Improved Earnings Required Before Rolex Rings Limited (NSE:ROLEXRINGS) Stock's 26% Jump Looks Justified - Simply Wall St",
         "source": "Simply Wall St",
         "published": "Tue, 23 Dec 2025 08:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzBYT1pDWUk0QWp5WG0wZW00M2lxdHdTeEY2R0d2LVB0WFQyMVpxV29TZDRJTWIyOHhOX1IyRVBlLVVKUlh5NzVSWlFPRmhQNHZqN1FCbEZVMkVvcXEzRE5zWmpzR1lSdm5kei1wQWxnaWNqU3JUUDhWUGVvcE1Ib2ZPTWdyUms0b1FDM3VTSFdGaWdQeTJEZnlPOUE0d09ZNnlnWEpVdUprc1cyTl9jWldYajhuMUstZWhYMnhIOVliOHpiVnJ3ZEhrRGtmOW9XY3RWa1FET1pWQ19uQUHSAeMBQVVfeXFMTmlpeTF3THdXLWpkWlVRNEhjVUNiUC0tQWRaTlIzS3VxeVpTSnQyamV5aTA4UjBBYm8tZjE1VjVpQUE2R0JRNXZSZmVvcWl4c2NZNmhhazdVekdidFBFZlowX0ZfRHd6X1JQbVZ0TF9vMXhxaG1ZdEFyeUU0VWpvZ3dfdGZDSHBrWk5CVXZTa1k3eERaLWdReUJHNU44RlVlQ3hQUXJWZEdHVjE1a1R1VkVuUjJpUXdRbXF4VGpMbldVZFZUWnJaZXUxNUkzRUxvZ2VZQTVTQ1dxNW5qdDVDVXQ1Sjg?oc=5",
         "sentiment": "neutral",
         "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "ROLEXRINGS Stock Price and Chart \u2014 NSE:ROLEXRINGS - TradingView",
+        "source": "TradingView",
+        "published": "Mon, 09 Aug 2021 15:58:16 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1talhqRDJqTmViako1YnVHLU1RbjMtZjJXbUhoeUV5Uzl4Sm5ZcTdhMGsyeFNCYlo3TFJfMHFoRjU1V1lTSlBiblBUTnEyQ0ZoRG5OSlU1a01KSmlwZmpvWA?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -470,15 +470,6 @@
         "source": "scanx.trade",
         "published": "Wed, 10 Sep 2025 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGJQRHd1MXJieUlrLU1rbUNQOEZzeTFGSDg4bF9peG04cUZ1WGpTTUtWNzNtQU90VXBGaGJEQWFQQjZHeEhNVlp5YjVKUTlUTElfdVV5TU1aQkJLNHNzbjJXcmFpQWRuYWs5NjZNeENFY0ZGd01SdUtiQk54bEx0TUp1MXBEdGdZNG1DaWpkUWhKeE9kbU1Hdi16WURYYWJYTDFHVUJ6bll5bDh6ZHdySWpRLTB4VHhWLXFVRm0tU2NYTkM3RXIzbDl3?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "Rolex Rings (NSEI:ROLEXRINGS) - Stock Analysis - Simply Wall St",
-        "source": "Simply Wall St",
-        "published": "Wed, 11 Aug 2021 07:25:29 GMT",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYms1Y21BZDhJUG5XSXBwRlRodmtELTdkRXFRNnAtWGkwX1pmOTVhenhpVEtzVGxuRkoxLWRidUNFS2NQVF9TU0NHdXhpVDJac015UXVmSFNlZjEyNHd2OUU2ZmhkT1FpMnJ6bWhfRGVVTnhKTk1JMW81cmdBZ0o0TzI1VzB4QQ?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -529,7 +520,7 @@
         "verification_status": "unverified"
       }
     ],
-    "stored_new": 36,
+    "stored_new": 35,
     "duplicates_skipped": 0,
     "note": "headlines are unverified signals, not confirmed financial evidence",
     "_run_id": 1105
@@ -542,16 +533,16 @@
         "severity": "moderate",
         "evidence": "share count +900.0% YoY",
         "source": "yahoo_finance",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23 19:31:39.121334+00:00"
+        "date": "2026-12-24",
+        "detected_at": "2026-12-24 19:26:40.630134+00:00"
       },
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 4.5% of price (>4%)",
+        "evidence": "ATR 4.4% of price (>4%)",
         "source": "computed",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23 19:31:39.121341+00:00"
+        "date": "2026-12-24",
+        "detected_at": "2026-12-24 19:26:40.630141+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -563,47 +554,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 9.0,
-    "atr_pct_of_price": 0.0454033521393184,
+    "atr_pct_of_price": 0.04411530946484576,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1104
   },
   "9_fundamental_score": 51.0,
-  "10_technical_score": 52.0,
+  "10_technical_score": 42.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 51.7,
+    "score": 44.7,
     "technical_view": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 47.20893662834826,
-      "macd_histogram": -0.4977338017285886,
+      "rsi_14": 46.00088522750526,
+      "macd_histogram": -0.993689640941184,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
-      "low": 161.0,
-      "high": 165.38,
+      "low": 159.0,
+      "high": 163.23,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 143.46
+    "invalidation_level": 142.07
   },
   "13_long_term_assessment": {
-    "score": 51.3,
+    "score": 48.3,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 167.20799224310935,
+      "ema_200_daily": 167.45348507936728,
       "price_vs_ema_200": "above"
     },
     "business_classification": "insufficient_evidence"
   },
-  "14_investment_thesis": "Rolex Rings Limited (ROLEXRINGS) is classified as a 'insufficient_evidence' business with a sideways technical trend. Balanced research score 51.5/100 (fundamental 51.0, technical 52.0, data confidence 72.0, risk 20/100 higher=worse).",
+  "14_investment_thesis": "Rolex Rings Limited (ROLEXRINGS) is classified as a 'insufficient_evidence' business with a sideways technical trend. Balanced research score 46.5/100 (fundamental 51.0, technical 42.0, data confidence 72.0, risk 20/100 higher=worse).",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 143.46 (2x ATR under support)",
+    "Daily close below invalidation level 142.07 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -636,14 +627,14 @@
     "neutral"
   ],
   "combined_scores": {
-    "long_term": 51.3,
-    "short_term": 51.7,
-    "balanced": 51.5,
+    "long_term": 48.3,
+    "short_term": 44.7,
+    "balanced": 46.5,
     "risk_score_higher_is_worse": 20
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-24 01:01 IST",
+    "generated_at": "2026-12-25 00:56 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-12-15 16:03 IST"
   }

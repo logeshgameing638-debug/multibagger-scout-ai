@@ -219,6 +219,11 @@
     "classification": "high_risk",
     "updated_at": "2026-11-19 09:37 IST"
   },
+  "ABSL10BANK": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:54 IST"
+  },
   "ABSLAMC": {
     "balanced": 32.5,
     "classification": "neutral",
@@ -250,9 +255,9 @@
     "updated_at": "2026-11-27 03:38 IST"
   },
   "ACCURACY": {
-    "balanced": 29.5,
+    "balanced": 28.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 09:37 IST"
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "ACE": {
     "balanced": 58.0,
@@ -400,9 +405,9 @@
     "updated_at": "2026-12-15 15:57 IST"
   },
   "AEQUS": {
-    "balanced": 32.0,
+    "balanced": 35.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 09:39 IST"
+    "updated_at": "2026-12-25 00:52 IST"
   },
   "AEROENTER": {
     "balanced": 53.5,
@@ -422,7 +427,7 @@
   "AEROPLANE": {
     "balanced": 36.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 09:39 IST"
+    "updated_at": "2026-12-25 00:55 IST"
   },
   "AETHER": {
     "balanced": 49.5,
@@ -470,9 +475,9 @@
     "updated_at": "2026-12-09 05:25 IST"
   },
   "AGL": {
-    "balanced": 23.5,
+    "balanced": 20.0,
     "classification": "neutral",
-    "updated_at": "2026-11-19 09:57 IST"
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "AGRITECH": {
     "balanced": 33.5,
@@ -670,9 +675,9 @@
     "updated_at": "2026-12-08 08:18 IST"
   },
   "AMAGI": {
-    "balanced": 33.0,
+    "balanced": 37.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 09:59 IST"
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "AMAL": {
     "balanced": 43.0,
@@ -1340,9 +1345,9 @@
     "updated_at": "2026-11-24 06:02 IST"
   },
   "AYE": {
-    "balanced": 28.5,
+    "balanced": 24.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 14:09 IST"
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "AYMSYNTEX": {
     "balanced": 37.5,
@@ -1503,6 +1508,11 @@
     "balanced": 27.0,
     "classification": "high_risk",
     "updated_at": "2026-12-03 20:58 IST"
+  },
+  "BANK10ADD": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:55 IST"
   },
   "BANKADD": {
     "balanced": 1.0,
@@ -1735,9 +1745,9 @@
     "updated_at": "2026-11-19 14:13 IST"
   },
   "BHARATCOAL": {
-    "balanced": 24.2,
+    "balanced": 22.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 14:13 IST"
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "BHARATFORG": {
     "balanced": 39.0,
@@ -2884,6 +2894,11 @@
     "classification": "neutral",
     "updated_at": "2026-11-20 03:59 IST"
   },
+  "DEFENCE": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:54 IST"
+  },
   "DELHIVERY": {
     "balanced": 41.5,
     "classification": "neutral",
@@ -3038,6 +3053,11 @@
     "balanced": 30.0,
     "classification": "neutral",
     "updated_at": "2026-11-20 04:02 IST"
+  },
+  "DIVIDEND": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "DIVISLAB": {
     "balanced": 59.5,
@@ -3419,6 +3439,11 @@
     "classification": "neutral",
     "updated_at": "2026-11-21 02:28 IST"
   },
+  "ENERGY": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:50 IST"
+  },
   "ENERGYDEV": {
     "balanced": 31.8,
     "classification": "high_risk,attractive_valuation",
@@ -3508,6 +3533,11 @@
     "balanced": 43.5,
     "classification": "attractive_valuation",
     "updated_at": "2026-11-24 05:59 IST"
+  },
+  "ESENSEX": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:51 IST"
   },
   "ESFL": {
     "balanced": 31.0,
@@ -3728,6 +3758,11 @@
     "balanced": 50.2,
     "classification": "neutral",
     "updated_at": "2026-11-24 06:03 IST"
+  },
+  "FLEXIADD": {
+    "balanced": 17.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:49 IST"
   },
   "FLEXITUFF": {
     "balanced": 42.5,
@@ -4359,6 +4394,11 @@
     "classification": "high_risk,strong_technical_trend",
     "updated_at": "2026-11-26 03:35 IST"
   },
+  "GROWWHOSPI": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:54 IST"
+  },
   "GROWWPOWER": {
     "balanced": 1.0,
     "classification": "insufficient_evidence",
@@ -4713,6 +4753,11 @@
     "balanced": 1.0,
     "classification": "insufficient_evidence",
     "updated_at": "2026-12-16 11:48 IST"
+  },
+  "HEALTHCARE": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "HEALTHIETF": {
     "balanced": 1.0,
@@ -5353,6 +5398,11 @@
     "balanced": 19.5,
     "classification": "high_risk",
     "updated_at": "2026-11-28 03:20 IST"
+  },
+  "INFRA": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:54 IST"
   },
   "INFRABEES": {
     "balanced": 1.0,
@@ -6464,6 +6514,11 @@
     "classification": "neutral",
     "updated_at": "2026-12-03 20:58 IST"
   },
+  "KSR": {
+    "balanced": 33.0,
+    "classification": "attractive_valuation",
+    "updated_at": "2026-12-25 00:51 IST"
+  },
   "KSSMART": {
     "balanced": 43.0,
     "classification": "neutral",
@@ -7309,6 +7364,11 @@
     "classification": "insufficient_evidence",
     "updated_at": "2026-12-22 02:57 IST"
   },
+  "MIDCAPADD": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:52 IST"
+  },
   "MIDCAPETF": {
     "balanced": 1.0,
     "classification": "insufficient_evidence",
@@ -8028,6 +8088,11 @@
     "balanced": 1.0,
     "classification": "insufficient_evidence",
     "updated_at": "2026-12-22 02:53 IST"
+  },
+  "NIFTYCASE": {
+    "balanced": 21.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "NIFTYETF": {
     "balanced": 1.0,
@@ -10099,6 +10164,16 @@
     "classification": "neutral",
     "updated_at": "2026-12-17 02:58 IST"
   },
+  "SBIMID150": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:56 IST"
+  },
+  "SBIMIDMOM": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:55 IST"
+  },
   "SBIN": {
     "balanced": 42.0,
     "classification": "neutral",
@@ -10703,6 +10778,16 @@
     "balanced": 37.8,
     "classification": "high_risk",
     "updated_at": "2026-12-18 00:48 IST"
+  },
+  "SMALL250": {
+    "balanced": 18.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:50 IST"
+  },
+  "SMALLADD": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:52 IST"
   },
   "SMALLCAP": {
     "balanced": 1.0,
@@ -11884,6 +11969,11 @@
     "classification": "insufficient_evidence",
     "updated_at": "2026-12-24 00:54 IST"
   },
+  "TOP20": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:53 IST"
+  },
   "TORNTPHARM": {
     "balanced": 53.5,
     "classification": "high_risk",
@@ -12334,6 +12424,11 @@
     "classification": "neutral",
     "updated_at": "2026-12-24 00:58 IST"
   },
+  "VALUE": {
+    "balanced": 1.0,
+    "classification": "insufficient_evidence",
+    "updated_at": "2026-12-25 00:55 IST"
+  },
   "VAML": {
     "balanced": 29.5,
     "classification": "high_risk",
@@ -12455,119 +12550,154 @@
     "updated_at": "2026-12-24 01:01 IST"
   },
   "VGUARD": {
-    "balanced": 54.5,
+    "balanced": 48.0,
     "classification": "neutral",
-    "updated_at": "2026-12-03 20:58 IST"
+    "updated_at": "2026-12-25 00:49 IST"
+  },
+  "VHL": {
+    "balanced": 32.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:49 IST"
   },
   "VIDHIING": {
-    "balanced": 44.5,
+    "balanced": 42.5,
     "classification": "neutral",
-    "updated_at": "2026-11-27 03:32 IST"
+    "updated_at": "2026-12-25 00:49 IST"
   },
-  "VIJAYA": {
-    "balanced": 51.5,
-    "classification": "neutral",
-    "updated_at": "2026-12-16 11:48 IST"
-  },
-  "VIJSOLX": {
-    "balanced": 44.8,
-    "classification": "high_risk",
-    "updated_at": "2026-11-26 03:37 IST"
-  },
-  "VIKASECO": {
-    "balanced": 16.0,
-    "classification": "high_risk",
-    "updated_at": "2026-11-26 03:37 IST"
-  },
-  "VIKASLIFE": {
-    "balanced": 34.0,
-    "classification": "attractive_valuation",
-    "updated_at": "2026-12-15 15:56 IST"
-  },
-  "VIKRAMSOLR": {
-    "balanced": 42.0,
-    "classification": "neutral",
-    "updated_at": "2026-12-24 00:57 IST"
-  },
-  "VIKRAN": {
+  "VIDYAWIRES": {
     "balanced": 33.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-24 00:57 IST"
+    "updated_at": "2026-12-25 00:49 IST"
+  },
+  "VIJAYA": {
+    "balanced": 50.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:49 IST"
+  },
+  "VIJSOLX": {
+    "balanced": 34.2,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:49 IST"
+  },
+  "VIKASECO": {
+    "balanced": 17.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:49 IST"
+  },
+  "VIKASLIFE": {
+    "balanced": 28.5,
+    "classification": "attractive_valuation",
+    "updated_at": "2026-12-25 00:49 IST"
+  },
+  "VIKRAMSOLR": {
+    "balanced": 44.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:49 IST"
+  },
+  "VIKRAN": {
+    "balanced": 27.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "VIMTALABS": {
     "balanced": 42.5,
     "classification": "neutral",
-    "updated_at": "2026-11-24 06:04 IST"
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "VINATIORGA": {
-    "balanced": 49.5,
+    "balanced": 40.8,
     "classification": "neutral",
-    "updated_at": "2026-11-24 06:03 IST"
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "VINCOFE": {
-    "balanced": 31.0,
+    "balanced": 44.0,
     "classification": "neutral",
-    "updated_at": "2026-12-09 05:24 IST"
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "VINDHYATEL": {
-    "balanced": 16.0,
+    "balanced": 24.8,
     "classification": "high_risk",
-    "updated_at": "2026-11-20 03:58 IST"
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "VINEETLAB": {
-    "balanced": 26.0,
+    "balanced": 32.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-16 11:45 IST"
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "VINNY": {
-    "balanced": 38.5,
+    "balanced": 42.0,
     "classification": "neutral",
-    "updated_at": "2026-12-18 00:47 IST"
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "VINYLINDIA": {
-    "balanced": 39.5,
+    "balanced": 40.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-24 06:03 IST"
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "VIPCLOTHNG": {
-    "balanced": 37.0,
+    "balanced": 28.5,
     "classification": "attractive_valuation",
-    "updated_at": "2026-12-01 08:55 IST"
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "VIPIND": {
-    "balanced": 8.0,
+    "balanced": 17.5,
     "classification": "high_risk",
-    "updated_at": "2026-11-19 20:39 IST"
+    "updated_at": "2026-12-25 00:50 IST"
   },
   "VIPULLTD": {
-    "balanced": 26.0,
+    "balanced": 23.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-20 02:42 IST"
+    "updated_at": "2026-12-25 00:51 IST"
   },
   "VIRINCHI": {
-    "balanced": 23.0,
+    "balanced": 27.0,
     "classification": "neutral",
-    "updated_at": "2026-11-28 03:17 IST"
+    "updated_at": "2026-12-25 00:51 IST"
   },
   "VIRTUALG": {
-    "balanced": 19.5,
+    "balanced": 25.0,
     "classification": "high_risk",
-    "updated_at": "2026-12-08 08:16 IST"
+    "updated_at": "2026-12-25 00:51 IST"
+  },
+  "VISACHROME": {
+    "balanced": 31.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:51 IST"
   },
   "VISHAL": {
-    "balanced": 33.5,
+    "balanced": 32.0,
     "classification": "neutral",
-    "updated_at": "2026-12-09 05:22 IST"
+    "updated_at": "2026-12-25 00:51 IST"
   },
   "VISHNU": {
-    "balanced": 36.5,
+    "balanced": 39.2,
     "classification": "neutral",
-    "updated_at": "2026-11-20 03:58 IST"
+    "updated_at": "2026-12-25 00:51 IST"
   },
   "VISHWARAJ": {
     "balanced": 12.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-15 15:59 IST"
+    "updated_at": "2026-12-25 00:51 IST"
+  },
+  "VISL": {
+    "balanced": 23.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:51 IST"
+  },
+  "VITAL": {
+    "balanced": 23.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:51 IST"
+  },
+  "VIVIANA": {
+    "balanced": 40.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:51 IST"
+  },
+  "VIVIDHA": {
+    "balanced": 27.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:51 IST"
   },
   "VIVIDM": {
     "balanced": 48.0,
@@ -12575,64 +12705,79 @@
     "updated_at": "2026-12-12 11:48 IST"
   },
   "VIVOBIOT": {
-    "balanced": 26.8,
+    "balanced": 29.0,
     "classification": "neutral",
-    "updated_at": "2026-11-20 02:39 IST"
+    "updated_at": "2026-12-25 00:52 IST"
   },
   "VIYASH": {
     "balanced": 43.0,
     "classification": "neutral",
-    "updated_at": "2026-11-20 02:49 IST"
+    "updated_at": "2026-12-25 00:52 IST"
   },
   "VLEGOV": {
-    "balanced": 23.5,
+    "balanced": 29.5,
     "classification": "neutral",
-    "updated_at": "2026-12-19 00:43 IST"
+    "updated_at": "2026-12-25 00:52 IST"
   },
   "VLSFINANCE": {
-    "balanced": 26.0,
+    "balanced": 21.0,
     "classification": "high_risk",
-    "updated_at": "2026-11-20 02:37 IST"
+    "updated_at": "2026-12-25 00:52 IST"
   },
   "VMART": {
-    "balanced": 48.0,
+    "balanced": 32.0,
     "classification": "high_risk",
-    "updated_at": "2026-12-08 08:16 IST"
+    "updated_at": "2026-12-25 00:52 IST"
   },
   "VMM": {
-    "balanced": 33.5,
+    "balanced": 44.5,
     "classification": "neutral",
-    "updated_at": "2026-12-23 01:18 IST"
+    "updated_at": "2026-12-25 00:52 IST"
   },
   "VMSTMT": {
     "balanced": 31.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-24 00:58 IST"
+    "updated_at": "2026-12-25 00:52 IST"
+  },
+  "VNL": {
+    "balanced": 42.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:52 IST"
   },
   "VOEPL": {
-    "balanced": 27.0,
+    "balanced": 23.0,
     "classification": "neutral",
-    "updated_at": "2026-12-18 00:44 IST"
+    "updated_at": "2026-12-25 00:52 IST"
+  },
+  "VOGL": {
+    "balanced": 28.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:52 IST"
   },
   "VOITHPAPR": {
-    "balanced": 49.5,
+    "balanced": 35.0,
     "classification": "neutral",
-    "updated_at": "2026-11-21 02:26 IST"
+    "updated_at": "2026-12-25 00:52 IST"
   },
   "VOLTAMP": {
-    "balanced": 41.5,
+    "balanced": 48.0,
     "classification": "neutral",
-    "updated_at": "2026-12-02 16:59 IST"
+    "updated_at": "2026-12-25 00:53 IST"
+  },
+  "VOLTAS": {
+    "balanced": 36.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "VPRPL": {
-    "balanced": 21.5,
+    "balanced": 22.5,
     "classification": "high_risk,attractive_valuation",
-    "updated_at": "2026-12-19 00:44 IST"
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "VRAJ": {
-    "balanced": 21.5,
+    "balanced": 43.0,
     "classification": "neutral",
-    "updated_at": "2026-12-22 02:57 IST"
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "VRFILMS": {
     "balanced": 42.2,
@@ -12640,114 +12785,154 @@
     "updated_at": "2026-12-15 15:56 IST"
   },
   "VRLLOG": {
-    "balanced": 49.5,
+    "balanced": 44.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-09 05:26 IST"
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "VSSL": {
-    "balanced": 50.2,
+    "balanced": 48.2,
     "classification": "neutral",
-    "updated_at": "2026-12-08 08:14 IST"
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "VSTIND": {
-    "balanced": 36.8,
+    "balanced": 29.0,
     "classification": "neutral",
-    "updated_at": "2026-11-20 02:34 IST"
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "VSTL": {
-    "balanced": 31.0,
+    "balanced": 35.0,
     "classification": "neutral",
-    "updated_at": "2026-12-22 02:54 IST"
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "VSTTILLERS": {
-    "balanced": 37.5,
+    "balanced": 38.2,
     "classification": "neutral",
-    "updated_at": "2026-11-26 03:39 IST"
+    "updated_at": "2026-12-25 00:53 IST"
+  },
+  "VTL": {
+    "balanced": 38.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:53 IST"
   },
   "WAAREEENER": {
     "balanced": 44.0,
     "classification": "neutral",
-    "updated_at": "2026-12-23 01:17 IST"
+    "updated_at": "2026-12-25 00:54 IST"
   },
   "WAAREEINDO": {
-    "balanced": 42.5,
-    "classification": "neutral",
-    "updated_at": "2026-12-05 02:50 IST"
-  },
-  "WAAREERTL": {
-    "balanced": 47.5,
-    "classification": "neutral",
-    "updated_at": "2026-12-08 08:15 IST"
-  },
-  "WABAG": {
-    "balanced": 35.0,
-    "classification": "neutral",
-    "updated_at": "2026-12-05 02:50 IST"
-  },
-  "WALCHANNAG": {
-    "balanced": 18.0,
-    "classification": "high_risk",
-    "updated_at": "2026-11-19 20:37 IST"
-  },
-  "WANBURY": {
-    "balanced": 36.0,
-    "classification": "high_risk",
-    "updated_at": "2026-11-24 06:03 IST"
-  },
-  "WATERBASE": {
-    "balanced": 17.8,
-    "classification": "high_risk",
-    "updated_at": "2026-11-24 06:01 IST"
-  },
-  "WCIL": {
-    "balanced": 42.5,
-    "classification": "high_risk",
-    "updated_at": "2026-12-23 01:15 IST"
-  },
-  "WEALTH": {
-    "balanced": 41.0,
-    "classification": "neutral",
-    "updated_at": "2026-12-24 00:59 IST"
-  },
-  "WEBELSOLAR": {
-    "balanced": 42.5,
-    "classification": "neutral",
-    "updated_at": "2026-11-20 04:01 IST"
-  },
-  "WEIZMANIND": {
-    "balanced": 26.5,
-    "classification": "neutral",
-    "updated_at": "2026-11-21 02:27 IST"
-  },
-  "WEL": {
-    "balanced": 16.5,
-    "classification": "high_risk",
-    "updated_at": "2026-12-17 03:00 IST"
-  },
-  "WELCORP": {
     "balanced": 44.5,
     "classification": "neutral",
-    "updated_at": "2026-11-27 03:35 IST"
+    "updated_at": "2026-12-25 00:54 IST"
+  },
+  "WAAREERTL": {
+    "balanced": 39.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:54 IST"
+  },
+  "WABAG": {
+    "balanced": 45.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:54 IST"
+  },
+  "WAKEFIT": {
+    "balanced": 49.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:54 IST"
+  },
+  "WALCHANNAG": {
+    "balanced": 20.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:54 IST"
+  },
+  "WANBURY": {
+    "balanced": 34.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:54 IST"
+  },
+  "WATERBASE": {
+    "balanced": 27.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:54 IST"
+  },
+  "WCIL": {
+    "balanced": 36.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:54 IST"
+  },
+  "WEALTH": {
+    "balanced": 33.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:54 IST"
+  },
+  "WEBELSOLAR": {
+    "balanced": 45.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:54 IST"
+  },
+  "WEIZMANIND": {
+    "balanced": 41.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:55 IST"
+  },
+  "WEL": {
+    "balanced": 43.0,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:55 IST"
+  },
+  "WELCORP": {
+    "balanced": 48.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:55 IST"
   },
   "WELENT": {
-    "balanced": 42.0,
+    "balanced": 34.5,
     "classification": "neutral",
-    "updated_at": "2026-12-01 08:54 IST"
+    "updated_at": "2026-12-25 00:55 IST"
   },
   "WELINV": {
-    "balanced": 33.5,
+    "balanced": 23.5,
     "classification": "high_risk",
-    "updated_at": "2026-12-05 02:50 IST"
+    "updated_at": "2026-12-25 00:55 IST"
+  },
+  "WELSPLSOL": {
+    "balanced": 27.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:55 IST"
   },
   "WELSPUNLIV": {
-    "balanced": 47.0,
+    "balanced": 39.2,
     "classification": "neutral",
-    "updated_at": "2026-11-20 03:54 IST"
+    "updated_at": "2026-12-25 00:55 IST"
+  },
+  "WENDT": {
+    "balanced": 26.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:55 IST"
+  },
+  "WESTLIFE": {
+    "balanced": 32.5,
+    "classification": "high_risk",
+    "updated_at": "2026-12-25 00:55 IST"
+  },
+  "WEWIN": {
+    "balanced": 41.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:55 IST"
   },
   "WEWORK": {
-    "balanced": 35.0,
+    "balanced": 35.5,
     "classification": "high_risk,attractive_valuation",
-    "updated_at": "2026-12-24 01:00 IST"
+    "updated_at": "2026-12-25 00:56 IST"
+  },
+  "WHBRADY": {
+    "balanced": 40.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:56 IST"
+  },
+  "WHEELS": {
+    "balanced": 44.5,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:56 IST"
   },
   "WINDLAS": {
     "balanced": 44.0,
@@ -12773,6 +12958,11 @@
     "balanced": 36.0,
     "classification": "neutral",
     "updated_at": "2026-12-09 05:21 IST"
+  },
+  "WORTHPERI": {
+    "balanced": 30.0,
+    "classification": "neutral",
+    "updated_at": "2026-12-25 00:49 IST"
   },
   "XCHANGING": {
     "balanced": 40.8,

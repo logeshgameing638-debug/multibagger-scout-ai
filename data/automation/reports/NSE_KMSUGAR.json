@@ -5,11 +5,11 @@
     "name": "K.M. Sugar Mills Limited",
     "sector": "Consumer Defensive",
     "industry": "Confectioners",
-    "market_cap": 2969765376,
+    "market_cap": 2977125376,
     "website": "https://www.kmsugar.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-23 19:31:45.029586+00:00",
+    "generated_at": "2026-12-24 19:26:47.701888+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -77,35 +77,35 @@
     "assessment": "sideways",
     "daily": {
       "timeframe": "1d",
-      "last_close": 32.099998474121094,
+      "last_close": 32.279998779296875,
       "emas": {
-        "ema_20": 33.24123910908668,
-        "ema_50": 32.361080262863815,
-        "ema_100": 31.159746621741927,
-        "ema_200": 29.916058484696585
+        "ema_20": 33.14969241101146,
+        "ema_50": 32.35790059684158,
+        "ema_100": 31.181929832782618,
+        "ema_200": 29.939580278672707
       },
       "smas": {
-        "sma_20": 33.62999992370605,
-        "sma_50": 32.02399993896484,
-        "sma_100": 30.927999935150147,
-        "sma_200": 29.12549997329712
+        "sma_20": 33.674499893188475,
+        "sma_50": 32.14739990234375,
+        "sma_100": 30.973399925231934,
+        "sma_200": 29.162299966812135
       },
-      "rsi_14": 44.985899685126924,
+      "rsi_14": 45.98319029660342,
       "macd": {
-        "macd_line": 0.0981352254093153,
-        "signal_line": 0.47616432895952393,
-        "histogram": -0.37802910355020863
+        "macd_line": 0.017150915868135996,
+        "signal_line": 0.38436164634124637,
+        "histogram": -0.36721073047311037
       },
-      "adx_14": 22.082738764901528,
-      "atr_14": 1.8593167454457693,
+      "adx_14": 21.27447720398649,
+      "atr_14": 1.8115085808715181,
       "bollinger": {
-        "middle": 33.62999992370605,
-        "upper": 36.622650770535806,
-        "lower": 30.6373490768763
+        "middle": 33.674499893188475,
+        "upper": 36.551124429508256,
+        "lower": 30.797875356868694
       },
-      "volume_sma_20": 297847.2,
-      "relative_volume": 0.3588047831236956,
-      "support": 30.510000228881836,
+      "volume_sma_20": 291305.5,
+      "relative_volume": 0.1681911258112188,
+      "support": 30.6299991607666,
       "resistance": 38.099998474121094,
       "price_structure": {
         "structure": "uptrend (higher highs, higher lows)",
@@ -120,19 +120,19 @@
       "breakdown": false,
       "momentum_divergence": null,
       "entry_zone": {
-        "low": 30.51,
-        "high": 31.44,
+        "low": 30.63,
+        "high": 31.54,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 26.79,
-      "atr_risk_distance": 1.8593167454457693,
+      "invalidation_level": 27.01,
+      "atr_risk_distance": 1.8115085808715181,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 44.985899685126924,
-      "macd_histogram": -0.37802910355020863,
+      "rsi_14": 45.98319029660342,
+      "macd_histogram": -0.36721073047311037,
       "breakout": false,
       "breakdown": false
     },
@@ -142,7 +142,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 29.916058484696585,
+      "ema_200_daily": 29.939580278672707,
       "price_vs_ema_200": "above"
     }
   },
@@ -153,7 +153,7 @@
     "evidence": [],
     "sector": "Consumer Defensive",
     "industry": "Confectioners",
-    "market_cap": 2969765376,
+    "market_cap": 2977125376,
     "moat_assessment": "No competitive moat claimed: insufficient qualitative evidence.",
     "unassessed_areas": [
       "business model detail (needs annual report reading)",
@@ -168,12 +168,12 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 5.004651,
+      "pe_trailing": 5.1041007,
       "pe_forward": null,
-      "pb": 0.83722377,
-      "ev_ebitda": 3.054,
-      "ev_sales": 0.389,
-      "peg": 0.53,
+      "pb": 0.8392987,
+      "ev_ebitda": 3.063,
+      "ev_sales": 0.39,
+      "peg": 0.52,
       "dividend_yield": 0.0,
       "industry_pe": null
     },
@@ -198,8 +198,8 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": 0.5042120156168697,
-    "current_price": 32.099998474121094,
+    "margin_of_safety_vs_base_case": 0.501431891232646,
+    "current_price": 32.279998779296875,
     "_run_id": 1117
   },
   "7_news_intelligence": {
@@ -232,15 +232,6 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "NCLT sanctions KM Sugar Mills distillery demerger with April 1, 2026 appointed date - scanx.trade",
-        "source": "scanx.trade",
-        "published": "Thu, 20 Aug 2026 09:16:33 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEk5MmxOc2E1TVAxQzRnblRDbVlOdVpZWjd6Z0Nkb01kaTJrMmphZ0dMcWFlTGtfODFWck5RSWxLOEp5RzBjMURsc3JCYjdRc3NWa2V0TERrRnlkV3VmbGxXQXNHSUJ1Qlp6Z0x5WFcwVlB4YU9MQ1dGSUlUVE9pQjhXWjlOQnUtcGZZSjZ4TXdlWDRIVWs2ZlQycU5MWUFzWS16N3VITUZxOGRvNmNORTI5R1l0LURFdW96S2dEYnk?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
         "headline": "K.M. Sugar Mills KMSUGAR Distillery Demerger Shares Allotted - Kalkine India",
         "source": "Kalkine India",
         "published": "Mon, 12 Oct 2026 07:00:00 GMT",
@@ -259,6 +250,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "KM Sugar Mills Q2FY27 results: Net profit up 111% YoY to \u20b92,336 lakh - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Thu, 05 Nov 2026 11:34:42 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnR1NlRnemRPVWdnVTJZS0llcTdMa0Y4WFZtR2g2cTQzaXVObnVJRHlSdlBaRlNzTWNvS3FGa2RzZWZjWXJZTjlDN18wLVlZRy1VZ0hSWmNENXdVY3F2V0JQQ1I0WWNQZkVRNWp2TVpGWll2Ml85eWlGWVlxd3ljRGtmclVSTl9UcXFYWVkzR2M5VlN2NDVTYjBXeHRONnp4WEtvVE9pNlRUMDRsOEsyVDl3dXlNazZCUV90aldTUQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "K M Sugar Mills gets NCLT approval for demerger - ChiniMandi",
         "source": "ChiniMandi",
         "published": "Sat, 28 Mar 2026 07:00:00 GMT",
@@ -268,10 +268,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "KM Sugar Mills Q2FY27 results: Net profit up 111% YoY to \u20b92,336 lakh - scanx.trade",
+        "headline": "NCLT sanctions KM Sugar Mills distillery demerger with April 1, 2026 appointed date - scanx.trade",
         "source": "scanx.trade",
-        "published": "Thu, 05 Nov 2026 11:34:42 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnR1NlRnemRPVWdnVTJZS0llcTdMa0Y4WFZtR2g2cTQzaXVObnVJRHlSdlBaRlNzTWNvS3FGa2RzZWZjWXJZTjlDN18wLVlZRy1VZ0hSWmNENXdVY3F2V0JQQ1I0WWNQZkVRNWp2TVpGWll2Ml85eWlGWVlxd3ljRGtmclVSTl9UcXFYWVkzR2M5VlN2NDVTYjBXeHRONnp4WEtvVE9pNlRUMDRsOEsyVDl3dXlNazZCUV90aldTUQ?oc=5",
+        "published": "Thu, 20 Aug 2026 09:16:33 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEk5MmxOc2E1TVAxQzRnblRDbVlOdVpZWjd6Z0Nkb01kaTJrMmphZ0dMcWFlTGtfODFWck5RSWxLOEp5RzBjMURsc3JCYjdRc3NWa2V0TERrRnlkV3VmbGxXQXNHSUJ1Qlp6Z0x5WFcwVlB4YU9MQ1dGSUlUVE9pQjhXWjlOQnUtcGZZSjZ4TXdlWDRIVWs2ZlQycU5MWUFzWS16N3VITUZxOGRvNmNORTI5R1l0LURFdW96S2dEYnk?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -378,10 +378,10 @@
       {
         "category": "high_volatility",
         "severity": "moderate",
-        "evidence": "ATR 5.8% of price (>4%)",
+        "evidence": "ATR 5.6% of price (>4%)",
         "source": "computed",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23 19:31:44.692912+00:00"
+        "date": "2026-12-24",
+        "detected_at": "2026-12-24 19:26:47.356356+00:00"
       }
     ],
     "unassessed_governance_items": [
@@ -393,47 +393,47 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.057922642798402126,
+    "atr_pct_of_price": 0.05611860747756126,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1118
   },
   "9_fundamental_score": 52.0,
-  "10_technical_score": 29.0,
+  "10_technical_score": 33.0,
   "11_data_confidence": 72.0,
   "12_short_term_assessment": {
-    "score": 35.9,
+    "score": 38.7,
     "technical_view": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 44.985899685126924,
-      "macd_histogram": -0.37802910355020863,
+      "rsi_14": 45.98319029660342,
+      "macd_histogram": -0.36721073047311037,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
-      "low": 30.51,
-      "high": 31.44,
+      "low": 30.63,
+      "high": 31.54,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 26.79
+    "invalidation_level": 27.01
   },
   "13_long_term_assessment": {
-    "score": 45.1,
+    "score": 46.3,
     "trend": {
       "timeframes": [
         "weekly",
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 29.916058484696585,
+      "ema_200_daily": 29.939580278672707,
       "price_vs_ema_200": "above"
     },
     "business_classification": "insufficient_evidence"
   },
-  "14_investment_thesis": "K.M. Sugar Mills Limited (KMSUGAR) is classified as a 'insufficient_evidence' business with a sideways technical trend. Balanced research score 40.5/100 (fundamental 52.0, technical 29.0, data confidence 72.0, risk 10/100 higher=worse).",
+  "14_investment_thesis": "K.M. Sugar Mills Limited (KMSUGAR) is classified as a 'insufficient_evidence' business with a sideways technical trend. Balanced research score 42.5/100 (fundamental 52.0, technical 33.0, data confidence 72.0, risk 10/100 higher=worse).",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 26.79 (2x ATR under support)",
+    "Daily close below invalidation level 27.01 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -466,14 +466,14 @@
     "attractive_valuation"
   ],
   "combined_scores": {
-    "long_term": 45.1,
-    "short_term": 35.9,
-    "balanced": 40.5,
+    "long_term": 46.3,
+    "short_term": 38.7,
+    "balanced": 42.5,
     "risk_score_higher_is_worse": 10
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-24 01:01 IST",
+    "generated_at": "2026-12-25 00:56 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-12-02 17:04 IST"
   }
