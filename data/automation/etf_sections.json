@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 00:56 IST",
+ "generated_at": "2026-12-26 00:43 IST",
  "sources": {
   "nav": "AMFI NAVAll file, NAVs dated 24-Dec-2026 (https://portal.amfiindia.com/spages/NAVAll.txt)",
   "prices": "BSE official equity bhavcopy, session 2026-12-24"
@@ -125,7 +125,7 @@
    "category": "Debt",
    "tracks": "Nifty 1D Rate index (overnight money market)",
    "nav": 1000.0,
-   "nav_date": "24-Dec-2026",
+   "nav_date": "27-Dec-2026",
    "close": 1000.01,
    "close_session": "2026-12-24",
    "day_volume": 262831,
@@ -152,13 +152,13 @@
    "name": "Motilal Oswal Nasdaq 100 ETF",
    "category": "International equity",
    "tracks": "Nasdaq 100 index",
-   "nav": 252.9766,
-   "nav_date": "23-Dec-2026",
+   "nav": 254.4609,
+   "nav_date": "24-Dec-2026",
    "close": 283.54,
    "close_session": "2026-12-24",
    "day_volume": 19094,
    "day_traded_value": 5432221.0,
-   "close_vs_nav_pct": 12.08
+   "close_vs_nav_pct": 11.43
   },
   {
    "symbol": "MAFANG",
@@ -166,13 +166,13 @@
    "name": "Mirae Asset NYSE FANG+ ETF",
    "category": "International equity",
    "tracks": "NYSE FANG+ index",
-   "nav": 162.6894,
-   "nav_date": "23-Dec-2026",
+   "nav": 163.4421,
+   "nav_date": "24-Dec-2026",
    "close": 231.57,
    "close_session": "2026-12-24",
    "day_volume": 21770,
    "day_traded_value": 5058630.0,
-   "close_vs_nav_pct": 42.34
+   "close_vs_nav_pct": 41.68
   },
   {
    "symbol": "MIDCAPETF",

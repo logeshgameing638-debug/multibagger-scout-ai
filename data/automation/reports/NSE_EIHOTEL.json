@@ -9,7 +9,7 @@
     "website": "https://www.eihltd.com"
   },
   "2_source_and_timestamp": {
-    "generated_at": "2026-12-24 19:26:31.997009+00:00",
+    "generated_at": "2026-12-25 19:13:00.505151+00:00",
     "price_note": "Yahoo Finance NSE/BSE quotes typically delayed ~15 minutes",
     "agent_statuses": {
       "fundamental": "partial",
@@ -80,34 +80,34 @@
     "assessment": "sideways",
     "daily": {
       "timeframe": "1d",
-      "last_close": 351.20001220703125,
+      "last_close": 347.70001220703125,
       "emas": {
-        "ema_20": 352.2373523035358,
-        "ema_50": 334.3240240255639,
-        "ema_100": 323.76378836465994,
-        "ema_200": 324.32809073999044
+        "ema_20": 351.80522467529727,
+        "ema_50": 334.8485725816999,
+        "ema_100": 324.23777299520196,
+        "ema_200": 324.56064717249836
       },
       "smas": {
-        "sma_20": 356.12500457763673,
-        "sma_50": 324.827001953125,
-        "sma_100": 312.88750030517576,
-        "sma_200": 315.1747496032715
+        "sma_20": 356.87500457763673,
+        "sma_50": 326.02300231933594,
+        "sma_100": 313.0440005493164,
+        "sma_200": 315.3504997253418
       },
-      "rsi_14": 53.019162537148596,
+      "rsi_14": 50.41682140107636,
       "macd": {
-        "macd_line": 9.430638976244268,
-        "signal_line": 12.225917338242555,
-        "histogram": -2.795278361998287
+        "macd_line": 7.970035491608257,
+        "signal_line": 11.374740968915695,
+        "histogram": -3.404705477307438
       },
-      "adx_14": 42.38069610693894,
-      "atr_14": 12.60948529040066,
+      "adx_14": 40.66583340923231,
+      "atr_14": 12.480235469155524,
       "bollinger": {
-        "middle": 356.12500457763673,
-        "upper": 377.3295586582338,
-        "lower": 334.92045049703967
+        "middle": 356.87500457763673,
+        "upper": 375.4945049340255,
+        "lower": 338.255504221248
       },
-      "volume_sma_20": 785844.5,
-      "relative_volume": 0.14583928499849524,
+      "volume_sma_20": 776693.9,
+      "relative_volume": 0.11940096349411267,
       "support": 303.29998779296875,
       "resistance": 393.29998779296875,
       "price_structure": {
@@ -124,18 +124,18 @@
       "momentum_divergence": null,
       "entry_zone": {
         "low": 303.3,
-        "high": 309.6,
+        "high": 309.54,
         "basis": "near identified support plus half ATR buffer"
       },
-      "invalidation_level": 278.08,
-      "atr_risk_distance": 12.60948529040066,
+      "invalidation_level": 278.34,
+      "atr_risk_distance": 12.480235469155524,
       "provisional_last_bar": false
     },
     "short_term_report": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 53.019162537148596,
-      "macd_histogram": -2.795278361998287,
+      "rsi_14": 50.41682140107636,
+      "macd_histogram": -3.404705477307438,
       "breakout": false,
       "breakdown": false
     },
@@ -145,7 +145,7 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 324.32809073999044,
+      "ema_200_daily": 324.56064717249836,
       "price_vs_ema_200": "above"
     }
   },
@@ -171,7 +171,7 @@
   },
   "6_valuation": {
     "multiples": {
-      "pe_trailing": 29.616697,
+      "pe_trailing": 29.317034,
       "pe_forward": 21.950758,
       "pb": 4.0047917,
       "ev_ebitda": 18.943,
@@ -201,8 +201,8 @@
       }
     },
     "dcf_not_calculated_reason": null,
-    "margin_of_safety_vs_base_case": -3.5690149390961046,
-    "current_price": 351.20001220703125,
+    "margin_of_safety_vs_base_case": -3.5234809079713862,
+    "current_price": 347.70001220703125,
     "_run_id": 1082
   },
   "7_news_intelligence": {
@@ -213,15 +213,6 @@
         "published": "Tue, 22 Dec 2026 09:27:12 GMT",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmdRX2tTbWVDQkdsaFBKR2c3S3ZmcmRGQjlJOXJKMUFmYldYaGh4dFJzQndHdG8wRTh1TFpPelBJNElRb2NTbC1QMUJnb0NUVGRKdlZGdnRoZXV6aEd0VnF4eVZKUm9SVHRkbDZWbjNiYmR5eGszMGNjQ2U0RTVINFBJQ3JZZnNjWWttc0R0MjNqeFYwQmJ4bDE0eG9wOEg3ZGNoeDZFY1pJbTIyOFhXcDM3NA?oc=5",
         "sentiment": "positive",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EIHOTEL Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
-        "source": "TradingView",
-        "published": "Thu, 25 Jun 2026 18:58:50 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sNEpKMjNrUzZLdW43OERFYzd4eUhvSkkxSnphclBVOWUtQ0R2UXBZMU1NNVl0dnVDcnQwUlhQMTdtSnR6QjdsbWtuSURNczNXakVDUkVVSW8tVmNmeS1rOTVVQnlPZFlZNUhZNXV1cDI0ZjF4VTAwQjdB?oc=5",
-        "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
       },
@@ -241,15 +232,6 @@
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRXByemhTN19laWQtbGhESWFWa19RN1k0RmFEM3J1RnNRN2kzLXprSndKWjlrQjIybHpoWVZkaG9yYUkwU09OMldrQWJCV2NhNG9GbWJYN0Jtbk5DaXBaTWhpUzVZM3ktamR2ajVJcllzYWdFeHJOc2pqN2Z5YlB3ZHBfSzN3Y0FHTzFNbGZ6WVpKUExjbk5tYkUxWFdXb3dFZTFsV2Z3UUhJZ1VLRzQ0SWpHMjVmbW5HdTFZYnRLNDRfRzY5T2c00gHMAUFVX3lxTE9hVVV2VUpQMTdNVUs5clRGX1BvZmZVMHZOUC1pMng0SDM3T0w5T0Jja0xNcWtxeUhBRmxHVGlEbTBFZEp5WlZHY1pEZ0pkY2w2SndOdzBLU1QxQy1oX2JpT3lpWm02M29zckIzUEVpdjdPejZzelFxRVU2OEIwcHZ0UVktLVAwOUtESlowVUpjakhrNWc1RGNYQ0I5QnVJaFJORGlfdFZFSDBCN1FrT3EzRDc0djRYZnFDd1ROYlhnTmV1bzhUUlZNVXE2cQ?oc=5",
         "sentiment": "positive",
         "relevance": "high",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EIH posts 15% revenue growth in Q1 FY27, expands luxury hotel pipeline - ET TravelWorld",
-        "source": "ET TravelWorld",
-        "published": "Fri, 07 Aug 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZFdmVUtjSjlBZjZkRWFaRnpkQ1RwcXpORTdRQTJ2Y2JJbXlPTHo5VlR4WHEtYnI3QkpPNTluM3JpOF9MZU8wdEt5OTRIdm1iZmlFQXpwRnhLZ09BY21sTmhCeHpzS3NTdXFaSkpWMmxEcmM1OFNSRDFjZGxXWjhkdmNCTGVPdTVMQ3lkbTdwQm9zWHh0THVSTV8yUkRuTkF1cExFaS1IXzFoVEdYQkp4UURLNld1VGt6QmlmcVFJOHlmbnlaYmdIUU5jb0hGbk5wQTlMQmM1Q0F0cU5LX3dRY1QtRzdCMy15aWZvWWd0RHHSAfYBQVVfeXFMT1hZdlU2b0tfVktRWmNvT2FVWXZfUGdxQWdLaXBjR3hMakJJRE1Ud1V5dTJEd184OGU0Umo2ekpPd0Zkb1dfZ3hEalhoZG53a2RLN205Z3pSa2tMMDRUREhnZU9DNmFZMTVKc2lwVXRLdDJyWFVadmFQYk5GN0lRUnNGdVFla2gyd1BBbFdTMTBIdXl1cDI5VHFuQWh1dk1lUGZIdnQtUFpZSEw2bjJ1VmRPRjFieml4TVd2Z19tSVkwZWk5NkpxUUNidzlzZWNTUkFnYy02NTJMZUl4UlFxYUZ1SDZMblJkMk9RUS1lMkxBZi1QTTNB?oc=5",
-        "sentiment": "positive",
-        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -307,6 +289,15 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "EIH Ltd. Share Price Today | EIH Live NSE/BSE - Value Research",
+        "source": "Value Research",
+        "published": "Fri, 25 Mar 2022 08:48:44 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kX0Vqb0d6VWZGdklIT1VhSjBCMU1yWVdwMVpkaGRkSjdycFBoZUFpTHJpcm8tYzZrU29keFdIdU9JWFZ1SG5hdXd6Z0JGZVhFQmdvckNUWnpYbm5ZNWhPNUd6R0pET09z?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "EIH Limited (EIHOTEL.NS) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore",
         "source": "Yahoo Finance Singapore",
         "published": "Sun, 07 Sep 2025 04:33:57 GMT",
@@ -316,10 +307,10 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "EIH Ltd. Share Price Today | EIH Live NSE/BSE - Value Research",
-        "source": "Value Research",
-        "published": "Fri, 25 Mar 2022 08:48:44 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kX0Vqb0d6VWZGdklIT1VhSjBCMU1yWVdwMVpkaGRkSjdycFBoZUFpTHJpcm8tYzZrU29keFdIdU9JWFZ1SG5hdXd6Z0JGZVhFQmdvckNUWnpYbm5ZNWhPNUd6R0pET09z?oc=5",
+        "headline": "EIHOTEL Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
+        "source": "TradingView",
+        "published": "Thu, 25 Jun 2026 18:58:50 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sNEpKMjNrUzZLdW43OERFYzd4eUhvSkkxSnphclBVOWUtQ0R2UXBZMU1NNVl0dnVDcnQwUlhQMTdtSnR6QjdsbWtuSURNczNXakVDUkVVSW8tVmNmeS1rOTVVQnlPZFlZNUhZNXV1cDI0ZjF4VTAwQjdB?oc=5",
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
@@ -334,12 +325,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Earnings call transcript: EIH Limited misses Q2 2026 EPS, revenue edges up - Investing.com India",
-        "source": "Investing.com India",
-        "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX3RNSW8yZ2x5bmVGbVVHUEhHV2huOUxUYV9yalMzdkdjaUJqRWQ1QWtRSC01U3FsSHZqREYyczcwSTRXRmxGbTlUclU4Rlp1VFpzb3VxQWU0ODUyem42WjdLSGczblJPRUVFWEFCVVZMRlRDOWxqakZHQjIyMWxFYThjSXlvMWp4Ry1YSUZHbUF4QlkwdXNYTWdza2R4dlFqV0VOY2hTM3ZlSVU0cXF5am1XMVBRdFhLUmZYWW5QWld5Q1dNQk9TQ2VTdi1jdw?oc=5",
+        "headline": "EIH Limited: Why should you check into this hotel stock? - Moneycontrol.com",
+        "source": "Moneycontrol.com",
+        "published": "Thu, 05 Dec 2024 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMXpfdXQwTURKWVFFYmk5RXVoMlVzLVhKa2d5QkhUSDBJYldJek9FSVh1eFdETF9ySTNIenZvT1VPSGFmTndFVVVuQmhYcWpIYlBCNVVPRzMzNTl0NTFfU293UXNkNlQ4LWZZcGFqOVpRemQ1cnc4UThmUzdJamZQX0NMeGRYRHRKaThDNExjb205OGUwZmZHTV9nZUY3d291R1hjcHBNZkxjV1NtR0FEMVJxVEFNbS1iV1HSAb8BQVVfeXFMUERKcGtlaHdmT1B4TnFaUTBiWkF4TS1ZU1R2ZDYtcmZxYW9RY1drLVliNHJsTXQ3N0dGQmR6c0d1ZUowa1hmQmswakRBQnFnM2w5UGxKTVY3aW9XNG8tRDVoTU9YSXJlQWpGcG9ISy1fUkFIR3Rubkt4NldRZ09TVG1kYjgxQ09yNU00UE1jdGQ3YmVCbnd5TElwZnRBRHVMRUQ5UGxmS0ZHOUFnR0xNYzRUSTg0cGVHXzdkbE1JeXc?oc=5",
         "sentiment": "neutral",
-        "relevance": "high",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -397,11 +388,38 @@
         "verification_status": "unverified"
       },
       {
+        "headline": "Earnings call transcript: EIH Limited misses Q2 2026 EPS, revenue edges up - Investing.com India",
+        "source": "Investing.com India",
+        "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX3RNSW8yZ2x5bmVGbVVHUEhHV2huOUxUYV9yalMzdkdjaUJqRWQ1QWtRSC01U3FsSHZqREYyczcwSTRXRmxGbTlUclU4Rlp1VFpzb3VxQWU0ODUyem42WjdLSGczblJPRUVFWEFCVVZMRlRDOWxqakZHQjIyMWxFYThjSXlvMWp4Ry1YSUZHbUF4QlkwdXNYTWdza2R4dlFqV0VOY2hTM3ZlSVU0cXF5am1XMVBRdFhLUmZYWW5QWld5Q1dNQk9TQ2VTdi1jdw?oc=5",
+        "sentiment": "neutral",
+        "relevance": "high",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "EIH Limited (EIHOTEL.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+        "source": "Yahoo Finance Singapore",
+        "published": "Sat, 20 May 2017 01:29:04 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ybHl1Ukk2Sms0X2lOMjhIaXpjbk0xd0NqX0RITk9XSzNLaWFLZDNNZFRFdmZHM28ySE5IZ3ZBX3VvSlkxMmtIbm9seWVzbkZHbHZLS0l2cGNWQQ?oc=5",
+        "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
         "headline": "EIHOTEL Stock Price and Chart \u2014 NSE:EIHOTEL - TradingView",
         "source": "TradingView",
         "published": "Fri, 21 Jul 2017 02:26:51 GMT",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yQTMtOWQ4X0RCOU5XWEdzOU5zZk5LbDgwYkExdXJWcGc2QUJFb1V6VkRvRHpCODl3bUxVZHQ4RTFJZXdkYWFsQnJKMzdDdVlRNDBMU1gyTUM0OVB6?oc=5",
         "sentiment": "neutral",
+        "relevance": "medium",
+        "verification_status": "unverified"
+      },
+      {
+        "headline": "EIH posts 15% revenue growth in Q1 FY27, expands luxury hotel pipeline - ET TravelWorld",
+        "source": "ET TravelWorld",
+        "published": "Sat, 08 Aug 2026 07:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZFdmVUtjSjlBZjZkRWFaRnpkQ1RwcXpORTdRQTJ2Y2JJbXlPTHo5VlR4WHEtYnI3QkpPNTluM3JpOF9MZU8wdEt5OTRIdm1iZmlFQXpwRnhLZ09BY21sTmhCeHpzS3NTdXFaSkpWMmxEcmM1OFNSRDFjZGxXWjhkdmNCTGVPdTVMQ3lkbTdwQm9zWHh0THVSTV8yUkRuTkF1cExFaS1IXzFoVEdYQkp4UURLNld1VGt6QmlmcVFJOHlmbnlaYmdIUU5jb0hGbk5wQTlMQmM1Q0F0cU5LX3dRY1QtRzdCMy15aWZvWWd0RHHSAfYBQVVfeXFMT1hZdlU2b0tfVktRWmNvT2FVWXZfUGdxQWdLaXBjR3hMakJJRE1Ud1V5dTJEd184OGU0Umo2ekpPd0Zkb1dfZ3hEalhoZG53a2RLN205Z3pSa2tMMDRUREhnZU9DNmFZMTVKc2lwVXRLdDJyWFVadmFQYk5GN0lRUnNGdVFla2gyd1BBbFdTMTBIdXl1cDI5VHFuQWh1dk1lUGZIdnQtUFpZSEw2bjJ1VmRPRjFieml4TVd2Z19tSVkwZWk5NkpxUUNidzlzZWNTUkFnYy02NTJMZUl4UlFxYUZ1SDZMblJkMk9RUS1lMkxBZi1QTTNB?oc=5",
+        "sentiment": "positive",
         "relevance": "medium",
         "verification_status": "unverified"
       },
@@ -514,12 +532,12 @@
         "verification_status": "unverified"
       },
       {
-        "headline": "Stock Of The Day\n\nBuy ITC Hotels:\n- BAT will sell full 6.28% stake in company\n Floor price 175/sh\n\nBuy Tilaknagar Industries:\nSL 525 Tgt 545, 550, 555\n- Motilal Oswal initiated coverage with target of 775\n\nBuy Allied Blenders:\nSL 814 Tgt 845, 855, 865\nMotilal Oswal initiate coverage with target of 975\n\n#StockOfTheDay #ITCHotels #TilaknagarIndustries #AlliedBlenders #StockMarket #AnilSinghvi - Facebook",
-        "source": "Facebook",
-        "published": "Sun, 29 Nov 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY3N3WEN0SUpFbW4wVWRiZ2J6cG9NSnFQc3ktakJicmgxaHdlUGtGUjZoeXNxR3h5TEdRU3E5QmhVVU1YTjV2cWh3Q3FoWEttVGs1anhvMmhuV2ZlZFdZVDF0VEdjZ1ZFNU9MT1lSRlNSQk9yU0VGbUFoOFdXUWFncU11WE15QTFsaHpOTEFEWWZxYUdLX050VW96Q3VpSmFzN1U1dWt2ZUY0MnJuR1JWWjdBTWcyOFN0T18xdktjZW5INENYSDdIQXNKNHpDTzFzaTR5VGktV3h3TktkbTB2M3hn?oc=5",
+        "headline": "EIH Hotels approves \u20b9777 crore five-star hotel project in Hyderabad - scanx.trade",
+        "source": "scanx.trade",
+        "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc2V1TDNSSEdPcjZ4SGloWm5RVWhQZl9uRmdjTFpOdWxxWnJTVFVjM3U0cmVzZXpkNGxGR3ppbUtFdE5ubnBXeVpsRk1IOGg2clVqdk9tQnlvT0FjdG1zUlVON1JuSEI2ZllUdUxNdWVTWWZMbXB0WE1XYVJEdGFGRmdlNE1aQkxSRWJfdmlnekh0N2VzRlR6UlkwR3BrWUtQdnVWdmZoZDdTV1llenJDc2tmUjB4SnVoV2FRLQ?oc=5",
         "sentiment": "neutral",
-        "relevance": "low",
+        "relevance": "medium",
         "verification_status": "unverified"
       },
       {
@@ -548,24 +566,6 @@
         "sentiment": "neutral",
         "relevance": "medium",
         "verification_status": "unverified"
-      },
-      {
-        "headline": "EIH Ltd \u0928\u0947 TP Varun Limited SPV \u092e\u0947\u0902 26% \u0907\u0915\u094d\u0935\u093f\u091f\u0940 \u0932\u0940, \u0936\u0947\u092f\u0930 \u092e\u0947\u0902 3% \u0915\u0940 \u092c\u0922\u093c\u0924\u0964 - Alice Blue",
-        "source": "Alice Blue",
-        "published": "Thu, 02 Apr 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVmdGbUdnc2xrbms5Zk1xaVJaTTVmNlFmVjlVcGEzTjBfc2xJSm9rZHllRGc4WlhWc0hJcThqTnhlN1BpNE5MYV9LTDVsSl85c2FZaTZRZFQ5QkZNMTMtQ3RZUkRuU2pWdUcxM2FWaFYxSV9DRHBsVGVpb2NWZzA0RnBzeEk5NEVkeTJ6clRCbHNjX0RmcWVOMlZQUnlmc3hOcEJycmlrX2RYQ2JPbUx6V0FNWVBaRUxpblFr?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
-      },
-      {
-        "headline": "EIH Limited (NSE:EIHOTEL) Receives Sanction of \u20b980.49 Crore Capital Subsidy for Hotel Rajgarh Palace, Khajuraho - Kalkine India",
-        "source": "Kalkine India",
-        "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLU9yb2pUQmVtbmt1YWJFN1BZWWVteWI1QnNTM1VseE1obUJCOHktZ3lrOERwbUdBOXFZdUZwalZjcXZpSWlDLUJTc0lWNklSSWNVUWFjM2Z0ZEEtT0ZkSFZCcXNyZkFMYXAzc0JjTXd4OFppNUllLUpBTFdXUTZSM3hHWVFFS2psM0pja19ITkpQYk8yZGFrWFRqZlg5Uzh2XzZrdXp1bEVXTjF4SEtnZGdtT1ItOFF6c0tJSVNCQWJOMzZfcGdFeFB5QVU4c3Y3eWdlbDdHZmlQMmJlY0VF?oc=5",
-        "sentiment": "neutral",
-        "relevance": "medium",
-        "verification_status": "unverified"
       }
     ],
     "stored_new": 40,
@@ -585,7 +585,7 @@
       "promoter selling (source unavailable)"
     ],
     "shares_outstanding_growth_yoy": 0.0,
-    "atr_pct_of_price": 0.03590400014840378,
+    "atr_pct_of_price": 0.03589368717572667,
     "coverage": "quantitative checks only (debt, cash flow, profit quality, valuation, volatility, liquidity); governance items UNASSESSED - a LOW class does not clear them",
     "note": "governance items without a free verifiable source are UNASSESSED, not cleared",
     "_run_id": 1083
@@ -598,17 +598,17 @@
     "technical_view": {
       "timeframe": "daily",
       "trend": "sideways",
-      "rsi_14": 53.019162537148596,
-      "macd_histogram": -2.795278361998287,
+      "rsi_14": 50.41682140107636,
+      "macd_histogram": -3.404705477307438,
       "breakout": false,
       "breakdown": false
     },
     "entry_zone": {
       "low": 303.3,
-      "high": 309.6,
+      "high": 309.54,
       "basis": "near identified support plus half ATR buffer"
     },
-    "invalidation_level": 278.08
+    "invalidation_level": 278.34
   },
   "13_long_term_assessment": {
     "score": 51.8,
@@ -618,14 +618,14 @@
         "monthly"
       ],
       "trend": "sideways",
-      "ema_200_daily": 324.32809073999044,
+      "ema_200_daily": 324.56064717249836,
       "price_vs_ema_200": "above"
     },
     "business_classification": "insufficient_evidence"
   },
   "14_investment_thesis": "EIH Limited (EIHOTEL) is classified as a 'insufficient_evidence' business with a sideways technical trend. Balanced research score 49.0/100 (fundamental 56.0, technical 42.0, data confidence 72.0, risk 0/100 higher=worse).",
   "15_thesis_invalidation": [
-    "Daily close below invalidation level 278.08 (2x ATR under support)",
+    "Daily close below invalidation level 278.34 (2x ATR under support)",
     "Operating cash flow turning negative in the next annual report",
     "New critical governance or regulatory finding (currently unassessed items must be checked manually)"
   ],
@@ -665,7 +665,7 @@
   },
   "disclaimer": "Research only. A multibagger label is a hypothesis, not a prediction. Not investment advice; no trades are placed by this software.",
   "automation": {
-    "generated_at": "2026-12-25 00:56 IST",
+    "generated_at": "2026-12-26 00:43 IST",
     "source": "scheduled GitHub Actions run",
     "rotation_data_date": "2026-11-21 02:25 IST"
   }
